@@ -29,15 +29,15 @@ def label(name, brand, liquid, density, source, formula="", **ga):
 GH_LBL = "General Hydroponics label (1000bulbs.com product label PDF)"
 NUTE = "Nute-O-Rama for density"
 label("General Hydroponics FloraMicro", "General Hydroponics", True, 1.227, f"{GH_LBL}; {NUTE}",
-      NO3=4.7, NH4=0.3, K2O=1.0, Ca=5.0, B=0.01, Cu=0.01, Fe=0.1, Mn=0.05, Mo=0.0008, Zn=0.015)
+      NO3=4.7, NH4=0.3, K2O=1.0, Ca=5.0, B=0.01, Co=0.0005, Cu=0.01, Fe=0.1, Mn=0.05, Mo=0.0008, Zn=0.015)
 label("General Hydroponics FloraGro", "General Hydroponics", True, 1.112, f"GH label 2-1-6; {NUTE}",
       NO3=1.75, NH4=0.25, P2O5=1.0, K2O=6.0, Mg=0.5)
 label("General Hydroponics FloraBloom", "General Hydroponics", True, 1.149, f"GH label 0-5-4; {NUTE}",
       P2O5=5.0, K2O=4.0, Mg=1.5, S=1.0)
 label("General Hydroponics FloraNova Grow", "General Hydroponics", True, 1.5, f"{GH_LBL} (GH1622); density from GH SDS (SG 1.5)",
-      NO3=6.1, NH4=0.9, P2O5=4.0, K2O=10.0, Ca=4.0, Mg=1.5, S=2.0, B=0.01, Cu=0.01, Fe=0.1, Mn=0.03, Mo=0.003, Zn=0.02)
+      NO3=6.1, NH4=0.9, P2O5=4.0, K2O=10.0, Ca=4.0, Mg=1.5, S=2.0, B=0.01, Co=0.002, Cu=0.01, Fe=0.1, Mn=0.03, Mo=0.003, Zn=0.02)
 label("General Hydroponics FloraNova Bloom", "General Hydroponics", True, 1.5, f"{GH_LBL} (GH1632); density from GH SDS (SG 1.5)",
-      NO3=3.75, NH4=0.25, P2O5=8.0, K2O=7.0, Ca=4.0, Mg=2.0, S=2.0, B=0.01, Cu=0.01, Fe=0.1, Mn=0.03, Mo=0.003, Zn=0.01)
+      NO3=3.75, NH4=0.25, P2O5=8.0, K2O=7.0, Ca=4.0, Mg=2.0, S=2.0, B=0.01, Co=0.002, Cu=0.01, Fe=0.1, Mn=0.03, Mo=0.003, Zn=0.01)
 label("General Hydroponics MaxiGro", "General Hydroponics", False, 1, "GH label 10-5-14 (Nute-O-Rama)",
       NO3=8.5, NH4=1.5, P2O5=5.0, K2O=14.0, Ca=6.0, Mg=2.0, S=3.0, Fe=0.12, Mn=0.05)
 label("General Hydroponics MaxiBloom", "General Hydroponics", False, 1, "GH label 5-15-14 (Nute-O-Rama)",
