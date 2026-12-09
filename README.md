@@ -40,4 +40,19 @@ python3 Tools/make_label_packs.py
 python3 Tools/make_library_packs.py
 ```
 
-Brand names belong to their owners. NuteLab is not affiliated with any brand listed here.
+## Terms
+
+1. **Ownership.** Each library file belongs to its publisher. Listing a file here does not transfer it.
+2. **Publishers.** By submitting a file you confirm you have the right to share its contents, and you
+   allow NuteLab to host and distribute it free of charge. You can ask for it to be removed at any time.
+3. **Growers.** You may download library files and use them in NuteLab for your own growing. You may not
+   sell or republish them, or use them to suggest a brand endorses you.
+4. **Files compiled by NuteLab.** Some files are compiled from public labels and feed charts. They are
+   marked as such, are not checked or endorsed by the brand, and are corrected or removed on the brand's
+   request.
+5. **Trademarks.** Brand and product names belong to their owners. NuteLab is not affiliated with them.
+6. **No warranty.** Always check values against the current product label.
+
+To ask for a correction or removal, or with any question about these terms, write to
+[nutelab@perfectink.org](mailto:nutelab@perfectink.org). The NuteLab app has its own
+[license](https://nutelab.org/license/).
