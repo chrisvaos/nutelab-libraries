@@ -1,0 +1,41 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "haifa",
+  "name": "Haifa",
+  "website": "https://www.haifa-group.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 23.59,
+    "NO3": 17
+   },
+   "id": "haifa-cal-prime-17-0-0",
+   "keywords": "Haifa",
+   "name": "Haifa Cal Prime 17-0-0",
+   "source": "Dropbox /Growing/Product Labels & MSDS/Haifa/haifa_calcium_nitrate_prime.png (bag front: Calcium Nitrate 17-0-0+33CaO); SDS 'Haifa Cal Prime SDS.pdf' v1 2016-11-07 (anhydrous calcium nitrate min 96%). CaO 33 -> Ca x0.7147 = 23.59. Label gives only total N; all N put in NO3 because the product is anhydrous calcium nitrate per SDS (no ammonium listed) - verify against full bag back label if available."
+  },
+  {
+   "analysis": {
+    "K2O": 34,
+    "P2O5": 52
+   },
+   "id": "haifa-multi-mkp-0-52-34",
+   "keywords": "Haifa",
+   "name": "Haifa Multi-MKP 0-52-34",
+   "source": "Dropbox Haifa/0-52-34_mkp_Label.pdf (= Haifa-MKP_Product-Info.pdf); SDS Haifa MKP SDS 8-16-21.pdf. Mono-potassium phosphate."
+  },
+  {
+   "analysis": {
+    "K2O": 51,
+    "S": 18
+   },
+   "id": "haifa-sop-greenhouse-grade-0-0-51",
+   "keywords": "Haifa",
+   "name": "Haifa SOP Greenhouse Grade 0-0-51",
+   "source": "Dropbox Haifa/Haifa SOP GG tech data sheet.pdf (updated June 2018). Sheet prints SO3 45% and S 18% directly; S value used as printed. Values listed as 'Typical'."
+  }
+ ],
+ "version": 1
+}

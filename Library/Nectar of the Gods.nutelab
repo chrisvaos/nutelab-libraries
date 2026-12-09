@@ -1,0 +1,23 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "nectar-of-the-gods",
+  "name": "Nectar of the Gods",
+  "website": "https://oregonsonly.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 4.0,
+    "P2O5": 0.5
+   },
+   "density": 1.27,
+   "id": "nectar-for-the-gods-demeters-destiny-0-0-5-0",
+   "keywords": "Nectar of the Gods",
+   "liquid": true,
+   "name": "Nectar for the Gods Demeter's Destiny 0-0.5-0",
+   "source": "Dropbox Nectar of the Gods/demeters-destiny-back.png (F-1819); SDS Demeter's-Destiny-Liquid-Calcium.pdf rev 04/24/2018. Density from label: 128 fl oz / 3.78 L, net weight 4.81 kg. Derived from calcium phosphate. Dose 1 tsp/gal."
+  }
+ ],
+ "version": 1
+}

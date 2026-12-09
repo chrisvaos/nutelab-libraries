@@ -1,0 +1,54 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "grow-more",
+  "name": "Grow More",
+  "website": "https://www.growmore.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Mn": 12.0,
+    "NO3": 6.0
+   },
+   "density": 1.39,
+   "id": "grow-more-manganese-nitrate-solution-6-0-0",
+   "keywords": "Grow More",
+   "liquid": true,
+   "name": "Grow More Manganese Nitrate Solution 6-0-0",
+   "source": "Dropbox GrowMore/SDS_OR_Label_12702.pdf (image-only label, viewed via preview). Label prints weight per gallon 11.6 lb/gal; converted to g/mL by /8.345 = 1.39. pH 1.5-1.8."
+  },
+  {
+   "analysis": {
+    "K2O": 5.0,
+    "NH4": 0.3,
+    "P2O5": 0.7
+   },
+   "density": 1.22,
+   "id": "grow-more-seaweed-extract-50-0-3-0-7-5",
+   "keywords": "Grow More",
+   "liquid": true,
+   "name": "Grow More Seaweed Extract 50% 0.3-0.7-5",
+   "source": "Dropbox GrowMore/17-04-25-16-05-2017-Lb_473.pdf (label art dated 11/5/15, viewed via preview). N is 0.30% water soluble organic N (from Ascophyllum nodosum); placed in NH4 per brief rule for total-N-only labels - it is actually organic N. Label prints density 1.22 kg/L in the GA box and 1.21 kg/L on the front panel (10.17 lb/gal); 1.22 used."
+  },
+  {
+   "analysis": {
+    "B": 0.02,
+    "Cu": 0.05,
+    "Fe": 0.1,
+    "K2O": 20,
+    "Mn": 0.05,
+    "Mo": 0.0005,
+    "NH4": 14.1,
+    "NO3": 5.9,
+    "P2O5": 20,
+    "Zn": 0.05
+   },
+   "id": "grow-more-20-20-20",
+   "keywords": "Grow More",
+   "name": "Grow More 20-20-20",
+   "source": "Dropbox GrowMore/grow-more-water-soluble-20-20-20-25lb-gr35010.jpg (25 lb bag photo). Read from a low-resolution bag photo: N split, B, Cu, Fe, Mn, Mo, Zn values are small print - VERIFY against a clear label before use. Cu/Fe/Mn/Zn chelated (EDTA).. Urea N entered as NH4"
+  }
+ ],
+ "version": 1
+}

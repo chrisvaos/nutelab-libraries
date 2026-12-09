@@ -1,0 +1,927 @@
+{
+ "Ambrosia Cropz": {
+  "products": [
+   {
+    "analysis": {
+     "B": 0.05,
+     "Cu": 0.05,
+     "Fe": 0.2,
+     "K2O": 34,
+     "Mn": 0.05,
+     "Mo": 0.003,
+     "NH4": 0.5,
+     "NO3": 6.5,
+     "P2O5": 15,
+     "Zn": 0.04
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Ambrosia Cropz Vegetative 7-15-34",
+    "notes": "Dry powder. Fe/Cu/Mn/Zn chelated (Fe as DTPA).",
+    "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Veg_25LB-scaled.jpg (25 lb bag label, F002975)"
+   },
+   {
+    "analysis": {
+     "B": 0.05,
+     "Cu": 0.06,
+     "Fe": 0.4,
+     "K2O": 34,
+     "Mn": 0.05,
+     "Mo": 0.003,
+     "NH4": 0.5,
+     "NO3": 4.5,
+     "P2O5": 21,
+     "Zn": 0.04
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Ambrosia Cropz Fruit & Flower 5-21-34",
+    "notes": "Dry powder.",
+    "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Flower_25LB-scaled.jpg (25 lb bag label, F002975)"
+   },
+   {
+    "analysis": {
+     "Ca": 18,
+     "NO3": 15
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Ambrosia Cropz Cal 15-0-0",
+    "notes": "Dry. 1% chelated Ca (Ca EDTA) within the 18%.",
+    "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Cal_25LB_print-scaled.jpg (25 lb bag label)"
+   },
+   {
+    "analysis": {
+     "Fe": 0.1,
+     "Mg": 9,
+     "S": 12
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Ambrosia Cropz Mag",
+    "notes": "Dry. Magnesium sulfate + Fe DTPA.",
+    "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Mag_20-LB_print-scaled.jpg (20 lb bag label)"
+   }
+  ],
+  "programs": [
+   {
+    "name": "Ambrosia Cropz EC/PPM Calculator (Batch Mix 2021)",
+    "notes": "Grams per gallon. Each stage is a target EC column (ppm on 500 scale) of the official chart; Veg uses Cal+Mag+Veg, Flower uses Cal+Mag+Flower. No pH or water type stated.",
+    "per": "gal",
+    "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Batch-Mix-2021.jpg (also Batch-Mix-2021.pdf)",
+    "stages": [
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 2,
+       "Ambrosia Cropz Mag": 1,
+       "Ambrosia Cropz Vegetative 7-15-34": 2
+      },
+      "name": "Veg EC 1.2"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 2.3,
+       "Ambrosia Cropz Mag": 1.1,
+       "Ambrosia Cropz Vegetative 7-15-34": 2.3
+      },
+      "name": "Veg EC 1.4"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 2.6,
+       "Ambrosia Cropz Mag": 1.3,
+       "Ambrosia Cropz Vegetative 7-15-34": 2.6
+      },
+      "name": "Veg EC 1.6"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 3,
+       "Ambrosia Cropz Mag": 1.5,
+       "Ambrosia Cropz Vegetative 7-15-34": 3
+      },
+      "name": "Veg EC 1.8"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 3.3,
+       "Ambrosia Cropz Mag": 1.6,
+       "Ambrosia Cropz Vegetative 7-15-34": 3.3
+      },
+      "name": "Veg EC 2.0"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 3.6,
+       "Ambrosia Cropz Mag": 1.8,
+       "Ambrosia Cropz Vegetative 7-15-34": 3.6
+      },
+      "name": "Veg EC 2.2"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 4,
+       "Ambrosia Cropz Mag": 2,
+       "Ambrosia Cropz Vegetative 7-15-34": 4
+      },
+      "name": "Veg EC 2.4"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 4.3,
+       "Ambrosia Cropz Mag": 2.2,
+       "Ambrosia Cropz Vegetative 7-15-34": 4.3
+      },
+      "name": "Veg EC 2.6"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 4.6,
+       "Ambrosia Cropz Mag": 2.4,
+       "Ambrosia Cropz Vegetative 7-15-34": 4.6
+      },
+      "name": "Veg EC 2.8"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 5,
+       "Ambrosia Cropz Mag": 2.5,
+       "Ambrosia Cropz Vegetative 7-15-34": 5
+      },
+      "name": "Veg EC 3.0"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 5.3,
+       "Ambrosia Cropz Mag": 2.7,
+       "Ambrosia Cropz Vegetative 7-15-34": 5.3
+      },
+      "name": "Veg EC 3.2"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 5.6,
+       "Ambrosia Cropz Mag": 2.9,
+       "Ambrosia Cropz Vegetative 7-15-34": 5.6
+      },
+      "name": "Veg EC 3.4"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 5.9,
+       "Ambrosia Cropz Mag": 3.1,
+       "Ambrosia Cropz Vegetative 7-15-34": 5.9
+      },
+      "name": "Veg EC 3.6"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 2.8,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 2.8,
+       "Ambrosia Cropz Mag": 2.4
+      },
+      "name": "Flower EC 2.0"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 3.1,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 3.1,
+       "Ambrosia Cropz Mag": 2.6
+      },
+      "name": "Flower EC 2.2"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 3.4,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 3.4,
+       "Ambrosia Cropz Mag": 2.9
+      },
+      "name": "Flower EC 2.4"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 3.7,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 3.7,
+       "Ambrosia Cropz Mag": 3.1
+      },
+      "name": "Flower EC 2.6"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 4,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 4,
+       "Ambrosia Cropz Mag": 3.4
+      },
+      "name": "Flower EC 2.8"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 4.4,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 4.4,
+       "Ambrosia Cropz Mag": 3.8
+      },
+      "name": "Flower EC 3.0"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 5.1,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 5.1,
+       "Ambrosia Cropz Mag": 4.4
+      },
+      "name": "Flower EC 3.5"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 5.9,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 5.9,
+       "Ambrosia Cropz Mag": 5.1
+      },
+      "name": "Flower EC 4.0"
+     },
+     {
+      "doses": {
+       "Ambrosia Cropz Cal 15-0-0": 6.6,
+       "Ambrosia Cropz Fruit & Flower 5-21-34": 6.6,
+       "Ambrosia Cropz Mag": 5.7
+      },
+      "name": "Flower EC 4.5"
+     }
+    ]
+   }
+  ],
+  "website": "https://ambrosiacropz.com"
+ },
+ "Botanicare": {
+  "products": [
+   {
+    "analysis": {
+     "Ca": 3.2,
+     "Fe": 0.1,
+     "Mg": 1.2,
+     "NO3": 2.0
+    },
+    "density": null,
+    "liquid": true,
+    "name": "Botanicare Cal-Mag",
+    "notes": "Label gives only total N 2.0% (no split) -> put in NH4 per rule; SDS ingredients are calcium ammonium nitrate + magnesium nitrate, so most N is really nitrate. SDS relative density 'Not available'. Label rate 5 mL/gal. Possibly the older 'Cal-Mag' (not Cal-Mag Plus). N moved to nitrate: the SDS shows it is nitrate N.",
+    "source": "Dropbox /Growing/Product Labels & MSDS/Botanicare/Cal-Mag Label.png (label screenshot); SDS Cal-Mag v1 04/15/2016"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.botanicare.com"
+ },
+ "Brandt": {
+  "products": [
+   {
+    "analysis": {
+     "Fe": 13.2
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Brandt Sequestar 13.2% Fe",
+    "notes": "Fe EDTA chelate. Sodium from the EDTA salt is not guaranteed, so Na omitted.",
+    "source": "Dropbox Brandt/brandt-sequestar-132-fe-label.pdf (specimen label 2018-08)"
+   },
+   {
+    "analysis": {
+     "Fe": 11.0
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Brandt Sequestar 11% Fe DTPA",
+    "notes": "Fe DTPA chelate. Na not guaranteed, omitted.",
+    "source": "Dropbox Brandt/brandt-sequestar-11-fe-dtpa-label.pdf (specimen label 2018-08); SDS brandt-sequestar-11-fe-dtpa-sds.pdf not read"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.brandt.co"
+ },
+ "DYNA-GRO": {
+  "products": [
+   {
+    "analysis": {
+     "K2O": 3.0,
+     "Si": 7.8
+    },
+    "density": null,
+    "liquid": true,
+    "name": "DYNA-GRO Pro-TeKt 0-0-3",
+    "notes": "Conflict: product sheet says potassium 3.7% (unclear if K or K2O), label grade is 0-0-3 -> used K2O 3.0 from grade. Now sold as SUPERthrive Pro-TeKt. Rate 1 tsp/gal hydro. SDS in Dropbox not parsed for density.",
+    "source": "Dropbox Pro-TeKt-Sheet.pdf (states 'potassium (3.7%) and silicon (7.8%)'); retailer label 0-0-3 (hydrobuilder.com SUPERthrive Pro-TeKt)"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.dyna-gro.com"
+ },
+ "Dutch Master": {
+  "products": [
+   {
+    "analysis": {
+     "Fe": 0.003,
+     "K2O": 0.2,
+     "Mg": 0.005,
+     "P2O5": 0.2,
+     "S": 0.02
+    },
+    "density": 1.0,
+    "liquid": true,
+    "name": "Dutch Master Gold Range Liquid Light 0-0.2-0.2",
+    "notes": "Foliar spray. SDS gives Specific Gravity 'Approx. 1'. Fe as EDTA chelate.",
+    "source": "/Growing/Product Labels & MSDS/Dutch Master/Gold-Range-Liquid-Light-Label.jpg (F#1644); density from GOLD_RANGE_LIQUID_LIGHT_msds.pdf (Nov 2007/2008)"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.dutchmasternutrients.com"
+ },
+ "Elite Nutrients": {
+  "products": [
+   {
+    "analysis": {
+     "B": 0.01,
+     "Ca": 5.0,
+     "Co": 0.0004,
+     "Cu": 0.01,
+     "Fe": 0.1,
+     "K2O": 1.0,
+     "Mn": 0.05,
+     "Mo": 0.0008,
+     "NH4": 0.3,
+     "NO3": 3.7,
+     "Zn": 0.01
+    },
+    "density": 1.15,
+    "liquid": true,
+    "name": "Elite Base Nutrient A 4-0-1",
+    "notes": "SG printed as '~1.15'.",
+    "source": "/Growing/Product Labels & MSDS/Elite Nutrients/58765865721__D68328D0-CB7A-43CB-9B3B-2EBD34FF698B.JPG (bottle photo); SG ~1.15 from Elite_Base_Nutrient_A_SDS.pdf (12/16/2015)"
+   },
+   {
+    "analysis": {
+     "K2O": 4,
+     "Mg": 1.5,
+     "P2O5": 5,
+     "S": 2.3
+    },
+    "density": 1.24,
+    "liquid": true,
+    "name": "Elite Base Nutrient B 0-5-4",
+    "notes": "SG printed as '~1.24'.",
+    "source": "/Growing/Product Labels & MSDS/Elite Nutrients/58765866771__15DE76FC-6DBE-4E3A-974D-AD16FE36899C.JPG (bottle photo); SG ~1.24 from Elite_Base_Nutrient_B_SDS.pdf (12/16/2015)"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.elitegardenwholesale.com"
+ },
+ "Europonic": {
+  "products": [
+   {
+    "analysis": {
+     "K2O": 4,
+     "P2O5": 4
+    },
+    "density": 1.1,
+    "liquid": true,
+    "name": "Europonic Nitrozime 0-4-4",
+    "notes": "Density from label net weight 1.04 kg per 946 mL (= 1.10 g/mL); SDS gives relative density range 1.03-1.24. Seaweed extract (Ascophyllum), Hydrodynamics International.",
+    "source": "/Growing/Product Labels & MSDS/Europonic/NitroLabel_Final_1qtREVweb.jpg (1 qt label, F 1507); SDS Europonic-Nitrozime_Hydrodynamics-SDS-US-V4.9.1 (10/30/2017)"
+   }
+  ],
+  "programs": [],
+  "website": "https://hydrodynamicsintl.com"
+ },
+ "Eurosolids": {
+  "products": [
+   {
+    "analysis": {
+     "B": 0.051,
+     "Cu": 0.013,
+     "Fe": 0.124,
+     "K2O": 25,
+     "Mg": 5.5,
+     "Mn": 0.062,
+     "Mo": 0.006,
+     "NH4": 1,
+     "NO3": 4,
+     "P2O5": 7,
+     "S": 11.4,
+     "Zn": 0.013
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Eurosolids Formula One Veg 4-7-25+9.5MgO+TE",
+    "notes": "Mg and S taken from the elemental values printed on the sheet (MgO 9.2%, SO3 28.5% also printed). Sheet labels composition 'typical', not guaranteed. Total N printed 5% (NO3 4 + NH4 1) though grade is 4. Fe/Mn/Zn/Cu EDTA. Bulk density 1.1 g/cm3 (powder).",
+    "source": "/Growing/Product Labels & MSDS/Eurosolids/Dutch Direct - Formula One 4.7.25+9_5MgO+TE TechnicalDataSheet_0_-1.pdf (18-5-2021)"
+   },
+   {
+    "analysis": {
+     "B": 0.051,
+     "Cu": 0.013,
+     "Fe": 0.124,
+     "K2O": 29,
+     "Mg": 4.5,
+     "Mn": 0.062,
+     "Mo": 0.006,
+     "NH4": 1,
+     "NO3": 1,
+     "P2O5": 13,
+     "S": 12.5,
+     "Zn": 0.013
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Eurosolids Formula One Bloom 1-13-29+7MgO+TE",
+    "notes": "Mg/S elemental values as printed (MgO 7.4%, SO3 31.1% also printed). 'Typical' composition. Total N printed 2% (NO3 1 + NH4 1) though grade is 1. Bulk density 1.2 g/cm3.",
+    "source": "/Growing/Product Labels & MSDS/Eurosolids/Dutch Direct - Formula One 1.13.29+7MgO+TE TechnicalDataSheet_0_-1.pdf (18-5-2021)"
+   },
+   {
+    "analysis": {
+     "Ca": 18.8,
+     "NH4": 1.2,
+     "NO3": 14.3
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Van Iperen Calcium Nitrate HG 15.5-0-0",
+    "notes": "Van Iperen product filed in the Eurosolids folder (same NL group). Ca as printed (CaO 26.3% also printed). User's calc files call it 'Calcium Nitrate (Yara)'.",
+    "source": "/Growing/Product Labels & MSDS/Eurosolids/VII TDS EN LO Calcium Nitrate HG 29-9-2020 305 v2.pdf"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.dutchdirect.us"
+ },
+ "FoxFarm": {
+  "products": [
+   {
+    "analysis": {
+     "B": 0.02,
+     "Cu": 0.05,
+     "Fe": 0.1,
+     "K2O": 4.0,
+     "Mg": 0.6,
+     "Mn": 0.05,
+     "NH4": 2.9,
+     "NO3": 3.1,
+     "P2O5": 4.0,
+     "Zn": 0.05
+    },
+    "density": 1.222,
+    "liquid": true,
+    "name": "FoxFarm Grow Big 6-4-4",
+    "notes": "Soil version, not Grow Big Hydro 3-2-6. Rate 10-15 mL/gal general.",
+    "source": "foxfarm.com/?p=46478 (Grow Big Liquid Plant Food label); density from Dropbox SDS FoxFarm Grow Big rev 12/31/2015 (SG 1.222)"
+   }
+  ],
+  "programs": [],
+  "website": "https://foxfarm.com"
+ },
+ "Grow More": {
+  "products": [
+   {
+    "analysis": {
+     "Mn": 12.0,
+     "NO3": 6.0
+    },
+    "density": 1.39,
+    "liquid": true,
+    "name": "Grow More Manganese Nitrate Solution 6-0-0",
+    "notes": "Label prints weight per gallon 11.6 lb/gal; converted to g/mL by /8.345 = 1.39. pH 1.5-1.8.",
+    "source": "Dropbox GrowMore/SDS_OR_Label_12702.pdf (image-only label, viewed via preview)"
+   },
+   {
+    "analysis": {
+     "K2O": 5.0,
+     "NH4": 0.3,
+     "P2O5": 0.7
+    },
+    "density": 1.22,
+    "liquid": true,
+    "name": "Grow More Seaweed Extract 50% 0.3-0.7-5",
+    "notes": "N is 0.30% water soluble organic N (from Ascophyllum nodosum); placed in NH4 per brief rule for total-N-only labels - it is actually organic N. Label prints density 1.22 kg/L in the GA box and 1.21 kg/L on the front panel (10.17 lb/gal); 1.22 used.",
+    "source": "Dropbox GrowMore/17-04-25-16-05-2017-Lb_473.pdf (label art dated 11/5/15, viewed via preview)"
+   },
+   {
+    "analysis": {
+     "B": 0.02,
+     "Cu": 0.05,
+     "Fe": 0.1,
+     "K2O": 20,
+     "Mn": 0.05,
+     "Mo": 0.0005,
+     "NH4": 3.9,
+     "NO3": 5.9,
+     "P2O5": 20,
+     "Urea": 10.2,
+     "Zn": 0.05
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Grow More 20-20-20",
+    "notes": "Read from a low-resolution bag photo: N split, B, Cu, Fe, Mn, Mo, Zn values are small print - VERIFY against a clear label before use. Cu/Fe/Mn/Zn chelated (EDTA).",
+    "source": "Dropbox GrowMore/grow-more-water-soluble-20-20-20-25lb-gr35010.jpg (25 lb bag photo)"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.growmore.com"
+ },
+ "Haifa": {
+  "products": [
+   {
+    "analysis": {
+     "Ca": 23.59,
+     "NO3": 17
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Haifa Cal Prime 17-0-0",
+    "notes": "CaO 33 -> Ca x0.7147 = 23.59. Label gives only total N; all N put in NO3 because the product is anhydrous calcium nitrate per SDS (no ammonium listed) - verify against full bag back label if available.",
+    "source": "Dropbox /Growing/Product Labels & MSDS/Haifa/haifa_calcium_nitrate_prime.png (bag front: Calcium Nitrate 17-0-0+33CaO); SDS 'Haifa Cal Prime SDS.pdf' v1 2016-11-07 (anhydrous calcium nitrate min 96%)"
+   },
+   {
+    "analysis": {
+     "K2O": 34,
+     "P2O5": 52
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Haifa Multi-MKP 0-52-34",
+    "notes": "Mono-potassium phosphate.",
+    "source": "Dropbox Haifa/0-52-34_mkp_Label.pdf (= Haifa-MKP_Product-Info.pdf); SDS Haifa MKP SDS 8-16-21.pdf"
+   },
+   {
+    "analysis": {
+     "K2O": 51,
+     "S": 18
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Haifa SOP Greenhouse Grade 0-0-51",
+    "notes": "Sheet prints SO3 45% and S 18% directly; S value used as printed. Values listed as 'Typical'.",
+    "source": "Dropbox Haifa/Haifa SOP GG tech data sheet.pdf (updated June 2018)"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.haifa-group.com"
+ },
+ "Hydrodynamics": {
+  "products": [
+   {
+    "analysis": {
+     "B": 0.0016,
+     "Ca": 1,
+     "Co": 0.0005,
+     "Cu": 0.002,
+     "Fe": 0.03,
+     "K2O": 1,
+     "Mg": 0.2,
+     "Mn": 0.005,
+     "Mo": 0.0003,
+     "NH4": 0.2,
+     "NO3": 0.8,
+     "P2O5": 0.6,
+     "S": 0.12,
+     "Zn": 0.003
+    },
+    "density": 1.1,
+    "liquid": true,
+    "name": "Clonex Clone Solution 1-0.6-1",
+    "notes": "Label net weight 2.4 lb per 946 mL (~1.15) - SDS value used. Dose 5-10 mL/L. Contains 0.01% vitamin B1.",
+    "source": "Dropbox Hydrodynamics/CCS_Qt_1.pdf (1 qt label, F1507); density from Clonex-Clone-Solution-SDS_EN_052622.pdf v1.2 (relative density 1.1)"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.hydrodynamicsintl.com"
+ },
+ "Hydroponic Research": {
+  "products": [
+   {
+    "analysis": {
+     "B": 0.02,
+     "Ca": 11,
+     "Fe": 0.3,
+     "Mn": 0.3,
+     "Mo": 0.008,
+     "NH4": 1,
+     "NO3": 7
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Hydroponic Research DOS Part A 8-0-0",
+    "notes": "Brochure text extraction interleaves the A and B panels; values assigned by N-P-K (8-0-0). Label also states 0.3% chelated Fe and only 0.1% chelated Mn. No Cu or Zn guaranteed on A (SDS lists none). Stock: 1 lb powder per 1 gal water.",
+    "source": "Dropbox Hydroponic Research/DOS_Brochure.pdf (current 'better base' brochure, label panel)"
+   },
+   {
+    "analysis": {
+     "K2O": 10,
+     "Mg": 3,
+     "P2O5": 3,
+     "S": 6
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Hydroponic Research DOS Part B 0-3-10",
+    "notes": "No micronutrients guaranteed on B in the brochure. Verify against a bag label if Cu/Zn matter: neither part as printed guarantees Cu or Zn.",
+    "source": "Dropbox Hydroponic Research/DOS_Brochure.pdf"
+   }
+  ],
+  "programs": [],
+  "website": "https://hydroponic-research.com"
+ },
+ "ICL": {
+  "products": [
+   {
+    "analysis": {
+     "K2O": 20,
+     "P2O5": 60
+    },
+    "density": null,
+    "liquid": false,
+    "name": "ICL PeKacid 0-60-20",
+    "notes": "Derived from monopotassium phosphate and phosphoric acid (potassium pentahydrogen bis(phosphate)); acidic, pH 2.2. Label states Cl<0.007%.",
+    "source": "Dropbox ICL/PeKacid_0-60-20_Canada-Sticker_Placement.pdf (US/CA label F1789, REV.3); SDS 10433_4185.pdf rev 2021-07-18"
+   },
+   {
+    "analysis": {
+     "B": 1.35,
+     "Cu": 2.3,
+     "Fe": 7.5,
+     "Mn": 8.0,
+     "Mo": 0.04,
+     "S": 13.0,
+     "Zn": 4.5
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Peters Professional S.T.E.M.",
+    "notes": "Sulfate micronutrient mix. Derived from magnesium sulfate but no Mg guarantee is printed, so Mg omitted.",
+    "source": "Dropbox ICL/Peters-Professional-STEM-G99900-Product-Sheet.pdf (2017, SKU E99900/G99900)"
+   }
+  ],
+  "programs": [],
+  "website": "https://icl-growingsolutions.com"
+ },
+ "Nectar of the Gods": {
+  "products": [
+   {
+    "analysis": {
+     "Ca": 4.0,
+     "P2O5": 0.5
+    },
+    "density": 1.27,
+    "liquid": true,
+    "name": "Nectar for the Gods Demeter's Destiny 0-0.5-0",
+    "notes": "Density from label: 128 fl oz / 3.78 L, net weight 4.81 kg. Derived from calcium phosphate. Dose 1 tsp/gal.",
+    "source": "Dropbox Nectar of the Gods/demeters-destiny-back.png (F-1819); SDS Demeter's-Destiny-Liquid-Calcium.pdf rev 04/24/2018"
+   }
+  ],
+  "programs": [],
+  "website": "https://oregonsonly.com"
+ },
+ "Rare Dankness": {
+  "products": [
+   {
+    "analysis": {
+     "Ca": 19.0,
+     "NH4": 1.0,
+     "NO3": 14.5
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Rare Dankness Base 15.5-0-0+19 Ca",
+    "notes": "Derived from ammonium calcium nitrate double salt.",
+    "source": "Dropbox Rare Dankness/BASE RDNBAS25_2-1-1024x1024.jpg.webp (25 lb label)"
+   },
+   {
+    "analysis": {
+     "B": 0.15,
+     "Cu": 0.03,
+     "Fe": 0.36,
+     "K2O": 14.0,
+     "Mg": 2.1,
+     "Mn": 0.15,
+     "Mo": 0.005,
+     "NH4": 6.62,
+     "NO3": 9.38,
+     "P2O5": 7.0,
+     "S": 2.9,
+     "Zn": 0.07
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Rare Dankness Veg 16-7-14",
+    "notes": "",
+    "source": "Dropbox Rare Dankness/veg_5.jpg (25 lb label)"
+   },
+   {
+    "analysis": {
+     "B": 0.03,
+     "Cu": 0.02,
+     "Fe": 0.5,
+     "K2O": 19.0,
+     "Mg": 2.69,
+     "Mn": 0.05,
+     "Mo": 0.001,
+     "NH4": 3.3,
+     "NO3": 6.7,
+     "P2O5": 10.0,
+     "S": 3.54,
+     "Zn": 0.07
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Rare Dankness Bloom 10-10-19",
+    "notes": "",
+    "source": "Dropbox Rare Dankness/BLOOM RDNBLM6LB_3-800x800.jpg.webp (6 lb label)"
+   },
+   {
+    "analysis": {
+     "K2O": 32.0
+    },
+    "density": null,
+    "liquid": false,
+    "name": "Rare Dankness Fortify 0-0-32",
+    "notes": "Derived from potassium silicate. Si is NOT guaranteed on the label, so it is omitted (the user's own Breakdown.xlsx assumed 11% Si; not used).",
+    "source": "Dropbox Rare Dankness/FORTIFY RDNFORT6LB_3-1-800x800.jpg.webp (6 lb label)"
+   }
+  ],
+  "programs": [
+   {
+    "name": "Rare Dankness Feeding Schedule (grams per gallon)",
+    "notes": "Doses in g/gal (dry). Label EC tables: 1.0-2.2 EC = 500-1100 ppm (500 scale).",
+    "per": "gal",
+    "source": "Dropbox Rare Dankness/Rare_Dankness_Nutrients_Feed_Charts_2020.pdf (1-gallon grams chart); same numbers printed on Base 25 lb label",
+    "stages": [
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 1.13,
+       "Rare Dankness Fortify 0-0-32": 1,
+       "Rare Dankness Veg 16-7-14": 4.25
+      },
+      "name": "Veg Week 1"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 1.3,
+       "Rare Dankness Fortify 0-0-32": 1,
+       "Rare Dankness Veg 16-7-14": 4.86
+      },
+      "name": "Veg Week 2"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 1.46,
+       "Rare Dankness Fortify 0-0-32": 1,
+       "Rare Dankness Veg 16-7-14": 5.47
+      },
+      "name": "Veg Week 3"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 1.45,
+       "Rare Dankness Fortify 0-0-32": 1,
+       "Rare Dankness Veg 16-7-14": 5.47
+      },
+      "name": "Veg Week 4"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 2.51,
+       "Rare Dankness Bloom 10-10-19": 5.61,
+       "Rare Dankness Fortify 0-0-32": 1
+      },
+      "name": "Bloom Week 1"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 2.87,
+       "Rare Dankness Bloom 10-10-19": 6.41,
+       "Rare Dankness Fortify 0-0-32": 2
+      },
+      "name": "Bloom Week 2"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 3.32,
+       "Rare Dankness Bloom 10-10-19": 7.21,
+       "Rare Dankness Fortify 0-0-32": 2
+      },
+      "name": "Bloom Week 3"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 3.32,
+       "Rare Dankness Bloom 10-10-19": 7.21,
+       "Rare Dankness Fortify 0-0-32": 2
+      },
+      "name": "Bloom Week 4"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 3.32,
+       "Rare Dankness Bloom 10-10-19": 7.21,
+       "Rare Dankness Fortify 0-0-32": 2
+      },
+      "name": "Bloom Week 5"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 3.32,
+       "Rare Dankness Bloom 10-10-19": 7.21,
+       "Rare Dankness Fortify 0-0-32": 1
+      },
+      "name": "Bloom Week 6"
+     },
+     {
+      "doses": {
+       "Rare Dankness Base 15.5-0-0+19 Ca": 1.79,
+       "Rare Dankness Bloom 10-10-19": 4.01
+      },
+      "name": "Bloom Week 7"
+     },
+     {
+      "doses": {},
+      "name": "Bloom Week 8"
+     }
+    ]
+   }
+  ],
+  "website": "https://www.raredanknessnutrients.com"
+ },
+ "Rock Nutrients": {
+  "products": [
+   {
+    "analysis": {
+     "K2O": 8,
+     "P2O5": 7
+    },
+    "density": 1.19,
+    "liquid": true,
+    "name": "Rock Resinator Heavy Yields 0-7-8",
+    "notes": "Density from label net weight 1.19 kg per 1 L; SDS gives SG 1.0-1.1. Derived from monopotassium phosphate, potassium hydroxide. Label dose 1-2 mL/L from bloom week 2.",
+    "source": "Dropbox Rock Nutrients/915GS9y1gpL._AC_SL1500_.jpg (1 L back label, F1914); SDS Resinator_3187.pdf (2015)"
+   }
+  ],
+  "programs": [],
+  "website": "https://rocknutrients.com"
+ },
+ "TPS Nutrients": {
+  "products": [
+   {
+    "analysis": {
+     "B": 0.005,
+     "Ca": 2.1,
+     "Cu": 0.005,
+     "Fe": 0.02,
+     "K2O": 5.1,
+     "Mg": 0.75,
+     "Mn": 0.015,
+     "NO3": 3.6,
+     "P2O5": 3.0,
+     "S": 0.08,
+     "Zn": 0.008
+    },
+    "density": null,
+    "liquid": true,
+    "name": "TPS Nutrients Ultra Grow 3.6-3.0-5.1",
+    "notes": "Label gives only volume (1 qt), no weight or SG; density null. Small print read from product photo.",
+    "source": "/Growing/Product Labels & MSDS/TPS Nutrients/81um9UplxHL._SL1500_.jpg (retail bottle image, 1 qt)"
+   },
+   {
+    "analysis": {
+     "B": 0.002,
+     "Ca": 2.0,
+     "Cu": 0.003,
+     "Fe": 0.01,
+     "Mg": 0.6,
+     "Mn": 0.004,
+     "NO3": 2.0,
+     "Zn": 0.004
+    },
+    "density": null,
+    "liquid": true,
+    "name": "TPS Plant Foods Calcium Nitrate 2-0-0",
+    "notes": "Label says '8 Fl Oz - Net Wt. 0.5 lbs' (would imply ~0.96 g/mL, implausible for a Ca nitrate solution, so not used); density null. Sold under TPS Plant Foods sub-brand. Dosed 2 tsp/gal.",
+    "source": "/Growing/Product Labels & MSDS/TPS Nutrients/81pEgbMisrL._SL1500_.jpg (retail bottle image, 'TPS Plant Foods' brand)"
+   }
+  ],
+  "programs": [],
+  "website": "https://tpsnutrients.com"
+ },
+ "Yara": {
+  "products": [
+   {
+    "analysis": {
+     "Ca": 19.0,
+     "NH4": 1.0,
+     "NO3": 14.5
+    },
+    "density": null,
+    "liquid": false,
+    "name": "YaraLiva Calcinit Greenhouse/Solution Grade 15.5-0-0",
+    "notes": "Derived from ammonium calcium nitrate double salt.",
+    "source": "Dropbox Yara/YaraLivaCalcinitBulk0218PA34IU82A-R3.pdf (US bulk label F1106)"
+   }
+  ],
+  "programs": [],
+  "website": "https://www.yara.us"
+ }
+}

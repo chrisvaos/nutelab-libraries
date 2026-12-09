@@ -27,14 +27,15 @@
     "K2O": 0.5,
     "NH4": 1.0,
     "P2O5": 2,
-    "Si": 0.66
+    "Si": 0.66,
+    "Zn": 0.3
    },
    "density": 1.0,
    "id": "power-si-bloom",
    "keywords": "PowerSi",
    "liquid": true,
    "name": "Power Si Bloom 1-2-0.5",
-   "source": "Unconfirmed: guaranteed analysis from a retailer search listing (htgsupply.com); density not published, 1.0 assumed. N form not stated, entered as NH4"
+   "source": "Power Si Bloom label (maintainer's label archive); 0.8% urea + 0.2% other N entered as NH4; density not published (SDS range 1.08-1.15), 1.0 assumed"
   }
  ],
  "version": 1

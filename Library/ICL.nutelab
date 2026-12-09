@@ -1,0 +1,36 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "icl",
+  "name": "ICL",
+  "website": "https://icl-growingsolutions.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "K2O": 20,
+    "P2O5": 60
+   },
+   "id": "icl-pekacid-0-60-20",
+   "keywords": "ICL",
+   "name": "ICL PeKacid 0-60-20",
+   "source": "Dropbox ICL/PeKacid_0-60-20_Canada-Sticker_Placement.pdf (US/CA label F1789, REV.3); SDS 10433_4185.pdf rev 2021-07-18. Derived from monopotassium phosphate and phosphoric acid (potassium pentahydrogen bis(phosphate)); acidic, pH 2.2. Label states Cl<0.007%."
+  },
+  {
+   "analysis": {
+    "B": 1.35,
+    "Cu": 2.3,
+    "Fe": 7.5,
+    "Mn": 8.0,
+    "Mo": 0.04,
+    "S": 13.0,
+    "Zn": 4.5
+   },
+   "id": "peters-professional-s-t-e-m",
+   "keywords": "ICL",
+   "name": "Peters Professional S.T.E.M.",
+   "source": "Dropbox ICL/Peters-Professional-STEM-G99900-Product-Sheet.pdf (2017, SKU E99900/G99900). Sulfate micronutrient mix. Derived from magnesium sulfate but no Mg guarantee is printed, so Mg omitted."
+  }
+ ],
+ "version": 1
+}

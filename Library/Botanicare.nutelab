@@ -1,0 +1,25 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "botanicare",
+  "name": "Botanicare",
+  "website": "https://www.botanicare.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 3.2,
+    "Fe": 0.1,
+    "Mg": 1.2,
+    "NO3": 2.0
+   },
+   "density": 1.0,
+   "id": "botanicare-cal-mag",
+   "keywords": "Botanicare",
+   "liquid": true,
+   "name": "Botanicare Cal-Mag",
+   "source": "Dropbox /Growing/Product Labels & MSDS/Botanicare/Cal-Mag Label.png (label screenshot); SDS Cal-Mag v1 04/15/2016. Label gives only total N 2.0% (no split) -> put in NH4 per rule; SDS ingredients are calcium ammonium nitrate + magnesium nitrate, so most N is really nitrate. SDS relative density 'Not available'. Label rate 5 mL/gal. Possibly the older 'Cal-Mag' (not Cal-Mag Plus). N moved to nitrate: the SDS shows it is nitrate N.. Density not published; 1.0 assumed"
+  }
+ ],
+ "version": 1
+}

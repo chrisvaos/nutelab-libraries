@@ -1,0 +1,46 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "elite-nutrients",
+  "name": "Elite Nutrients",
+  "website": "https://www.elitegardenwholesale.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.01,
+    "Ca": 5.0,
+    "Co": 0.0004,
+    "Cu": 0.01,
+    "Fe": 0.1,
+    "K2O": 1.0,
+    "Mn": 0.05,
+    "Mo": 0.0008,
+    "NH4": 0.3,
+    "NO3": 3.7,
+    "Zn": 0.01
+   },
+   "density": 1.15,
+   "id": "elite-base-nutrient-a-4-0-1",
+   "keywords": "Elite Nutrients",
+   "liquid": true,
+   "name": "Elite Base Nutrient A 4-0-1",
+   "source": "/Growing/Product Labels & MSDS/Elite Nutrients/58765865721__D68328D0-CB7A-43CB-9B3B-2EBD34FF698B.JPG (bottle photo); SG ~1.15 from Elite_Base_Nutrient_A_SDS.pdf (12/16/2015). SG printed as '~1.15'."
+  },
+  {
+   "analysis": {
+    "K2O": 4,
+    "Mg": 1.5,
+    "P2O5": 5,
+    "S": 2.3
+   },
+   "density": 1.24,
+   "id": "elite-base-nutrient-b-0-5-4",
+   "keywords": "Elite Nutrients",
+   "liquid": true,
+   "name": "Elite Base Nutrient B 0-5-4",
+   "source": "/Growing/Product Labels & MSDS/Elite Nutrients/58765866771__15DE76FC-6DBE-4E3A-974D-AD16FE36899C.JPG (bottle photo); SG ~1.24 from Elite_Base_Nutrient_B_SDS.pdf (12/16/2015). SG printed as '~1.24'."
+  }
+ ],
+ "version": 1
+}

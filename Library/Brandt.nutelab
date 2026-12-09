@@ -1,0 +1,29 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "brandt",
+  "name": "Brandt",
+  "website": "https://www.brandt.co"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Fe": 13.2
+   },
+   "id": "brandt-sequestar-13-2-fe",
+   "keywords": "Brandt",
+   "name": "Brandt Sequestar 13.2% Fe",
+   "source": "Dropbox Brandt/brandt-sequestar-132-fe-label.pdf (specimen label 2018-08). Fe EDTA chelate. Sodium from the EDTA salt is not guaranteed, so Na omitted."
+  },
+  {
+   "analysis": {
+    "Fe": 11.0
+   },
+   "id": "brandt-sequestar-11-fe-dtpa",
+   "keywords": "Brandt",
+   "name": "Brandt Sequestar 11% Fe DTPA",
+   "source": "Dropbox Brandt/brandt-sequestar-11-fe-dtpa-label.pdf (specimen label 2018-08); SDS brandt-sequestar-11-fe-dtpa-sds.pdf not read. Fe DTPA chelate. Na not guaranteed, omitted."
+  }
+ ],
+ "version": 1
+}

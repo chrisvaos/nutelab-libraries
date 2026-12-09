@@ -17,6 +17,14 @@
    "stages": 0
   },
   {
+   "file": "Ambrosia Cropz.nutelab",
+   "brand": "Ambrosia Cropz",
+   "kind": "feed programs",
+   "products": 4,
+   "programs": 1,
+   "stages": 22
+  },
+  {
    "file": "Americore.nutelab",
    "brand": "Americore",
    "kind": "feed programs",
@@ -31,6 +39,22 @@
    "products": 3,
    "programs": 5,
    "stages": 46
+  },
+  {
+   "file": "Botanicare.nutelab",
+   "brand": "Botanicare",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Brandt.nutelab",
+   "brand": "Brandt",
+   "kind": "products",
+   "products": 2,
+   "programs": 0,
+   "stages": 0
   },
   {
    "file": "CropSalt.nutelab",
@@ -57,10 +81,58 @@
    "stages": 2
   },
   {
+   "file": "Dutch Master.nutelab",
+   "brand": "Dutch Master",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "DYNA-GRO.nutelab",
+   "brand": "DYNA-GRO",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Elite Nutrients.nutelab",
+   "brand": "Elite Nutrients",
+   "kind": "products",
+   "products": 2,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Europonic.nutelab",
+   "brand": "Europonic",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Eurosolids.nutelab",
+   "brand": "Eurosolids",
+   "kind": "products",
+   "products": 3,
+   "programs": 0,
+   "stages": 0
+  },
+  {
    "file": "FloraFlex.nutelab",
    "brand": "FloraFlex",
    "kind": "products",
    "products": 4,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "FoxFarm.nutelab",
+   "brand": "FoxFarm",
+   "kind": "products",
+   "products": 1,
    "programs": 0,
    "stages": 0
   },
@@ -79,6 +151,22 @@
    "products": 12,
    "programs": 9,
    "stages": 72
+  },
+  {
+   "file": "Grow More.nutelab",
+   "brand": "Grow More",
+   "kind": "products",
+   "products": 3,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Haifa.nutelab",
+   "brand": "Haifa",
+   "kind": "products",
+   "products": 3,
+   "programs": 0,
+   "stages": 0
   },
   {
    "file": "Heavy 16.nutelab",
@@ -103,6 +191,30 @@
    "products": 10,
    "programs": 1,
    "stages": 11
+  },
+  {
+   "file": "Hydrodynamics.nutelab",
+   "brand": "Hydrodynamics",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Hydroponic Research.nutelab",
+   "brand": "Hydroponic Research",
+   "kind": "products",
+   "products": 2,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "ICL.nutelab",
+   "brand": "ICL",
+   "kind": "products",
+   "products": 2,
+   "programs": 0,
+   "stages": 0
   },
   {
    "file": "Jack's Nutrients.nutelab",
@@ -161,6 +273,14 @@
    "stages": 22
   },
   {
+   "file": "Nectar of the Gods.nutelab",
+   "brand": "Nectar of the Gods",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
    "file": "Plant Life Co.nutelab",
    "brand": "Plant Life Co",
    "kind": "products",
@@ -177,6 +297,22 @@
    "stages": 0
   },
   {
+   "file": "Rare Dankness.nutelab",
+   "brand": "Rare Dankness",
+   "kind": "feed programs",
+   "products": 4,
+   "programs": 1,
+   "stages": 12
+  },
+  {
+   "file": "Rock Nutrients.nutelab",
+   "brand": "Rock Nutrients",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
    "file": "Rx Green.nutelab",
    "brand": "Rx Green",
    "kind": "products",
@@ -185,10 +321,26 @@
    "stages": 0
   },
   {
+   "file": "TPS Nutrients.nutelab",
+   "brand": "TPS Nutrients",
+   "kind": "products",
+   "products": 2,
+   "programs": 0,
+   "stages": 0
+  },
+  {
    "file": "Vital Garden Supply.nutelab",
    "brand": "Vital Garden Supply",
    "kind": "products",
    "products": 6,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Yara.nutelab",
+   "brand": "Yara",
+   "kind": "products",
+   "products": 1,
    "programs": 0,
    "stages": 0
   }

@@ -1,0 +1,35 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "hydrodynamics",
+  "name": "Hydrodynamics",
+  "website": "https://www.hydrodynamicsintl.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.0016,
+    "Ca": 1,
+    "Co": 0.0005,
+    "Cu": 0.002,
+    "Fe": 0.03,
+    "K2O": 1,
+    "Mg": 0.2,
+    "Mn": 0.005,
+    "Mo": 0.0003,
+    "NH4": 0.2,
+    "NO3": 0.8,
+    "P2O5": 0.6,
+    "S": 0.12,
+    "Zn": 0.003
+   },
+   "density": 1.1,
+   "id": "clonex-clone-solution-1-0-6-1",
+   "keywords": "Hydrodynamics",
+   "liquid": true,
+   "name": "Clonex Clone Solution 1-0.6-1",
+   "source": "Dropbox Hydrodynamics/CCS_Qt_1.pdf (1 qt label, F1507); density from Clonex-Clone-Solution-SDS_EN_052622.pdf v1.2 (relative density 1.1). Label net weight 2.4 lb per 946 mL (~1.15) - SDS value used. Dose 5-10 mL/L. Contains 0.01% vitamin B1."
+  }
+ ],
+ "version": 1
+}

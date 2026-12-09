@@ -1,0 +1,50 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "tps-nutrients",
+  "name": "TPS Nutrients",
+  "website": "https://tpsnutrients.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.005,
+    "Ca": 2.1,
+    "Cu": 0.005,
+    "Fe": 0.02,
+    "K2O": 5.1,
+    "Mg": 0.75,
+    "Mn": 0.015,
+    "NO3": 3.6,
+    "P2O5": 3.0,
+    "S": 0.08,
+    "Zn": 0.008
+   },
+   "density": 1.0,
+   "id": "tps-nutrients-ultra-grow-3-6-3-0-5-1",
+   "keywords": "TPS Nutrients",
+   "liquid": true,
+   "name": "TPS Nutrients Ultra Grow 3.6-3.0-5.1",
+   "source": "/Growing/Product Labels & MSDS/TPS Nutrients/81um9UplxHL._SL1500_.jpg (retail bottle image, 1 qt). Label gives only volume (1 qt), no weight or SG; density null. Small print read from product photo.. Density not published; 1.0 assumed"
+  },
+  {
+   "analysis": {
+    "B": 0.002,
+    "Ca": 2.0,
+    "Cu": 0.003,
+    "Fe": 0.01,
+    "Mg": 0.6,
+    "Mn": 0.004,
+    "NO3": 2.0,
+    "Zn": 0.004
+   },
+   "density": 1.0,
+   "id": "tps-plant-foods-calcium-nitrate-2-0-0",
+   "keywords": "TPS Nutrients",
+   "liquid": true,
+   "name": "TPS Plant Foods Calcium Nitrate 2-0-0",
+   "source": "/Growing/Product Labels & MSDS/TPS Nutrients/81pEgbMisrL._SL1500_.jpg (retail bottle image, 'TPS Plant Foods' brand). Label says '8 Fl Oz - Net Wt. 0.5 lbs' (would imply ~0.96 g/mL, implausible for a Ca nitrate solution, so not used); density null. Sold under TPS Plant Foods sub-brand. Dosed 2 tsp/gal.. Density not published; 1.0 assumed"
+  }
+ ],
+ "version": 1
+}

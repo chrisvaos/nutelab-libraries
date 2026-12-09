@@ -1,0 +1,23 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "rock-nutrients",
+  "name": "Rock Nutrients",
+  "website": "https://rocknutrients.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "K2O": 8,
+    "P2O5": 7
+   },
+   "density": 1.19,
+   "id": "rock-resinator-heavy-yields-0-7-8",
+   "keywords": "Rock Nutrients",
+   "liquid": true,
+   "name": "Rock Resinator Heavy Yields 0-7-8",
+   "source": "Dropbox Rock Nutrients/915GS9y1gpL._AC_SL1500_.jpg (1 L back label, F1914); SDS Resinator_3187.pdf (2015). Density from label net weight 1.19 kg per 1 L; SDS gives SG 1.0-1.1. Derived from monopotassium phosphate, potassium hydroxide. Label dose 1-2 mL/L from bloom week 2."
+  }
+ ],
+ "version": 1
+}

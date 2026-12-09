@@ -1,0 +1,38 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "hydroponic-research",
+  "name": "Hydroponic Research",
+  "website": "https://hydroponic-research.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.02,
+    "Ca": 11,
+    "Fe": 0.3,
+    "Mn": 0.3,
+    "Mo": 0.008,
+    "NH4": 1,
+    "NO3": 7
+   },
+   "id": "hydroponic-research-dos-part-a-8-0-0",
+   "keywords": "Hydroponic Research",
+   "name": "Hydroponic Research DOS Part A 8-0-0",
+   "source": "Dropbox Hydroponic Research/DOS_Brochure.pdf (current 'better base' brochure, label panel). Brochure text extraction interleaves the A and B panels; values assigned by N-P-K (8-0-0). Label also states 0.3% chelated Fe and only 0.1% chelated Mn. No Cu or Zn guaranteed on A (SDS lists none). Stock: 1 lb powder per 1 gal water."
+  },
+  {
+   "analysis": {
+    "K2O": 10,
+    "Mg": 3,
+    "P2O5": 3,
+    "S": 6
+   },
+   "id": "hydroponic-research-dos-part-b-0-3-10",
+   "keywords": "Hydroponic Research",
+   "name": "Hydroponic Research DOS Part B 0-3-10",
+   "source": "Dropbox Hydroponic Research/DOS_Brochure.pdf. No micronutrients guaranteed on B in the brochure. Verify against a bag label if Cu/Zn matter: neither part as printed guarantees Cu or Zn."
+  }
+ ],
+ "version": 1
+}

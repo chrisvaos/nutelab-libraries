@@ -1,0 +1,180 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Rare Dankness",
+   "id": "rare-dankness-feeding-schedule-grams-per-gallon",
+   "name": "Rare Dankness Feeding Schedule (grams per gallon)",
+   "notes": "Doses in g/gal (dry). Label EC tables: 1.0-2.2 EC = 500-1100 ppm (500 scale).",
+   "per": "gal",
+   "products": [
+    "rare-dankness-base-15-5-0-0-19-ca",
+    "rare-dankness-bloom-10-10-19",
+    "rare-dankness-fortify-0-0-32",
+    "rare-dankness-veg-16-7-14"
+   ],
+   "source": "Dropbox Rare Dankness/Rare_Dankness_Nutrients_Feed_Charts_2020.pdf (1-gallon grams chart); same numbers printed on Base 25 lb label",
+   "stages": [
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 1.13,
+      "rare-dankness-fortify-0-0-32": 1,
+      "rare-dankness-veg-16-7-14": 4.25
+     },
+     "name": "Veg Week 1"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 1.3,
+      "rare-dankness-fortify-0-0-32": 1,
+      "rare-dankness-veg-16-7-14": 4.86
+     },
+     "name": "Veg Week 2"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 1.46,
+      "rare-dankness-fortify-0-0-32": 1,
+      "rare-dankness-veg-16-7-14": 5.47
+     },
+     "name": "Veg Week 3"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 1.45,
+      "rare-dankness-fortify-0-0-32": 1,
+      "rare-dankness-veg-16-7-14": 5.47
+     },
+     "name": "Veg Week 4"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 2.51,
+      "rare-dankness-bloom-10-10-19": 5.61,
+      "rare-dankness-fortify-0-0-32": 1
+     },
+     "name": "Bloom Week 1"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 2.87,
+      "rare-dankness-bloom-10-10-19": 6.41,
+      "rare-dankness-fortify-0-0-32": 2
+     },
+     "name": "Bloom Week 2"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 3.32,
+      "rare-dankness-bloom-10-10-19": 7.21,
+      "rare-dankness-fortify-0-0-32": 2
+     },
+     "name": "Bloom Week 3"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 3.32,
+      "rare-dankness-bloom-10-10-19": 7.21,
+      "rare-dankness-fortify-0-0-32": 2
+     },
+     "name": "Bloom Week 4"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 3.32,
+      "rare-dankness-bloom-10-10-19": 7.21,
+      "rare-dankness-fortify-0-0-32": 2
+     },
+     "name": "Bloom Week 5"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 3.32,
+      "rare-dankness-bloom-10-10-19": 7.21,
+      "rare-dankness-fortify-0-0-32": 1
+     },
+     "name": "Bloom Week 6"
+    },
+    {
+     "doses": {
+      "rare-dankness-base-15-5-0-0-19-ca": 1.79,
+      "rare-dankness-bloom-10-10-19": 4.01
+     },
+     "name": "Bloom Week 7"
+    },
+    {
+     "doses": {},
+     "name": "Bloom Week 8"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "rare-dankness",
+  "name": "Rare Dankness",
+  "website": "https://www.raredanknessnutrients.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 19.0,
+    "NH4": 1.0,
+    "NO3": 14.5
+   },
+   "id": "rare-dankness-base-15-5-0-0-19-ca",
+   "keywords": "Rare Dankness",
+   "name": "Rare Dankness Base 15.5-0-0+19 Ca",
+   "source": "Dropbox Rare Dankness/BASE RDNBAS25_2-1-1024x1024.jpg.webp (25 lb label). Derived from ammonium calcium nitrate double salt."
+  },
+  {
+   "analysis": {
+    "B": 0.15,
+    "Cu": 0.03,
+    "Fe": 0.36,
+    "K2O": 14.0,
+    "Mg": 2.1,
+    "Mn": 0.15,
+    "Mo": 0.005,
+    "NH4": 6.62,
+    "NO3": 9.38,
+    "P2O5": 7.0,
+    "S": 2.9,
+    "Zn": 0.07
+   },
+   "id": "rare-dankness-veg-16-7-14",
+   "keywords": "Rare Dankness",
+   "name": "Rare Dankness Veg 16-7-14",
+   "source": "Dropbox Rare Dankness/veg_5.jpg (25 lb label)"
+  },
+  {
+   "analysis": {
+    "B": 0.03,
+    "Cu": 0.02,
+    "Fe": 0.5,
+    "K2O": 19.0,
+    "Mg": 2.69,
+    "Mn": 0.05,
+    "Mo": 0.001,
+    "NH4": 3.3,
+    "NO3": 6.7,
+    "P2O5": 10.0,
+    "S": 3.54,
+    "Zn": 0.07
+   },
+   "id": "rare-dankness-bloom-10-10-19",
+   "keywords": "Rare Dankness",
+   "name": "Rare Dankness Bloom 10-10-19",
+   "source": "Dropbox Rare Dankness/BLOOM RDNBLM6LB_3-800x800.jpg.webp (6 lb label)"
+  },
+  {
+   "analysis": {
+    "K2O": 32.0
+   },
+   "id": "rare-dankness-fortify-0-0-32",
+   "keywords": "Rare Dankness",
+   "name": "Rare Dankness Fortify 0-0-32",
+   "source": "Dropbox Rare Dankness/FORTIFY RDNFORT6LB_3-1-800x800.jpg.webp (6 lb label). Derived from potassium silicate. Si is NOT guaranteed on the label, so it is omitted (the user's own Breakdown.xlsx assumed 11% Si; not used)."
+  }
+ ],
+ "version": 1
+}

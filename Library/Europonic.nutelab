@@ -1,0 +1,23 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "europonic",
+  "name": "Europonic",
+  "website": "https://hydrodynamicsintl.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "K2O": 4,
+    "P2O5": 4
+   },
+   "density": 1.1,
+   "id": "europonic-nitrozime-0-4-4",
+   "keywords": "Europonic",
+   "liquid": true,
+   "name": "Europonic Nitrozime 0-4-4",
+   "source": "/Growing/Product Labels & MSDS/Europonic/NitroLabel_Final_1qtREVweb.jpg (1 qt label, F 1507); SDS Europonic-Nitrozime_Hydrodynamics-SDS-US-V4.9.1 (10/30/2017). Density from label net weight 1.04 kg per 946 mL (= 1.10 g/mL); SDS gives relative density range 1.03-1.24. Seaweed extract (Ascophyllum), Hydrodynamics International."
+  }
+ ],
+ "version": 1
+}

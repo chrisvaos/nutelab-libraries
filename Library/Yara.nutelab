@@ -1,0 +1,22 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "yara",
+  "name": "Yara",
+  "website": "https://www.yara.us"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 19.0,
+    "NH4": 1.0,
+    "NO3": 14.5
+   },
+   "id": "yaraliva-calcinit-greenhouse-solution-grade-15-5-0-0",
+   "keywords": "Yara",
+   "name": "YaraLiva Calcinit Greenhouse/Solution Grade 15.5-0-0",
+   "source": "Dropbox Yara/YaraLivaCalcinitBulk0218PA34IU82A-R3.pdf (US bulk label F1106). Derived from ammonium calcium nitrate double salt."
+  }
+ ],
+ "version": 1
+}

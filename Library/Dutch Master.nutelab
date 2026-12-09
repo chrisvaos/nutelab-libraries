@@ -1,0 +1,26 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "dutch-master",
+  "name": "Dutch Master",
+  "website": "https://www.dutchmasternutrients.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Fe": 0.003,
+    "K2O": 0.2,
+    "Mg": 0.005,
+    "P2O5": 0.2,
+    "S": 0.02
+   },
+   "density": 1.0,
+   "id": "dutch-master-gold-range-liquid-light-0-0-2-0-2",
+   "keywords": "Dutch Master",
+   "liquid": true,
+   "name": "Dutch Master Gold Range Liquid Light 0-0.2-0.2",
+   "source": "/Growing/Product Labels & MSDS/Dutch Master/Gold-Range-Liquid-Light-Label.jpg (F#1644); density from GOLD_RANGE_LIQUID_LIGHT_msds.pdf (Nov 2007/2008). Foliar spray. SDS gives Specific Gravity 'Approx. 1'. Fe as EDTA chelate."
+  }
+ ],
+ "version": 1
+}

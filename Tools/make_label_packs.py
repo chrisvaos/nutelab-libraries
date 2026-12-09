@@ -74,7 +74,7 @@ packs={
 ]),
 "PowerSi":("powersi","https://power.si",[
  sub("power-si-original","Power Si Original 1-3-1",D+"Guaranteed analysis from a retailer listing (provisiongardens.com), not the maker; density not published, 1.0 assumed. Urea N entered as NH4",True,1.0,NH4=1.0,P2O5=3,K2O=1,Mo=0.008,Si=2.21),
- sub("power-si-bloom","Power Si Bloom 1-2-0.5",D+"Unconfirmed: guaranteed analysis from a retailer search listing (htgsupply.com); density not published, 1.0 assumed. N form not stated, entered as NH4",True,1.0,NH4=1.0,P2O5=2,K2O=0.5,B=0.007,Si=0.66),
+ sub("power-si-bloom","Power Si Bloom 1-2-0.5",D+"Power Si Bloom label (maintainer's label archive); 0.8% urea + 0.2% other N entered as NH4; density not published (SDS range 1.08-1.15), 1.0 assumed",True,1.0,NH4=1.0,P2O5=2,K2O=0.5,B=0.007,Zn=0.3,Si=0.66),
 ],[]),
 "Vital Garden Supply":("vital-garden-supply","https://vitalgardensupply.com",[
  sub("vital-veg","Vital Veg 5-0-2",D+"Grade from vitalgardensupply.com; density 1.13 from its SDS. Organic N entered as NH4; no other nutrients guaranteed",True,1.13,NH4=5,K2O=2),

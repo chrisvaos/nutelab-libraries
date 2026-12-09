@@ -1,0 +1,23 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "dyna-gro",
+  "name": "DYNA-GRO",
+  "website": "https://www.dyna-gro.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "K2O": 3.0,
+    "Si": 7.8
+   },
+   "density": 1.0,
+   "id": "dyna-gro-pro-tekt-0-0-3",
+   "keywords": "DYNA-GRO",
+   "liquid": true,
+   "name": "DYNA-GRO Pro-TeKt 0-0-3",
+   "source": "Dropbox Pro-TeKt-Sheet.pdf (states 'potassium (3.7%) and silicon (7.8%)'); retailer label 0-0-3 (hydrobuilder.com SUPERthrive Pro-TeKt). Conflict: product sheet says potassium 3.7% (unclear if K or K2O), label grade is 0-0-3 -> used K2O 3.0 from grade. Now sold as SUPERthrive Pro-TeKt. Rate 1 tsp/gal hydro. SDS in Dropbox not parsed for density.. Density not published; 1.0 assumed"
+  }
+ ],
+ "version": 1
+}

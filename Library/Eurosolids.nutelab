@@ -1,0 +1,62 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "eurosolids",
+  "name": "Eurosolids",
+  "website": "https://www.dutchdirect.us"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.051,
+    "Cu": 0.013,
+    "Fe": 0.124,
+    "K2O": 25,
+    "Mg": 5.5,
+    "Mn": 0.062,
+    "Mo": 0.006,
+    "NH4": 1,
+    "NO3": 4,
+    "P2O5": 7,
+    "S": 11.4,
+    "Zn": 0.013
+   },
+   "id": "eurosolids-formula-one-veg-4-7-25-9-5mgo-te",
+   "keywords": "Eurosolids",
+   "name": "Eurosolids Formula One Veg 4-7-25+9.5MgO+TE",
+   "source": "/Growing/Product Labels & MSDS/Eurosolids/Dutch Direct - Formula One 4.7.25+9_5MgO+TE TechnicalDataSheet_0_-1.pdf (18-5-2021). Mg and S taken from the elemental values printed on the sheet (MgO 9.2%, SO3 28.5% also printed). Sheet labels composition 'typical', not guaranteed. Total N printed 5% (NO3 4 + NH4 1) though grade is 4. Fe/Mn/Zn/Cu EDTA. Bulk density 1.1 g/cm3 (powder)."
+  },
+  {
+   "analysis": {
+    "B": 0.051,
+    "Cu": 0.013,
+    "Fe": 0.124,
+    "K2O": 29,
+    "Mg": 4.5,
+    "Mn": 0.062,
+    "Mo": 0.006,
+    "NH4": 1,
+    "NO3": 1,
+    "P2O5": 13,
+    "S": 12.5,
+    "Zn": 0.013
+   },
+   "id": "eurosolids-formula-one-bloom-1-13-29-7mgo-te",
+   "keywords": "Eurosolids",
+   "name": "Eurosolids Formula One Bloom 1-13-29+7MgO+TE",
+   "source": "/Growing/Product Labels & MSDS/Eurosolids/Dutch Direct - Formula One 1.13.29+7MgO+TE TechnicalDataSheet_0_-1.pdf (18-5-2021). Mg/S elemental values as printed (MgO 7.4%, SO3 31.1% also printed). 'Typical' composition. Total N printed 2% (NO3 1 + NH4 1) though grade is 1. Bulk density 1.2 g/cm3."
+  },
+  {
+   "analysis": {
+    "Ca": 18.8,
+    "NH4": 1.2,
+    "NO3": 14.3
+   },
+   "id": "van-iperen-calcium-nitrate-hg-15-5-0-0",
+   "keywords": "Eurosolids",
+   "name": "Van Iperen Calcium Nitrate HG 15.5-0-0",
+   "source": "/Growing/Product Labels & MSDS/Eurosolids/VII TDS EN LO Calcium Nitrate HG 29-9-2020 305 v2.pdf. Van Iperen product filed in the Eurosolids folder (same NL group). Ca as printed (CaO 26.3% also printed). User's calc files call it 'Calcium Nitrate (Yara)'."
+  }
+ ],
+ "version": 1
+}

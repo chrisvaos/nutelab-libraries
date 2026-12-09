@@ -1,0 +1,262 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Ambrosia Cropz",
+   "id": "ambrosia-cropz-ec-ppm-calculator-batch-mix-2021",
+   "name": "Ambrosia Cropz EC/PPM Calculator (Batch Mix 2021)",
+   "notes": "Grams per gallon. Each stage is a target EC column (ppm on 500 scale) of the official chart; Veg uses Cal+Mag+Veg, Flower uses Cal+Mag+Flower. No pH or water type stated.",
+   "per": "gal",
+   "products": [
+    "ambrosia-cropz-cal-15-0-0",
+    "ambrosia-cropz-fruit-flower-5-21-34",
+    "ambrosia-cropz-mag",
+    "ambrosia-cropz-vegetative-7-15-34"
+   ],
+   "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Batch-Mix-2021.jpg (also Batch-Mix-2021.pdf)",
+   "stages": [
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 2,
+      "ambrosia-cropz-mag": 1,
+      "ambrosia-cropz-vegetative-7-15-34": 2
+     },
+     "name": "Veg EC 1.2"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 2.3,
+      "ambrosia-cropz-mag": 1.1,
+      "ambrosia-cropz-vegetative-7-15-34": 2.3
+     },
+     "name": "Veg EC 1.4"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 2.6,
+      "ambrosia-cropz-mag": 1.3,
+      "ambrosia-cropz-vegetative-7-15-34": 2.6
+     },
+     "name": "Veg EC 1.6"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 3,
+      "ambrosia-cropz-mag": 1.5,
+      "ambrosia-cropz-vegetative-7-15-34": 3
+     },
+     "name": "Veg EC 1.8"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 3.3,
+      "ambrosia-cropz-mag": 1.6,
+      "ambrosia-cropz-vegetative-7-15-34": 3.3
+     },
+     "name": "Veg EC 2.0"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 3.6,
+      "ambrosia-cropz-mag": 1.8,
+      "ambrosia-cropz-vegetative-7-15-34": 3.6
+     },
+     "name": "Veg EC 2.2"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 4,
+      "ambrosia-cropz-mag": 2,
+      "ambrosia-cropz-vegetative-7-15-34": 4
+     },
+     "name": "Veg EC 2.4"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 4.3,
+      "ambrosia-cropz-mag": 2.2,
+      "ambrosia-cropz-vegetative-7-15-34": 4.3
+     },
+     "name": "Veg EC 2.6"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 4.6,
+      "ambrosia-cropz-mag": 2.4,
+      "ambrosia-cropz-vegetative-7-15-34": 4.6
+     },
+     "name": "Veg EC 2.8"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 5,
+      "ambrosia-cropz-mag": 2.5,
+      "ambrosia-cropz-vegetative-7-15-34": 5
+     },
+     "name": "Veg EC 3.0"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 5.3,
+      "ambrosia-cropz-mag": 2.7,
+      "ambrosia-cropz-vegetative-7-15-34": 5.3
+     },
+     "name": "Veg EC 3.2"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 5.6,
+      "ambrosia-cropz-mag": 2.9,
+      "ambrosia-cropz-vegetative-7-15-34": 5.6
+     },
+     "name": "Veg EC 3.4"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 5.9,
+      "ambrosia-cropz-mag": 3.1,
+      "ambrosia-cropz-vegetative-7-15-34": 5.9
+     },
+     "name": "Veg EC 3.6"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 2.8,
+      "ambrosia-cropz-fruit-flower-5-21-34": 2.8,
+      "ambrosia-cropz-mag": 2.4
+     },
+     "name": "Flower EC 2.0"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 3.1,
+      "ambrosia-cropz-fruit-flower-5-21-34": 3.1,
+      "ambrosia-cropz-mag": 2.6
+     },
+     "name": "Flower EC 2.2"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 3.4,
+      "ambrosia-cropz-fruit-flower-5-21-34": 3.4,
+      "ambrosia-cropz-mag": 2.9
+     },
+     "name": "Flower EC 2.4"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 3.7,
+      "ambrosia-cropz-fruit-flower-5-21-34": 3.7,
+      "ambrosia-cropz-mag": 3.1
+     },
+     "name": "Flower EC 2.6"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 4,
+      "ambrosia-cropz-fruit-flower-5-21-34": 4,
+      "ambrosia-cropz-mag": 3.4
+     },
+     "name": "Flower EC 2.8"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 4.4,
+      "ambrosia-cropz-fruit-flower-5-21-34": 4.4,
+      "ambrosia-cropz-mag": 3.8
+     },
+     "name": "Flower EC 3.0"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 5.1,
+      "ambrosia-cropz-fruit-flower-5-21-34": 5.1,
+      "ambrosia-cropz-mag": 4.4
+     },
+     "name": "Flower EC 3.5"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 5.9,
+      "ambrosia-cropz-fruit-flower-5-21-34": 5.9,
+      "ambrosia-cropz-mag": 5.1
+     },
+     "name": "Flower EC 4.0"
+    },
+    {
+     "doses": {
+      "ambrosia-cropz-cal-15-0-0": 6.6,
+      "ambrosia-cropz-fruit-flower-5-21-34": 6.6,
+      "ambrosia-cropz-mag": 5.7
+     },
+     "name": "Flower EC 4.5"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "ambrosia-cropz",
+  "name": "Ambrosia Cropz",
+  "website": "https://ambrosiacropz.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.05,
+    "Cu": 0.05,
+    "Fe": 0.2,
+    "K2O": 34,
+    "Mn": 0.05,
+    "Mo": 0.003,
+    "NH4": 0.5,
+    "NO3": 6.5,
+    "P2O5": 15,
+    "Zn": 0.04
+   },
+   "id": "ambrosia-cropz-vegetative-7-15-34",
+   "keywords": "Ambrosia Cropz",
+   "name": "Ambrosia Cropz Vegetative 7-15-34",
+   "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Veg_25LB-scaled.jpg (25 lb bag label, F002975). Dry powder. Fe/Cu/Mn/Zn chelated (Fe as DTPA)."
+  },
+  {
+   "analysis": {
+    "B": 0.05,
+    "Cu": 0.06,
+    "Fe": 0.4,
+    "K2O": 34,
+    "Mn": 0.05,
+    "Mo": 0.003,
+    "NH4": 0.5,
+    "NO3": 4.5,
+    "P2O5": 21,
+    "Zn": 0.04
+   },
+   "id": "ambrosia-cropz-fruit-flower-5-21-34",
+   "keywords": "Ambrosia Cropz",
+   "name": "Ambrosia Cropz Fruit & Flower 5-21-34",
+   "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Flower_25LB-scaled.jpg (25 lb bag label, F002975). Dry powder."
+  },
+  {
+   "analysis": {
+    "Ca": 18,
+    "NO3": 15
+   },
+   "id": "ambrosia-cropz-cal-15-0-0",
+   "keywords": "Ambrosia Cropz",
+   "name": "Ambrosia Cropz Cal 15-0-0",
+   "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Cal_25LB_print-scaled.jpg (25 lb bag label). Dry. 1% chelated Ca (Ca EDTA) within the 18%."
+  },
+  {
+   "analysis": {
+    "Fe": 0.1,
+    "Mg": 9,
+    "S": 12
+   },
+   "id": "ambrosia-cropz-mag",
+   "keywords": "Ambrosia Cropz",
+   "name": "Ambrosia Cropz Mag",
+   "source": "/Growing/Product Labels & MSDS/Ambrosia Cropz/Mag_20-LB_print-scaled.jpg (20 lb bag label). Dry. Magnesium sulfate + Fe DTPA."
+  }
+ ],
+ "version": 1
+}

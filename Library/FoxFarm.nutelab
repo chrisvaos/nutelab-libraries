@@ -1,0 +1,31 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "foxfarm",
+  "name": "FoxFarm",
+  "website": "https://foxfarm.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.02,
+    "Cu": 0.05,
+    "Fe": 0.1,
+    "K2O": 4.0,
+    "Mg": 0.6,
+    "Mn": 0.05,
+    "NH4": 2.9,
+    "NO3": 3.1,
+    "P2O5": 4.0,
+    "Zn": 0.05
+   },
+   "density": 1.222,
+   "id": "foxfarm-grow-big-6-4-4",
+   "keywords": "FoxFarm",
+   "liquid": true,
+   "name": "FoxFarm Grow Big 6-4-4",
+   "source": "foxfarm.com/?p=46478 (Grow Big Liquid Plant Food label); density from Dropbox SDS FoxFarm Grow Big rev 12/31/2015 (SG 1.222). Soil version, not Grow Big Hydro 3-2-6. Rate 10-15 mL/gal general."
+  }
+ ],
+ "version": 1
+}
