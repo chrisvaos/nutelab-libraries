@@ -1,0 +1,229 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Mills Nutrients",
+   "id": "regular-tap",
+   "name": "Mills Regular, tap water (Basis A+B only)",
+   "notes": "Basis A and B only: Start-R, C4, Ultimate PK and Vitalize are left out because Mills publishes no analysis for them. The chart's weeks run from early growth to late bloom; check the chart for which weeks are growth and which are bloom. Target EC climbs from 1.3-1.5 to 2.6-2.8, then 1.8-2.0 in the last week. Add Vitalize first, then Basis A, then Basis B; pH 5.5-6.5.",
+   "per": "L",
+   "products": [
+    "basis-a",
+    "basis-b"
+   ],
+   "source": "Mills Regular growth chart, tap water with EC 0.7 (mills-nutrients.com/growth-charts)",
+   "stages": [
+    {
+     "doses": {
+      "basis-a": 1,
+      "basis-b": 1
+     },
+     "name": "Week 1"
+    },
+    {
+     "doses": {
+      "basis-a": 1,
+      "basis-b": 1
+     },
+     "name": "Week 2"
+    },
+    {
+     "doses": {
+      "basis-a": 2,
+      "basis-b": 2
+     },
+     "name": "Week 3"
+    },
+    {
+     "doses": {
+      "basis-a": 2.5,
+      "basis-b": 2.5
+     },
+     "name": "Week 4"
+    },
+    {
+     "doses": {
+      "basis-a": 3.5,
+      "basis-b": 3.5
+     },
+     "name": "Week 5"
+    },
+    {
+     "doses": {
+      "basis-a": 4,
+      "basis-b": 4
+     },
+     "name": "Week 6"
+    },
+    {
+     "doses": {
+      "basis-a": 3.5,
+      "basis-b": 3.5
+     },
+     "name": "Week 7"
+    },
+    {
+     "doses": {
+      "basis-a": 3.5,
+      "basis-b": 3.5
+     },
+     "name": "Week 8"
+    },
+    {
+     "doses": {
+      "basis-a": 3,
+      "basis-b": 3
+     },
+     "name": "Week 9"
+    },
+    {
+     "doses": {
+      "basis-a": 3,
+      "basis-b": 3
+     },
+     "name": "Week 10"
+    },
+    {
+     "doses": {
+      "basis-a": 2,
+      "basis-b": 2
+     },
+     "name": "Week 11"
+    }
+   ]
+  },
+  {
+   "brand": "Mills Nutrients",
+   "id": "regular-osmosis",
+   "name": "Mills Regular, RO water (Basis A+B only)",
+   "notes": "Basis A and B only: Start-R, C4, Ultimate PK and Vitalize are left out because Mills publishes no analysis for them. The chart's weeks run from early growth to late bloom; check the chart for which weeks are growth and which are bloom. Add Vitalize first, then Basis A, then Basis B; pH 5.5-6.5.",
+   "per": "L",
+   "products": [
+    "basis-a",
+    "basis-b"
+   ],
+   "source": "Mills Regular growth chart, osmosis water with EC 0.0 (mills-nutrients.com/growth-charts)",
+   "stages": [
+    {
+     "doses": {
+      "basis-a": 2.5,
+      "basis-b": 2.5
+     },
+     "name": "Week 1"
+    },
+    {
+     "doses": {
+      "basis-a": 2.5,
+      "basis-b": 2.5
+     },
+     "name": "Week 2"
+    },
+    {
+     "doses": {
+      "basis-a": 4,
+      "basis-b": 4
+     },
+     "name": "Week 3"
+    },
+    {
+     "doses": {
+      "basis-a": 4,
+      "basis-b": 4
+     },
+     "name": "Week 4"
+    },
+    {
+     "doses": {
+      "basis-a": 5,
+      "basis-b": 5
+     },
+     "name": "Week 5"
+    },
+    {
+     "doses": {
+      "basis-a": 5.5,
+      "basis-b": 5.5
+     },
+     "name": "Week 6"
+    },
+    {
+     "doses": {
+      "basis-a": 5,
+      "basis-b": 5
+     },
+     "name": "Week 7"
+    },
+    {
+     "doses": {
+      "basis-a": 5,
+      "basis-b": 5
+     },
+     "name": "Week 8"
+    },
+    {
+     "doses": {
+      "basis-a": 4.5,
+      "basis-b": 4.5
+     },
+     "name": "Week 9"
+    },
+    {
+     "doses": {
+      "basis-a": 4.5,
+      "basis-b": 4.5
+     },
+     "name": "Week 10"
+    },
+    {
+     "doses": {
+      "basis-a": 3.5,
+      "basis-b": 3.5
+     },
+     "name": "Week 11"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "mills-nutrients",
+  "name": "Mills Nutrients",
+  "website": "https://mills-nutrients.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 3.645,
+    "Fe": 0.042,
+    "K2O": 1.3,
+    "NH4": 0.3,
+    "NO3": 3.2
+   },
+   "density": 1.14,
+   "id": "basis-a",
+   "keywords": "Mills Nutrients",
+   "liquid": true,
+   "name": "Mills Basis A 3.5-0-1.3",
+   "source": "Mills Basis A product datasheet v2.0 (cdn.shopify.com PDS_-_Mills_-_Basis_A_-_EN_-_2.0.pdf); Ca from CaO 5.1% x 0.7147"
+  },
+  {
+   "analysis": {
+    "B": 0.0045,
+    "Cu": 0.0025,
+    "K2O": 3.0,
+    "Mg": 0.663,
+    "Mn": 0.02,
+    "Mo": 0.001,
+    "P2O5": 4.3,
+    "S": 0.881,
+    "Zn": 0.01
+   },
+   "density": 1.1,
+   "id": "basis-b",
+   "keywords": "Mills Nutrients",
+   "liquid": true,
+   "name": "Mills Basis B 0-4.3-3",
+   "source": "Mills Basis B product datasheet v2.0 (cdn.shopify.com PDS_-_Mills_-_Basis_B_-_EN_-_2.0.pdf); Mg from MgO 1.1% x 0.6030, S from SO3 2.2% x 0.4005"
+  }
+ ],
+ "version": 1
+}

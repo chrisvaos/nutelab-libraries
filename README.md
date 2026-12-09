@@ -14,6 +14,7 @@ already there and differs, NuteLab asks which version to keep.
 | Custom Hydro | Fertilizer salts, chelates and acids, with list prices (recommended to start) |
 | General Hydroponics, Athena, Heavy 16, Jack's Nutrients, JR Crop Tech | Products and the brand's published feed charts |
 | Cutting Edge Solutions | Products and feed programs from the labels |
+| Mills Nutrients | Basis A and B from Mills' datasheets, with the Regular chart for tap and RO water (A+B only; the additives have no published analysis) |
 | HGV, Front Row Ag, Americore, MasterBlend, drip hydro, King Solomon | Products, plus a feed program marked "(estimated)" |
 | Advanced Nutrients, FloraFlex, Key Grow Solutions, Loveland Products, Rx Green | Products only |
 

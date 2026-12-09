@@ -46,6 +46,17 @@ packs={
 "Key Grow Solutions":("key-grow-solutions","https://keygrowsolutions.com",[
  sub("blue-butterfly-6-4-5","Blue Butterfly 6-4-5",D+"Blue Butterfly 1 gal label 2021 V3 (density from its net weight, 10.06 lb/gal); urea and other N entered as NH4",True,10.06/LB,NH4=6,P2O5=4,K2O=5,B=0.075,Cu=0.15,Fe=0.2,Mn=0.75,Mo=0.001,Zn=0.75),
 ],[]),
+"Mills Nutrients":("mills-nutrients","https://mills-nutrients.com",[
+ sub("basis-a","Mills Basis A 3.5-0-1.3",D+"Mills Basis A product datasheet v2.0 (cdn.shopify.com PDS_-_Mills_-_Basis_A_-_EN_-_2.0.pdf); Ca from CaO 5.1% x 0.7147",True,1.14,NO3=3.2,NH4=0.3,K2O=1.3,Ca=3.645,Fe=0.042),
+ sub("basis-b","Mills Basis B 0-4.3-3",D+"Mills Basis B product datasheet v2.0 (cdn.shopify.com PDS_-_Mills_-_Basis_B_-_EN_-_2.0.pdf); Mg from MgO 1.1% x 0.6030, S from SO3 2.2% x 0.4005",True,1.1,P2O5=4.3,K2O=3.0,Mg=0.663,S=0.881,B=0.0045,Cu=0.0025,Mn=0.02,Mo=0.001,Zn=0.01),
+],[
+ ("regular-tap","Mills Regular, tap water (Basis A+B only)",[(f"Week {i+1}",{"basis-a":v,"basis-b":v}) for i,v in enumerate([1,1,2,2.5,3.5,4,3.5,3.5,3,3,2])],
+  "L","Mills Regular growth chart, tap water with EC 0.7 (mills-nutrients.com/growth-charts)",
+  "Basis A and B only: Start-R, C4, Ultimate PK and Vitalize are left out because Mills publishes no analysis for them. The chart's weeks run from early growth to late bloom; check the chart for which weeks are growth and which are bloom. Target EC climbs from 1.3-1.5 to 2.6-2.8, then 1.8-2.0 in the last week. Add Vitalize first, then Basis A, then Basis B; pH 5.5-6.5."),
+ ("regular-osmosis","Mills Regular, RO water (Basis A+B only)",[(f"Week {i+1}",{"basis-a":v,"basis-b":v}) for i,v in enumerate([2.5,2.5,4,4,5,5.5,5,5,4.5,4.5,3.5])],
+  "L","Mills Regular growth chart, osmosis water with EC 0.0 (mills-nutrients.com/growth-charts)",
+  "Basis A and B only: Start-R, C4, Ultimate PK and Vitalize are left out because Mills publishes no analysis for them. The chart's weeks run from early growth to late bloom; check the chart for which weeks are growth and which are bloom. Add Vitalize first, then Basis A, then Basis B; pH 5.5-6.5."),
+]),
 }
 for brand,(pid,site,subs,progs) in packs.items():
     for s in subs:
@@ -53,7 +64,12 @@ for brand,(pid,site,subs,progs) in packs.items():
         if not s["liquid"]: s.pop("density",None)
     f={"format":"nutelab","version":1,"publisher":{"name":brand,"id":pid,"website":site},"substances":subs}
     if progs:
-        f["programs"]=[{"brand":brand,"id":i,"name":n,"per":"gal","products":sorted({k for _,d in st for k in d}),
-          "source":"Label mixing rate (reservoir feeding)","stages":[{"name":a,"doses":d} for a,d in st]} for i,n,st in progs]
+        f["programs"]=[]
+        for i,n,st,*more in progs:
+            per,src,notes=(more+[None,None,None])[:3]
+            pr={"brand":brand,"id":i,"name":n,"per":per or "gal","products":sorted({k for _,d in st for k in d}),
+                "source":src or "Label mixing rate (reservoir feeding)","stages":[{"name":a,"doses":d} for a,d in st]}
+            if notes: pr["notes"]=notes
+            f["programs"].append(pr)
     json.dump(f,open(os.path.join(O,brand+".nutelab"),"w"),indent=1,sort_keys=True,ensure_ascii=False)
     print(brand,len(subs),"products",len(progs),"programs")
