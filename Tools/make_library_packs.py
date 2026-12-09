@@ -249,7 +249,7 @@ def substance(p):
 # Files made by other scripts (salt suppliers) that this one keeps and lists in the index.
 OTHER_FILES = {"Custom Hydro.nutelab": ("salts", "Tools/make_customhydro_pack.py")}
 # Brand files transcribed from labels by Tools/make_label_packs.py; kept and listed like the generated ones.
-LABEL_FILES = ["CropSalt.nutelab", "PowerSi.nutelab", "Vital Garden Supply.nutelab", "Cutting Edge Solutions.nutelab", "FloraFlex.nutelab", "Key Grow Solutions.nutelab", "Mills Nutrients.nutelab", "Rx Green.nutelab"]
+LABEL_FILES = ["CropSalt.nutelab", "Plant Life Co.nutelab", "PowerSi.nutelab", "Vital Garden Supply.nutelab", "Cutting Edge Solutions.nutelab", "FloraFlex.nutelab", "Key Grow Solutions.nutelab", "Mills Nutrients.nutelab", "Rx Green.nutelab"]
 os.makedirs(OUT, exist_ok=True)
 for old in os.listdir(OUT):
     if old.endswith(".nutelab") and old not in OTHER_FILES and old not in LABEL_FILES: os.remove(os.path.join(OUT, old))

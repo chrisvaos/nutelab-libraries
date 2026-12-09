@@ -15,6 +15,7 @@ already there and differs, NuteLab asks which version to keep.
 | General Hydroponics, Athena, Heavy 16, Jack's Nutrients, JR Crop Tech | Products and the brand's published feed charts |
 | Cutting Edge Solutions | Products and feed programs from the labels |
 | CropSalt | Veg A/B, Bloom A/B and Cake from the bag labels, with the soluble feed chart |
+| Plant Life Co | Base salts, Cal-Mag, silica, finishers and micros from the labels on its product pages |
 | PowerSi, Vital Garden Supply | Additives; analyses from retailer listings or grades only (see each product's source) |
 | Mills Nutrients | Basis A and B from Mills' datasheets, with the Regular chart for tap and RO water (A+B only; the additives have no published analysis) |
 | HGV, Front Row Ag, Americore, MasterBlend, drip hydro, King Solomon | Products, plus a feed program marked "(estimated)" |

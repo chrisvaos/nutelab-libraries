@@ -84,10 +84,30 @@ packs={
  sub("vital-flower-powder","Vital Flower Powder 4-5-13",D+"Grade from vitalgardensupply.com (fish protein, sulfate of potash, bone meal). Organic N entered as NH4; Ca and S not guaranteed",NH4=4,P2O5=5,K2O=13),
  sub("vital-kelp","Vital Kelp 0.5-0-17",D+"Grade from vitalgardensupply.com (Ascophyllum nodosum, potassium hydroxide extractant). Organic N entered as NH4",NH4=0.5,K2O=17),
 ],[]),
+"Plant Life Co":("plant-life-co","https://www.plantlifeco.com",[
+ sub("ruby-grow","Ruby Grow 4-15-30",D+"Ruby Grow Plant Life Co label, plantlifeco.com product page (Dec 2026)",NO3=4,P2O5=15,K2O=30,Mg=4.9,S=8.85,B=0.05,Cu=0.02,Fe=0.25,Mn=0.04,Mo=0.01,Zn=0.03),
+ sub("emerald-bloom","Emerald Bloom 1-15-30",D+"Emerald Bloom Plant Life Co label, plantlifeco.com product page (Dec 2026)",NO3=1,P2O5=15,K2O=30,Mg=4.87,S=9.98,B=0.05,Cu=0.02,Fe=0.25,Mn=0.04,Mo=0.01,Zn=0.03),
+ sub("platinum-pro-grow","Platinum Pro Grow 18-8-16",D+"Platinum Pro Grow Plant Life Co label, plantlifeco.com product page (Dec 2026)",NO3=10.6,NH4=7.4,P2O5=8,K2O=16,Mg=2.7,S=3.55,B=0.15,Cu=0.02,Fe=0.2,Mn=0.11,Mo=0.005,Zn=0.07),
+ sub("exotic-ag-grow","Exotic Ag Grow 4-16-32",D+"Exotic Ag Grow Plant Life Co label, plantlifeco.com product page (Dec 2026)",NO3=4,P2O5=16,K2O=32,Mg=4.2,S=8.47,B=0.03,Cu=0.02,Fe=0.2,Mn=0.04,Mo=0.01,Zn=0.03),
+ sub("exotic-ag-bloom","Exotic Ag Bloom 0-16-34",D+"Exotic Ag Bloom Plant Life Co label, plantlifeco.com product page (Dec 2026)",P2O5=16,K2O=34,Mg=3.5,S=13.32,B=0.02,Cu=0.01,Fe=0.25,Mn=0.05,Mo=0.01,Zn=0.01),
+ sub("jade-grow","Jade Grow 20-5-10",D+"Jade Grow Plant Life Co label, plantlifeco.com product page (Dec 2026)",NO3=12,NH4=8,P2O5=5,K2O=10,Mg=2.7,S=2.43,B=0.02,Cu=0.05,Fe=0.1,Mn=0.05,Mo=0.0005,Zn=0.05),
+ sub("pearl-bloom","Pearl Bloom 5-20-25",D+"Pearl Bloom Plant Life Co label, plantlifeco.com product page (Dec 2026). The label's N sub-lines (6% nitrate, 4% ammoniacal) add to 10%, not the 5% total; split here 3% / 2% in that ratio. Confirm with Plant Life Co",NO3=3,NH4=2,P2O5=20,K2O=25,Mg=3.45,S=8.46,B=0.02,Cu=0.05,Fe=0.1,Mn=0.05,Mo=0.0005,Zn=0.05),
+ sub("agate-grow","Agate Grow 30-5-15",D+"Agate Grow Plant Life Co label, plantlifeco.com product page (Dec 2026); outdoor fertilizer, urea N (27.86%) entered as NH4",NO3=2.14,NH4=27.86,P2O5=5,K2O=15,S=1.7,B=0.02,Cu=0.05,Fe=0.5,Mn=0.25,Zn=0.05),
+ sub("sapphire-fe-cal-mag","Sapphire + Fe Cal Mag 5-0-0",D+"Sapphire + Fe Cal Mag Plant Life Co label, plantlifeco.com product page (Dec 2026); density 8.8 lb/gal",True,8.8/LB,NO3=5,Ca=4,Mg=2,Fe=0.15),
+ sub("topaz-finale","Topaz Finale 0-0-0 (Calcium Thiosulfate)",D+"Topaz Finale Plant Life Co label, plantlifeco.com product page (Dec 2026); density 10.43 lb/gal",True,10.43/LB,Ca=6,S=10),
+ sub("zircon-silica","Zircon Silica 2-0-10",D+"Zircon Silica Plant Life Co label, plantlifeco.com product page (Dec 2026); density 10.75 lb/gal. The label guarantees no silicon, so Si is left at 0",True,10.75/LB,NH4=2,K2O=10),
+ sub("tanzanite-defend","Tanzanite Defend 0-0-27",D+"Tanzanite Defend Plant Life Co label, plantlifeco.com product page (Dec 2026); density 12.5 lb/gal. Phosphite: its P is not guaranteed and not counted",True,12.5/LB,K2O=27),
+ sub("onyx-root-boost","Onyx Root Boost + 1-0-1",D+"Onyx Root Boost + Plant Life Co label, plantlifeco.com product page (Dec 2026); density 8.8 lb/gal; also 23% humic acids",True,8.8/LB,NH4=1,K2O=1,S=1),
+ sub("diamond-burst","Diamond Burst 1-5-5",D+"Diamond Burst Plant Life Co label, plantlifeco.com product page (Dec 2026); density 10.4 lb/gal. Mn and Zn use the label totals (its chelate sub-lines disagree)",True,10.4/LB,NO3=0.5,NH4=0.5,P2O5=5,K2O=5,B=0.001,Cu=0.002,Fe=0.005,Mn=0.002,Zn=0.007),
+ sub("crystal-finish","Crystal 2-0-0",D+"Crystal Plant Life Co label, plantlifeco.com product page (Dec 2026); density 9.0 lb/gal; N form not stated, entered as NH4; 61% glycine betaine",True,9.0/LB,NH4=2),
+ sub("terra-trace","Terra Trace Micronutrient Super Mix",D+"Terra Trace Plant Life Co label, plantlifeco.com product page (Dec 2026); density 10.8 lb/gal; glucoheptonate chelates",True,10.8/LB,Mg=1,S=3.5,B=0.02,Cu=0.25,Fe=4,Mn=1,Mo=0.005,Zn=0.6),
+ sub("tigers-eye-ph-down","Tiger's Eye pH Down (Sulfuric)",D+"Tiger's Eye pH Down Plant Life Co label, plantlifeco.com product page (Dec 2026); density 12.7 lb/gal",True,12.7/LB,S=16),
+],[]),
 }
 for brand,(pid,site,subs,progs) in packs.items():
     for s in subs:
         s["keywords"]=brand
+        if "Sulfuric" in s["name"]: s["formula"]="H2SO4"
         if not s["liquid"]: s.pop("density",None)
     f={"format":"nutelab","version":1,"publisher":{"name":brand,"id":pid,"website":site},"substances":subs}
     if progs:
