@@ -1,0 +1,828 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "General Hydroponics",
+   "id": "flora-series-3-part-aggressive",
+   "name": "Flora Series 3-Part — Aggressive",
+   "notes": "Add FloraMicro first. Week 9 is a plain-water flush.",
+   "per": "gal",
+   "products": [
+    "general-hydroponics-floramicro",
+    "general-hydroponics-floragro",
+    "general-hydroponics-florabloom"
+   ],
+   "source": "GH FloraSeries Professional 3-Part Weekly Feedchart (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 2.5,
+      "general-hydroponics-floragro": 2.5,
+      "general-hydroponics-floramicro": 2.5
+     },
+     "name": "Grow W1 Seedling/Clone"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 3.7,
+      "general-hydroponics-floragro": 4.8,
+      "general-hydroponics-floramicro": 5.2
+     },
+     "name": "Grow W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 4.8,
+      "general-hydroponics-floragro": 6.5,
+      "general-hydroponics-floramicro": 7.0
+     },
+     "name": "Grow W3 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 6.0,
+      "general-hydroponics-floragro": 8.0,
+      "general-hydroponics-floramicro": 8.5
+     },
+     "name": "Grow W4 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 8.5,
+      "general-hydroponics-floragro": 6.6,
+      "general-hydroponics-floramicro": 7.6
+     },
+     "name": "Bloom W1 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 8.5,
+      "general-hydroponics-floragro": 6.6,
+      "general-hydroponics-floramicro": 7.6
+     },
+     "name": "Bloom W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 9.5,
+      "general-hydroponics-floragro": 6.6,
+      "general-hydroponics-floramicro": 6.6
+     },
+     "name": "Bloom W3 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 9.5,
+      "general-hydroponics-floragro": 6.6,
+      "general-hydroponics-floramicro": 6.6
+     },
+     "name": "Bloom W4 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 9.5,
+      "general-hydroponics-floragro": 6.6,
+      "general-hydroponics-floramicro": 6.6
+     },
+     "name": "Bloom W5 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 5.7,
+      "general-hydroponics-floragro": 4.7,
+      "general-hydroponics-floramicro": 4.7
+     },
+     "name": "Bloom W6 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 5.7,
+      "general-hydroponics-floragro": 4.7,
+      "general-hydroponics-floramicro": 4.7
+     },
+     "name": "Bloom W7 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 4.5,
+      "general-hydroponics-floragro": 2.8,
+      "general-hydroponics-floramicro": 2.8
+     },
+     "name": "Bloom W8 Ripen"
+    }
+   ]
+  },
+  {
+   "brand": "General Hydroponics",
+   "id": "flora-series-3-part-medium",
+   "name": "Flora Series 3-Part — Medium",
+   "notes": "Add FloraMicro first. Week 9 is a plain-water flush.",
+   "per": "gal",
+   "products": [
+    "general-hydroponics-floramicro",
+    "general-hydroponics-floragro",
+    "general-hydroponics-florabloom"
+   ],
+   "source": "GH FloraSeries Professional 3-Part Weekly Feedchart (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 2.0,
+      "general-hydroponics-floragro": 2.0,
+      "general-hydroponics-floramicro": 2.0
+     },
+     "name": "Grow W1 Seedling/Clone"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 3.0,
+      "general-hydroponics-floragro": 3.8,
+      "general-hydroponics-floramicro": 4.2
+     },
+     "name": "Grow W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 3.8,
+      "general-hydroponics-floragro": 5.2,
+      "general-hydroponics-floramicro": 5.6
+     },
+     "name": "Grow W3 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 4.8,
+      "general-hydroponics-floragro": 6.4,
+      "general-hydroponics-floramicro": 6.8
+     },
+     "name": "Grow W4 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 6.8,
+      "general-hydroponics-floragro": 5.3,
+      "general-hydroponics-floramicro": 6.1
+     },
+     "name": "Bloom W1 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 6.8,
+      "general-hydroponics-floragro": 5.3,
+      "general-hydroponics-floramicro": 6.1
+     },
+     "name": "Bloom W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 7.6,
+      "general-hydroponics-floragro": 5.3,
+      "general-hydroponics-floramicro": 5.3
+     },
+     "name": "Bloom W3 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 7.6,
+      "general-hydroponics-floragro": 5.3,
+      "general-hydroponics-floramicro": 5.3
+     },
+     "name": "Bloom W4 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 7.6,
+      "general-hydroponics-floragro": 5.3,
+      "general-hydroponics-floramicro": 5.3
+     },
+     "name": "Bloom W5 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 4.5,
+      "general-hydroponics-floragro": 3.8,
+      "general-hydroponics-floramicro": 3.8
+     },
+     "name": "Bloom W6 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 4.6,
+      "general-hydroponics-floragro": 3.8,
+      "general-hydroponics-floramicro": 3.8
+     },
+     "name": "Bloom W7 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-florabloom": 3.6,
+      "general-hydroponics-floragro": 2.3,
+      "general-hydroponics-floramicro": 2.3
+     },
+     "name": "Bloom W8 Ripen"
+    }
+   ]
+  },
+  {
+   "brand": "General Hydroponics",
+   "id": "floranova-1-part-aggressive",
+   "name": "FloraNova 1-Part — Aggressive",
+   "notes": "Shake well.",
+   "per": "gal",
+   "products": [
+    "general-hydroponics-floranova-grow",
+    "general-hydroponics-floranova-bloom"
+   ],
+   "source": "GH FloraNova Professional 1-Part Weekly Feedchart (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 2.5
+     },
+     "name": "Grow W1 Seedling/Clone"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 5.0
+     },
+     "name": "Grow W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 6.0
+     },
+     "name": "Grow W3 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 7.5
+     },
+     "name": "Grow W4 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 7.5
+     },
+     "name": "Bloom W1 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 7.5
+     },
+     "name": "Bloom W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 6.3
+     },
+     "name": "Bloom W3 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 6.3
+     },
+     "name": "Bloom W4 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 6.3
+     },
+     "name": "Bloom W5 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 5.0
+     },
+     "name": "Bloom W6 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 5.0
+     },
+     "name": "Bloom W7 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 4.2
+     },
+     "name": "Bloom W8 Ripen"
+    }
+   ]
+  },
+  {
+   "brand": "General Hydroponics",
+   "id": "floranova-1-part-medium",
+   "name": "FloraNova 1-Part — Medium",
+   "notes": "Shake well.",
+   "per": "gal",
+   "products": [
+    "general-hydroponics-floranova-grow",
+    "general-hydroponics-floranova-bloom"
+   ],
+   "source": "GH FloraNova Professional 1-Part Weekly Feedchart (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 2.0
+     },
+     "name": "Grow W1 Seedling/Clone"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 4.0
+     },
+     "name": "Grow W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 4.8
+     },
+     "name": "Grow W3 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 6.0
+     },
+     "name": "Grow W4 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 6.0
+     },
+     "name": "Bloom W1 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 6.0
+     },
+     "name": "Bloom W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 5.0
+     },
+     "name": "Bloom W3 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 5.0
+     },
+     "name": "Bloom W4 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 5.0
+     },
+     "name": "Bloom W5 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 4.0
+     },
+     "name": "Bloom W6 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 4.0
+     },
+     "name": "Bloom W7 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 3.5
+     },
+     "name": "Bloom W8 Ripen"
+    }
+   ]
+  },
+  {
+   "brand": "General Hydroponics",
+   "id": "floranova-1-part-light",
+   "name": "FloraNova 1-Part — Light",
+   "notes": "Shake well.",
+   "per": "gal",
+   "products": [
+    "general-hydroponics-floranova-grow",
+    "general-hydroponics-floranova-bloom"
+   ],
+   "source": "GH FloraNova Professional 1-Part Weekly Feedchart (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 1.8
+     },
+     "name": "Grow W1 Seedling/Clone"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 3.5
+     },
+     "name": "Grow W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 4.2
+     },
+     "name": "Grow W3 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-grow": 5.3
+     },
+     "name": "Grow W4 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 5.3
+     },
+     "name": "Bloom W1 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 5.3
+     },
+     "name": "Bloom W2 Early"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 4.4
+     },
+     "name": "Bloom W3 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 4.4
+     },
+     "name": "Bloom W4 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 4.4
+     },
+     "name": "Bloom W5 Mid"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 3.5
+     },
+     "name": "Bloom W6 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 3.5
+     },
+     "name": "Bloom W7 Late"
+    },
+    {
+     "doses": {
+      "general-hydroponics-floranova-bloom": 3.0
+     },
+     "name": "Bloom W8 Ripen"
+    }
+   ]
+  },
+  {
+   "brand": "General Hydroponics",
+   "id": "maxiseries-aggressive",
+   "name": "MaxiSeries — Aggressive",
+   "per": "gal",
+   "products": [
+    "general-hydroponics-maxigro",
+    "general-hydroponics-maxibloom"
+   ],
+   "source": "GH MaxiSeries Growth Stage Feedchart (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "general-hydroponics-maxigro": 6.5
+     },
+     "name": "Grow"
+    },
+    {
+     "doses": {
+      "general-hydroponics-maxibloom": 5.5
+     },
+     "name": "Bloom"
+    }
+   ]
+  },
+  {
+   "brand": "General Hydroponics",
+   "id": "maxiseries-medium",
+   "name": "MaxiSeries — Medium",
+   "per": "gal",
+   "products": [
+    "general-hydroponics-maxigro",
+    "general-hydroponics-maxibloom"
+   ],
+   "source": "GH MaxiSeries Growth Stage Feedchart (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "general-hydroponics-maxigro": 5.2
+     },
+     "name": "Grow"
+    },
+    {
+     "doses": {
+      "general-hydroponics-maxibloom": 4.4
+     },
+     "name": "Bloom"
+    }
+   ]
+  },
+  {
+   "brand": "General Hydroponics",
+   "id": "maxiseries-light",
+   "name": "MaxiSeries — Light",
+   "per": "gal",
+   "products": [
+    "general-hydroponics-maxigro",
+    "general-hydroponics-maxibloom"
+   ],
+   "source": "GH MaxiSeries Growth Stage Feedchart (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "general-hydroponics-maxigro": 4.6
+     },
+     "name": "Grow"
+    },
+    {
+     "doses": {
+      "general-hydroponics-maxibloom": 3.9
+     },
+     "name": "Bloom"
+    }
+   ]
+  },
+  {
+   "brand": "General Hydroponics",
+   "id": "florapro-powder-standard",
+   "name": "FloraPro Powder — Standard",
+   "notes": "GH lists mL of 1 lb/gal stock per gallon; converted here to grams of powder per gallon.",
+   "per": "gal",
+   "products": [
+    "gh-florapro-calcium-micros",
+    "gh-florapro-grow",
+    "gh-florapro-bloom",
+    "gh-florapro-late-bloom"
+   ],
+   "source": "GH FloraPro Powder Standard Feed Program (generalhydroponics.com)",
+   "stages": [
+    {
+     "doses": {
+      "gh-florapro-calcium-micros": 0.839,
+      "gh-florapro-grow": 1.078
+     },
+     "name": "Propagation"
+    },
+    {
+     "doses": {
+      "gh-florapro-calcium-micros": 3.595,
+      "gh-florapro-grow": 4.194
+     },
+     "name": "Vegetative"
+    },
+    {
+     "doses": {
+      "gh-florapro-bloom": 3.775,
+      "gh-florapro-calcium-micros": 3.595,
+      "gh-florapro-late-bloom": 0.959
+     },
+     "name": "Early Flower"
+    },
+    {
+     "doses": {
+      "gh-florapro-bloom": 3.295,
+      "gh-florapro-calcium-micros": 3.175,
+      "gh-florapro-late-bloom": 1.678
+     },
+     "name": "Mid Flower"
+    },
+    {
+     "doses": {
+      "gh-florapro-bloom": 1.857,
+      "gh-florapro-calcium-micros": 2.217,
+      "gh-florapro-late-bloom": 2.876
+     },
+     "name": "Late Flower"
+    },
+    {
+     "doses": {
+      "gh-florapro-calcium-micros": 1.498,
+      "gh-florapro-late-bloom": 3.475
+     },
+     "name": "Finish"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "general-hydroponics",
+  "name": "General Hydroponics"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "K2O": 4.0,
+    "Mg": 1.5,
+    "P2O5": 5.0,
+    "S": 1.0
+   },
+   "density": 1.149,
+   "id": "general-hydroponics-florabloom",
+   "keywords": "General Hydroponics",
+   "liquid": true,
+   "name": "General Hydroponics FloraBloom",
+   "source": "GH label 0-5-4; Nute-O-Rama for density"
+  },
+  {
+   "analysis": {
+    "K2O": 6.0,
+    "Mg": 0.5,
+    "NH4": 0.25,
+    "NO3": 1.75,
+    "P2O5": 1.0
+   },
+   "density": 1.112,
+   "id": "general-hydroponics-floragro",
+   "keywords": "General Hydroponics",
+   "liquid": true,
+   "name": "General Hydroponics FloraGro",
+   "source": "GH label 2-1-6; Nute-O-Rama for density"
+  },
+  {
+   "analysis": {
+    "B": 0.01,
+    "Ca": 5.0,
+    "Cu": 0.01,
+    "Fe": 0.1,
+    "K2O": 1.0,
+    "Mn": 0.05,
+    "Mo": 0.0008,
+    "NH4": 0.3,
+    "NO3": 4.7,
+    "Zn": 0.015
+   },
+   "density": 1.227,
+   "id": "general-hydroponics-floramicro",
+   "keywords": "General Hydroponics",
+   "liquid": true,
+   "name": "General Hydroponics FloraMicro",
+   "source": "General Hydroponics label (1000bulbs.com product label PDF); Nute-O-Rama for density"
+  },
+  {
+   "analysis": {
+    "B": 0.01,
+    "Ca": 4.0,
+    "Cu": 0.01,
+    "Fe": 0.1,
+    "K2O": 10.0,
+    "Mg": 1.5,
+    "Mn": 0.03,
+    "Mo": 0.003,
+    "NH4": 0.9,
+    "NO3": 6.1,
+    "P2O5": 4.0,
+    "S": 2.0,
+    "Zn": 0.02
+   },
+   "density": 1.5,
+   "id": "general-hydroponics-floranova-grow",
+   "keywords": "General Hydroponics",
+   "liquid": true,
+   "name": "General Hydroponics FloraNova Grow",
+   "source": "General Hydroponics label (1000bulbs.com product label PDF) (GH1622); density from GH SDS (SG 1.5)"
+  },
+  {
+   "analysis": {
+    "B": 0.01,
+    "Ca": 4.0,
+    "Cu": 0.01,
+    "Fe": 0.1,
+    "K2O": 7.0,
+    "Mg": 2.0,
+    "Mn": 0.03,
+    "Mo": 0.003,
+    "NH4": 0.25,
+    "NO3": 3.75,
+    "P2O5": 8.0,
+    "S": 2.0,
+    "Zn": 0.01
+   },
+   "density": 1.5,
+   "id": "general-hydroponics-floranova-bloom",
+   "keywords": "General Hydroponics",
+   "liquid": true,
+   "name": "General Hydroponics FloraNova Bloom",
+   "source": "General Hydroponics label (1000bulbs.com product label PDF) (GH1632); density from GH SDS (SG 1.5)"
+  },
+  {
+   "analysis": {
+    "Ca": 6.0,
+    "Fe": 0.12,
+    "K2O": 14.0,
+    "Mg": 2.0,
+    "Mn": 0.05,
+    "NH4": 1.5,
+    "NO3": 8.5,
+    "P2O5": 5.0,
+    "S": 3.0
+   },
+   "id": "general-hydroponics-maxigro",
+   "keywords": "General Hydroponics",
+   "name": "General Hydroponics MaxiGro",
+   "source": "GH label 10-5-14 (Nute-O-Rama)"
+  },
+  {
+   "analysis": {
+    "Ca": 5.0,
+    "Fe": 0.1,
+    "K2O": 14.0,
+    "Mg": 3.5,
+    "NH4": 0.5,
+    "NO3": 4.5,
+    "P2O5": 15.0,
+    "S": 4.0
+   },
+   "id": "general-hydroponics-maxibloom",
+   "keywords": "General Hydroponics",
+   "name": "General Hydroponics MaxiBloom",
+   "source": "GH label 5-15-14 (Nute-O-Rama)"
+  },
+  {
+   "analysis": {
+    "B": 0.06,
+    "Ca": 17,
+    "Cu": 0.02,
+    "Fe": 0.3,
+    "Mn": 0.09,
+    "Mo": 0.007,
+    "NO3": 13.1,
+    "Zn": 0.02
+   },
+   "formula": "CaNO3+Micros",
+   "id": "gh-florapro-calcium-micros",
+   "keywords": "General Hydroponics",
+   "name": "GH FloraPro Calcium + Micros",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "K2O": 22.0,
+    "Mg": 3.5,
+    "NH4": 3,
+    "NO3": 7,
+    "P2O5": 12.0,
+    "S": 4.5
+   },
+   "formula": "Grow",
+   "id": "gh-florapro-grow",
+   "keywords": "General Hydroponics",
+   "name": "GH FloraPro Grow",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "K2O": 27.0,
+    "Mg": 5,
+    "NH4": 0.5,
+    "NO3": 6.5,
+    "P2O5": 12.0,
+    "S": 6.5
+   },
+   "formula": "Bloom",
+   "id": "gh-florapro-bloom",
+   "keywords": "General Hydroponics",
+   "name": "GH FloraPro Bloom",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "K2O": 26.0,
+    "Mg": 4,
+    "P2O5": 24.0,
+    "S": 9
+   },
+   "formula": "Late Bloom",
+   "id": "gh-florapro-late-bloom",
+   "keywords": "General Hydroponics",
+   "name": "GH FloraPro Late Bloom",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "P": 5.374
+   },
+   "density": 1.13,
+   "formula": "H3PO4",
+   "id": "gh-ph-down-phosphoric",
+   "keywords": "General Hydroponics",
+   "liquid": true,
+   "name": "GH pH Down (Phosphoric)",
+   "source": "General Hydroponics SDS: phosphoric acid, citric acid and MAP, specific gravity 1.13. Modeled as ~17% phosphoric acid (P = 17% of 31.61%); confirm with a meter."
+  }
+ ],
+ "version": 1
+}

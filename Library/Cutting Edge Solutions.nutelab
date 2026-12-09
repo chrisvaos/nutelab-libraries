@@ -1,0 +1,208 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Cutting Edge Solutions",
+   "id": "louder-powder-grow",
+   "name": "Louder Powder Grow (label rate)",
+   "per": "gal",
+   "products": [
+    "louder-powder-grow-a",
+    "louder-powder-grow-b"
+   ],
+   "source": "Label mixing rate (reservoir feeding)",
+   "stages": [
+    {
+     "doses": {
+      "louder-powder-grow-a": 4.54,
+      "louder-powder-grow-b": 4.54
+     },
+     "name": "Grow"
+    }
+   ]
+  },
+  {
+   "brand": "Cutting Edge Solutions",
+   "id": "louder-powder-bloom",
+   "name": "Louder Powder Bloom (label rate)",
+   "per": "gal",
+   "products": [
+    "louder-powder-bloom-a",
+    "louder-powder-bloom-b"
+   ],
+   "source": "Label mixing rate (reservoir feeding)",
+   "stages": [
+    {
+     "doses": {
+      "louder-powder-bloom-a": 4.54,
+      "louder-powder-bloom-b": 4.54
+     },
+     "name": "Bloom"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "cutting-edge-solutions",
+  "name": "Cutting Edge Solutions",
+  "website": "https://www.cuttingedgesolutions.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 14,
+    "Mg": 1.9,
+    "NH4": 1,
+    "NO3": 14
+   },
+   "id": "louder-powder-grow-a",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Louder Powder Grow A 15-0-0",
+   "source": "Louder Powder Grow A label, Oct 2024"
+  },
+  {
+   "analysis": {
+    "B": 0.05,
+    "Fe": 0.2,
+    "K2O": 31,
+    "Mg": 0.7,
+    "Mn": 0.13,
+    "NH4": 1.7,
+    "NO3": 6.3,
+    "P2O5": 13,
+    "S": 4
+   },
+   "id": "louder-powder-grow-b",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Louder Powder Grow B 8-13-31",
+   "source": "Louder Powder Grow B label, Oct 2024"
+  },
+  {
+   "analysis": {
+    "Ca": 14.4,
+    "Fe": 0.1,
+    "Mg": 2.26,
+    "NH4": 0.8,
+    "NO3": 13.2
+   },
+   "id": "louder-powder-bloom-a",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Louder Powder Bloom A 14-0-0",
+   "source": "Louder Powder Bloom A label, Oct 2024"
+  },
+  {
+   "analysis": {
+    "Fe": 0.2,
+    "K2O": 24,
+    "Mg": 2.8,
+    "Mn": 0.06,
+    "Mo": 0.0015,
+    "P2O5": 25,
+    "S": 6
+   },
+   "id": "louder-powder-bloom-b",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Louder Powder Bloom B 0-25-24",
+   "source": "Louder Powder Bloom B label, Oct 2024"
+  },
+  {
+   "analysis": {
+    "B": 0.026,
+    "Ca": 0.4,
+    "Cu": 0.011,
+    "Fe": 0.31,
+    "K2O": 8,
+    "Mg": 1.2,
+    "Mn": 0.29,
+    "Mo": 0.003,
+    "NH4": 6,
+    "P2O5": 3,
+    "S": 3.8,
+    "Zn": 0.02
+   },
+   "id": "ascent-grow-sp",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Ascent Grow SP 6-3-8",
+   "source": "Ascent Grow SP label, Mar 2025; N is organic (corn and soy), entered as NH4"
+  },
+  {
+   "analysis": {
+    "B": 0.027,
+    "Ca": 0.2,
+    "Cu": 0.008,
+    "Fe": 0.36,
+    "K2O": 9,
+    "Mg": 3.4,
+    "Mn": 0.31,
+    "Mo": 0.003,
+    "NH4": 5,
+    "P2O5": 4,
+    "S": 4.9,
+    "Zn": 0.04
+   },
+   "id": "ascent-bloom-sp",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Ascent Bloom SP 5-4-9",
+   "source": "Ascent Bloom SP label, Mar 2025; N is organic (corn and soy), entered as NH4"
+  },
+  {
+   "analysis": {
+    "Ca": 9.42,
+    "Fe": 0.05,
+    "Mg": 4,
+    "NH4": 0.91,
+    "NO3": 11.09,
+    "S": 4
+   },
+   "id": "cal-mag-amplified-sp",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Cal-Mag Amplified SP 12-0-0",
+   "source": "Cal-Mag Amplified SP label, Aug 2024"
+  },
+  {
+   "analysis": {
+    "Fe": 0.47,
+    "K2O": 27,
+    "Mn": 3.9,
+    "NH4": 4,
+    "S": 9.5,
+    "Zn": 0.49
+   },
+   "id": "uncle-johns-blend-sp",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Uncle John's Blend SP 4-0-27",
+   "source": "Uncle John's Blend SP label, Aug 2024; N from soy protein, entered as NH4"
+  },
+  {
+   "analysis": {
+    "K2O": 24,
+    "S": 8.5
+   },
+   "id": "sour-dee-sp",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Sour Dee SP 0-0-24",
+   "source": "Sour Dee SP label, Aug 2024"
+  },
+  {
+   "analysis": {
+    "K2O": 24,
+    "S": 8.5
+   },
+   "id": "sugaree-sp",
+   "keywords": "Cutting Edge Solutions",
+   "liquid": false,
+   "name": "Sugaree SP 0-0-24",
+   "source": "Sugaree SP label, Aug 2024"
+  }
+ ],
+ "version": 1
+}

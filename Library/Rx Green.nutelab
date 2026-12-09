@@ -1,0 +1,149 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "rx-green",
+  "name": "Rx Green",
+  "website": "https://www.rxgreentechnologies.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.14,
+    "Cu": 0.06,
+    "Fe": 0.4,
+    "K2O": 21,
+    "Mg": 7,
+    "Mn": 0.05,
+    "Mo": 0.008,
+    "NH4": 1.2,
+    "NO3": 2.8,
+    "P2O5": 16,
+    "S": 11,
+    "Zn": 0.06
+   },
+   "id": "part-a-4-16-21",
+   "keywords": "Rx Green",
+   "liquid": false,
+   "name": "Rx Green Part A 4-16-21",
+   "source": "Part A 25 lb label v1.0"
+  },
+  {
+   "analysis": {
+    "Ca": 14.6,
+    "K2O": 6,
+    "Mg": 0.8,
+    "NH4": 0.7,
+    "NO3": 13.3
+   },
+   "id": "part-b-14-0-6",
+   "keywords": "Rx Green",
+   "liquid": false,
+   "name": "Rx Green Part B 14-0-6",
+   "source": "Part B 25 lb label v1.0"
+  },
+  {
+   "analysis": {
+    "K2O": 35,
+    "NO3": 1,
+    "P2O5": 44,
+    "S": 1
+   },
+   "id": "pk-1-44-35",
+   "keywords": "Rx Green",
+   "liquid": false,
+   "name": "Rx Green PK 1-44-35",
+   "source": "PK 25 lb label v1.0"
+  },
+  {
+   "analysis": {
+    "Ca": 5.2,
+    "K2O": 2,
+    "Mg": 0.5,
+    "NH4": 0.19,
+    "NO3": 3.81
+   },
+   "density": 1.2103055721989213,
+   "id": "grow-a-2",
+   "keywords": "Rx Green",
+   "liquid": true,
+   "name": "Rx Green Grow A 2.0 4-0-2",
+   "source": "Grow A 2.0 label 9/30/24"
+  },
+  {
+   "analysis": {
+    "K2O": 4,
+    "Mg": 2.2,
+    "Mo": 0.002,
+    "NO3": 1,
+    "P2O5": 2,
+    "S": 2
+   },
+   "density": 1.102456560814859,
+   "id": "grow-b-2",
+   "keywords": "Rx Green",
+   "liquid": true,
+   "name": "Rx Green Grow B 2.0 1-2-4",
+   "source": "Grow B 2.0 label 9/30/24"
+  },
+  {
+   "analysis": {
+    "Ca": 3,
+    "K2O": 2,
+    "Mo": 0.002,
+    "NH4": 0.17,
+    "NO3": 2.83
+   },
+   "density": 1.1264230077890953,
+   "id": "bloom-a-2",
+   "keywords": "Rx Green",
+   "liquid": true,
+   "name": "Rx Green Bloom A 2.0 3-0-2",
+   "source": "Bloom A 2.0 label 9/30/24"
+  },
+  {
+   "analysis": {
+    "K2O": 7,
+    "Mg": 1,
+    "NO3": 1,
+    "P2O5": 8,
+    "S": 1
+   },
+   "density": 1.1863391252246853,
+   "id": "bloom-b-2",
+   "keywords": "Rx Green",
+   "liquid": true,
+   "name": "Rx Green Bloom B 2.0 1-8-7",
+   "source": "Bloom B 2.0 label 9/30/24"
+  },
+  {
+   "analysis": {
+    "Ca": 2.2,
+    "K2O": 6,
+    "NH4": 0.13,
+    "NO3": 0.87,
+    "P2O5": 15
+   },
+   "density": 1.2462552426602755,
+   "id": "bulk-2",
+   "keywords": "Rx Green",
+   "liquid": true,
+   "name": "Rx Green Bulk 2.0 1-15-6",
+   "source": "Bulk 2.0 label 9/30/24"
+  },
+  {
+   "analysis": {
+    "Ca": 4,
+    "K2O": 1,
+    "NH4": 0.24,
+    "NO3": 2.76
+   },
+   "density": 1.2342720191731575,
+   "id": "e-plus-2",
+   "keywords": "Rx Green",
+   "liquid": true,
+   "name": "Rx Green E-Plus 2.0 3-0-1",
+   "source": "E-Plus 2.0 label 9/30/24"
+  }
+ ],
+ "version": 1
+}

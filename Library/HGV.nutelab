@@ -1,0 +1,89 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "HGV",
+   "id": "hgv",
+   "name": "HGV (estimated)",
+   "notes": "Estimated by NuteLab from a grower's comparison sheet; not published by HGV.",
+   "per": "gal",
+   "products": [
+    "hgv-base-19-ca",
+    "hgv-growth",
+    "hgv-bloom"
+   ],
+   "source": "Estimated: back-calculated from a grower's nutrient comparison sheet (fits within 1.3%)",
+   "stages": [
+    {
+     "doses": {
+      "hgv-base-19-ca": 4.2,
+      "hgv-growth": 7.0
+     },
+     "name": "Veg"
+    },
+    {
+     "doses": {
+      "hgv-base-19-ca": 4.2,
+      "hgv-bloom": 7.0
+     },
+     "name": "Flower"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "hgv",
+  "name": "HGV"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 19,
+    "NO3": 14.5
+   },
+   "formula": "HGV Base",
+   "id": "hgv-base-19-ca",
+   "keywords": "HGV",
+   "name": "HGV Base (19% Ca)",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "B": 0.02,
+    "Cu": 0.015,
+    "Fe": 0.15,
+    "K2O": 22.0,
+    "Mg": 2.5,
+    "Mn": 0.035,
+    "Mo": 0.008,
+    "NO3": 3,
+    "P2O5": 6.0,
+    "Zn": 0.018
+   },
+   "formula": "HGV Growth",
+   "id": "hgv-growth",
+   "keywords": "HGV",
+   "name": "HGV Growth",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "B": 0.02,
+    "Cu": 0.015,
+    "Fe": 0.15,
+    "K2O": 26.001,
+    "Mg": 2.5,
+    "Mn": 0.035,
+    "Mo": 0.008,
+    "P2O5": 10.0,
+    "Zn": 0.018
+   },
+   "formula": "Bloom",
+   "id": "hgv-bloom",
+   "keywords": "HGV",
+   "name": "HGV Bloom",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  }
+ ],
+ "version": 1
+}

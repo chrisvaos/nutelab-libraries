@@ -1,0 +1,67 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "floraflex",
+  "name": "FloraFlex",
+  "website": "https://floraflex.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 15,
+    "K2O": 4,
+    "Mo": 0.001,
+    "NH4": 1,
+    "NO3": 13
+   },
+   "id": "v1",
+   "keywords": "FloraFlex",
+   "liquid": false,
+   "name": "FloraFlex V1 14-0-4",
+   "source": "FloraFlex V1 guaranteed analysis"
+  },
+  {
+   "analysis": {
+    "K2O": 25,
+    "Mg": 2,
+    "NH4": 2,
+    "NO3": 4,
+    "P2O5": 17,
+    "S": 6
+   },
+   "id": "v2",
+   "keywords": "FloraFlex",
+   "liquid": false,
+   "name": "FloraFlex V2 6-17-25",
+   "source": "FloraFlex V2 guaranteed analysis"
+  },
+  {
+   "analysis": {
+    "Ca": 7,
+    "K2O": 22,
+    "Mo": 0.001,
+    "NH4": 1,
+    "NO3": 13
+   },
+   "id": "b1",
+   "keywords": "FloraFlex",
+   "liquid": false,
+   "name": "FloraFlex B1 14-0-22",
+   "source": "FloraFlex B1 guaranteed analysis"
+  },
+  {
+   "analysis": {
+    "K2O": 18,
+    "Mg": 7,
+    "P2O5": 28,
+    "S": 11
+   },
+   "id": "b2",
+   "keywords": "FloraFlex",
+   "liquid": false,
+   "name": "FloraFlex B2 0-28-18",
+   "source": "FloraFlex B2 guaranteed analysis"
+  }
+ ],
+ "version": 1
+}

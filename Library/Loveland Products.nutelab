@@ -1,0 +1,37 @@
+{
+ "format": "nutelab",
+ "programs": [],
+ "publisher": {
+  "id": "loveland-products",
+  "name": "Loveland Products"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "NH4": 10,
+    "S": 18
+   },
+   "density": 1.53,
+   "formula": "CO(NH2)2.H2SO4",
+   "id": "n-phuric-10-55",
+   "keywords": "Loveland Products",
+   "liquid": true,
+   "name": "N-pHuric 10/55",
+   "source": "Loveland label 10-0-0-18S, all urea N; 12.77 lb/gal. Urea N is listed under NH4."
+  },
+  {
+   "analysis": {
+    "NH4": 15,
+    "S": 16
+   },
+   "density": 1.47,
+   "formula": "CO(NH2)2.H2SO4",
+   "id": "n-phuric-15-49",
+   "keywords": "Loveland Products",
+   "liquid": true,
+   "name": "N-pHuric 15/49",
+   "source": "Loveland label 15-0-0-16S, all urea N. Density estimated; check your container. Urea N is listed under NH4."
+  }
+ ],
+ "version": 1
+}

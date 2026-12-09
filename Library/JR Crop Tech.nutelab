@@ -1,0 +1,103 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "JR Crop Tech",
+   "id": "jr-crop-tech",
+   "name": "JR Crop Tech",
+   "notes": "Veg is JR's EC 2.0 chart and Flower is its EC 3.0 chart. Flower uses anhydrous calcium chloride.",
+   "per": "gal",
+   "products": [
+    "jr-crop-tech-vegetative",
+    "calcium-nitrate-yara",
+    "jr-crop-tech-flower",
+    "calcium-chloride-34-ca-60-cl"
+   ],
+   "source": "JR CropTech published feed charts (jrcroptech.com/resources)",
+   "stages": [
+    {
+     "doses": {
+      "calcium-nitrate-yara": 3.0,
+      "jr-crop-tech-vegetative": 4.0
+     },
+     "name": "Veg"
+    },
+    {
+     "doses": {
+      "calcium-chloride-34-ca-60-cl": 0.35,
+      "calcium-nitrate-yara": 3.5,
+      "jr-crop-tech-flower": 7.0
+     },
+     "name": "Flower"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "jr-crop-tech",
+  "name": "JR Crop Tech"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 18.5,
+    "NH4": 1.4,
+    "NO3": 14.1
+   },
+   "formula": "5Ca(NO3)2.NH4NO3.10H2O",
+   "id": "calcium-nitrate-yara",
+   "name": "Calcium Nitrate (Yara)",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "B": 0.05,
+    "Cu": 0.018,
+    "Fe": 0.3,
+    "K2O": 28.0,
+    "Mg": 2.8,
+    "Mn": 0.1,
+    "Mo": 0.01,
+    "NH4": 2,
+    "NO3": 7,
+    "P2O5": 17.0,
+    "Zn": 0.05
+   },
+   "formula": "9-17-28",
+   "id": "jr-crop-tech-vegetative",
+   "keywords": "JR Crop Tech",
+   "name": "JR Crop Tech Vegetative",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "Ca": 34,
+    "Cl": 60
+   },
+   "formula": "CaCl2",
+   "id": "calcium-chloride-34-ca-60-cl",
+   "name": "Calcium Chloride (34% Ca, 60% Cl)",
+   "source": "JR CropTech feed chart specification (jrcroptech.com/resources)"
+  },
+  {
+   "analysis": {
+    "B": 0.03,
+    "Cu": 0.01,
+    "Fe": 0.14,
+    "K2O": 26.0,
+    "Mg": 5.25,
+    "Mn": 0.07,
+    "Mo": 0.006,
+    "P2O5": 21.0,
+    "S": 11,
+    "Zn": 0.04
+   },
+   "formula": "0-21-26",
+   "id": "jr-crop-tech-flower",
+   "keywords": "JR Crop Tech",
+   "name": "JR Crop Tech Flower",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  }
+ ],
+ "version": 1
+}

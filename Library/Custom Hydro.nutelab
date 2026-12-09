@@ -1,0 +1,770 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "custom-hydro",
+  "name": "Custom Hydro",
+  "website": "https://customhydronutrients.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 19,
+    "NH4": 1.1,
+    "NO3": 14.4
+   },
+   "cost": 0.67,
+   "costUnit": "lb",
+   "formula": "5Ca(NO3)2.NH4NO3.10H2O",
+   "id": "calcium-nitrate-15-5-0-0-19-ca",
+   "keywords": "Custom Hydro calnit calcinit Yara Haifa",
+   "name": "Calcium Nitrate 15.5-0-0 (19% Ca)",
+   "source": "Custom Hydro: Haifa Cal GG 15.5-0-0 | 50 lb, $33.60 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Ca": 23.5,
+    "NH4": 0.3,
+    "NO3": 16.7
+   },
+   "cost": 0.74,
+   "costUnit": "lb",
+   "formula": "Ca(NO3)2",
+   "id": "calcium-nitrate-17-0-0-low-ammonium-haifa-cal-prime",
+   "keywords": "Custom Hydro calnit low ammonium",
+   "name": "Calcium Nitrate 17-0-0 Low-Ammonium (Haifa Cal Prime)",
+   "source": "Custom Hydro: Haifa Cal Prime 17-0-0 Calcium Nitrate, 55 lb Bag, $40.61 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Ca": 18,
+    "NO3": 13
+   },
+   "formula": "Ca(NO3)2",
+   "id": "calcium-nitrate-13-0-0-ammonium-free-purecal",
+   "keywords": "Custom Hydro calnit ammonium-free purecal",
+   "name": "Calcium Nitrate 13-0-0 Ammonium-Free (PureCal)",
+   "source": "Custom Hydro (out of stock on 2026-12-06, no price)"
+  },
+  {
+   "analysis": {
+    "Ca": 33,
+    "Cl": 59
+   },
+   "cost": 1.6,
+   "costUnit": "lb",
+   "formula": "CaCl2",
+   "id": "calcium-chloride-93-anhydrous",
+   "keywords": "Custom Hydro CaCl2",
+   "name": "Calcium Chloride 93% Anhydrous",
+   "source": "Custom Hydro: Calcium Chloride 93% Anhydrous, 20 lb, $31.99 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Ca": 22,
+    "S": 17
+   },
+   "cost": 0.28,
+   "costUnit": "lb",
+   "formula": "CaSO4.2H2O",
+   "id": "calcium-sulfate-solution-grade-gypsum",
+   "keywords": "Custom Hydro gypsum",
+   "name": "Calcium Sulfate (Solution Grade Gypsum)",
+   "source": "Custom Hydro: Diamond K Premium 97 Powdered Gypsum 50 lb., $13.97 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Ca": 9.7
+   },
+   "cost": 7.14,
+   "costUnit": "lb",
+   "formula": "CaEDTA",
+   "id": "calcium-edta-9-7",
+   "keywords": "Custom Hydro chelate Dissolvine Rexolin E-Ca-10",
+   "name": "Calcium EDTA 9.7%",
+   "source": "Custom Hydro: REXOLIN Calcium EDTA fertilizer 55 lb., $392.92 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Ca": 30
+   },
+   "formula": "Ca(HCOO)2",
+   "id": "calcium-formate-30-ca",
+   "keywords": "Custom Hydro formate",
+   "name": "Calcium Formate 30% Ca",
+   "source": "Custom Hydro (out of stock on 2026-12-06, no price)"
+  },
+  {
+   "analysis": {
+    "Mg": 9.6,
+    "NO3": 11
+   },
+   "cost": 0.75,
+   "costUnit": "lb",
+   "formula": "Mg(NO3)2.6H2O",
+   "id": "magnesium-nitrate-11-0-0",
+   "keywords": "Custom Hydro magnisal",
+   "name": "Magnesium Nitrate 11-0-0",
+   "source": "Custom Hydro: Haifa Magnisal Magnesium Nitrate 11-0-0 Fertilizer 50 lb., $37.44 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "NH4": 21,
+    "S": 24
+   },
+   "cost": 0.61,
+   "costUnit": "lb",
+   "formula": "(NH4)2SO4",
+   "id": "ammonium-sulfate-21-0-0-solugreen",
+   "keywords": "Custom Hydro AMS",
+   "name": "Ammonium Sulfate 21-0-0 (SoluGreen)",
+   "source": "Custom Hydro: SoluGreen Ammonium Sulfate 21-0-0 fertilizer 50 lb., $30.27 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "NH4": 12,
+    "P2O5": 61
+   },
+   "cost": 3.76,
+   "costUnit": "lb",
+   "formula": "NH4H2PO4",
+   "id": "monoammonium-phosphate-12-61-0",
+   "keywords": "Custom Hydro MAP",
+   "name": "Monoammonium Phosphate 12-61-0",
+   "source": "Custom Hydro: Monoammonium Phosphate 12-61-0 Fertilizer – 20 lb, $75.13 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "NH4": 11,
+    "P2O5": 52
+   },
+   "cost": 0.96,
+   "costUnit": "lb",
+   "formula": "NH4H2PO4",
+   "id": "monoammonium-phosphate-11-52-0-bolifor",
+   "keywords": "Custom Hydro MAP granular",
+   "name": "Monoammonium Phosphate 11-52-0 (Bolifor)",
+   "source": "Custom Hydro: BOLIFOR MAP 11-52-0 Monoammonium Phosphate | 55 lb, $52.56 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "NO3": 22.23
+   },
+   "cost": 67.1,
+   "costUnit": "gal",
+   "density": 1.4,
+   "formula": "HNO3",
+   "id": "nitric-acid-67",
+   "keywords": "Custom Hydro pH down acid",
+   "liquid": true,
+   "name": "Nitric Acid 67%",
+   "purity": 0.67,
+   "source": "Custom Hydro: 67% Nitric Acid – pH Down for Hydroponics & Fertigation, 5-gallon, $335.50 on 2026-12-06, before shipping; label guarantees 14-0-0"
+  },
+  {
+   "analysis": {
+    "K": 38.4,
+    "NO3": 13.5
+   },
+   "cost": 1.02,
+   "costUnit": "lb",
+   "formula": "KNO3",
+   "id": "potassium-nitrate-greenhouse-grade-haifa-multi-k-gg",
+   "keywords": "Custom Hydro saltpeter KNO3",
+   "name": "Potassium Nitrate (Greenhouse Grade, Haifa Multi-K GG)",
+   "source": "Custom Hydro: Haifa Multi-K GG Potassium Nitrate Fertilizer – 55 lb Bag, $56.04 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K": 38.6,
+    "NO3": 13.5
+   },
+   "cost": 1.06,
+   "costUnit": "lb",
+   "formula": "KNO3",
+   "id": "potassium-nitrate-hydroponic-grade-haifa-multi-k-reci",
+   "keywords": "Custom Hydro saltpeter KNO3",
+   "name": "Potassium Nitrate (Hydroponic Grade, Haifa Multi-K RECI)",
+   "source": "Custom Hydro: Haifa Multi-K RECI Potassium Nitrate Fertilizer – 55 lb Bag, $58.24 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 34,
+    "P2O5": 52
+   },
+   "cost": 1.6,
+   "costUnit": "lb",
+   "formula": "KH2PO4",
+   "id": "monopotassium-phosphate-0-52-34",
+   "keywords": "Custom Hydro MKP",
+   "name": "Monopotassium Phosphate 0-52-34",
+   "source": "Custom Hydro: Haifa Monopotassium Phosphate MKP 0-52-34 55 lb, $88.03 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 53,
+    "P2O5": 40
+   },
+   "cost": 3.59,
+   "costUnit": "lb",
+   "formula": "K2HPO4",
+   "id": "dipotassium-phosphate-0-40-53-haifa-dkp",
+   "keywords": "Custom Hydro DKP",
+   "name": "Dipotassium Phosphate 0-40-53 (Haifa DKP)",
+   "source": "Custom Hydro: Haifa DKP 0-40-53 fertilizer 50 lb., $179.55 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 54,
+    "P2O5": 41
+   },
+   "cost": 5.82,
+   "costUnit": "lb",
+   "formula": "K2HPO4",
+   "id": "dipotassium-phosphate-0-41-54",
+   "keywords": "Custom Hydro DKP",
+   "name": "Dipotassium Phosphate 0-41-54",
+   "source": "Custom Hydro: DKP 0-41-54 fertilizer 20 lb., $116.49 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 20,
+    "P2O5": 60
+   },
+   "cost": 1.85,
+   "costUnit": "lb",
+   "formula": "KH5(PO4)2",
+   "id": "pekacid-0-60-20",
+   "keywords": "Custom Hydro acid phosphate ICL",
+   "name": "PeKacid 0-60-20",
+   "source": "Custom Hydro: PeKacid 0-60-20 Fertilizer 55 lb., $101.55 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 18,
+    "Mg": 4.2,
+    "P2O5": 55
+   },
+   "cost": 6.4,
+   "costUnit": "lb",
+   "id": "magphos-0-55-18-4-2-mg",
+   "keywords": "Custom Hydro magnesium phosphate",
+   "name": "MagPhos 0-55-18 (4.2% Mg)",
+   "source": "Custom Hydro: MagPhos 0-55-18 fertilizer 4 lb., $25.60 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "P": 31.61
+   },
+   "cost": 26.96,
+   "costUnit": "gal",
+   "density": 1.579,
+   "formula": "H3PO4",
+   "id": "phosphoric-acid-75",
+   "keywords": "Custom Hydro pH down acid",
+   "liquid": true,
+   "name": "Phosphoric Acid 75%",
+   "purity": 0.75,
+   "source": "Custom Hydro: Phosphoric Acid 75% pH Down | 5 Gallon, $134.79 on 2026-12-06, before shipping; label 0-54-0"
+  },
+  {
+   "analysis": {
+    "K2O": 51,
+    "S": 18
+   },
+   "cost": 0.81,
+   "costUnit": "lb",
+   "formula": "K2SO4",
+   "id": "potassium-sulfate-0-0-51-greenhouse-grade",
+   "keywords": "Custom Hydro SOP",
+   "name": "Potassium Sulfate 0-0-51 (Greenhouse Grade)",
+   "source": "Custom Hydro: Haifa SOP GG 0-0-51 55 lb., $44.31 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 53,
+    "S": 18
+   },
+   "cost": 1.22,
+   "costUnit": "lb",
+   "formula": "K2SO4",
+   "id": "potassium-sulfate-0-0-53-protassium-3ix",
+   "keywords": "Custom Hydro SOP crystalline",
+   "name": "Potassium Sulfate 0-0-53 (Protassium+ 3IX)",
+   "source": "Custom Hydro: Protassium+ SOP 3IX 0-0-53 Potassium Sulfate 50 lb, $60.98 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 50,
+    "S": 17
+   },
+   "cost": 0.96,
+   "costUnit": "lb",
+   "formula": "K2SO4",
+   "id": "potassium-sulfate-0-0-50-organic-fines",
+   "keywords": "Custom Hydro SOP OMRI",
+   "name": "Potassium Sulfate 0-0-50 (Organic Fines)",
+   "source": "Custom Hydro: Sulfate of Potash Ultra Fines | 0-0-50 | 50 lb, $47.88 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 51.5,
+    "S": 18.7
+   },
+   "cost": 1.5,
+   "costUnit": "lb",
+   "formula": "K2SO4",
+   "id": "potassium-sulfate-0-0-51-5-solupotasse",
+   "keywords": "Custom Hydro SOP",
+   "name": "Potassium Sulfate 0-0-51.5 (SoluPotasse)",
+   "source": "Custom Hydro: SoluPotasse® SOP 0-0-51 | 55 lb, $82.33 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 52,
+    "S": 18
+   },
+   "cost": 0.74,
+   "costUnit": "lb",
+   "formula": "K2SO4",
+   "id": "potassium-sulfate-0-0-52-haifa-sop-bio",
+   "keywords": "Custom Hydro SOP OMRI",
+   "name": "Potassium Sulfate 0-0-52 (Haifa SOP BIO)",
+   "source": "Custom Hydro: Haifa SOP BIO Organic 0-0-52 55 lb, $40.97 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 21.5,
+    "Mg": 10.8,
+    "S": 22
+   },
+   "cost": 0.89,
+   "costUnit": "lb",
+   "formula": "K2SO4.2MgSO4",
+   "id": "potassium-magnesium-sulfate-kms-ultrafines",
+   "keywords": "Custom Hydro langbeinite sul-po-mag",
+   "name": "Potassium Magnesium Sulfate (KMS UltraFines)",
+   "source": "Custom Hydro: Diamond K KMS UltraFines Potassium Magnesium Sulfate 50 lb, $44.25 on 2026-12-06, before shipping; Diamond K's own listing prints 26% K2O; Custom Hydro's repack page uses the 2026 product sheet's 21.5%"
+  },
+  {
+   "analysis": {
+    "K2O": 22,
+    "Mg": 10.8,
+    "S": 22
+   },
+   "cost": 0.83,
+   "costUnit": "lb",
+   "formula": "K2SO4.2MgSO4",
+   "id": "sul-po-mag-0-0-22-k-mag",
+   "keywords": "Custom Hydro langbeinite granular",
+   "name": "Sul-Po-Mag 0-0-22 (K-Mag)",
+   "source": "Custom Hydro: Sul-Po-Mag K-Mag Langbeinite Fertilizer 50 lb, $41.25 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 57
+   },
+   "cost": 1.93,
+   "costUnit": "lb",
+   "formula": "K2CO3.1.5H2O",
+   "id": "potassium-carbonate-0-0-57-dcad-plus",
+   "keywords": "Custom Hydro pH up",
+   "name": "Potassium Carbonate 0-0-57 (DCAD Plus)",
+   "source": "Custom Hydro: DCAD Plus Potassium Carbonate 0-0-57 | 50 lb, $96.43 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 75
+   },
+   "cost": 2.59,
+   "costUnit": "lb",
+   "formula": "KOH",
+   "id": "potassium-hydroxide-flake-0-0-75-90",
+   "keywords": "Custom Hydro pH up caustic potash",
+   "name": "Potassium Hydroxide Flake 0-0-75 (90%)",
+   "source": "Custom Hydro: OxyChem Potassium Hydroxide Caustic Potash 50 lb, $129.68 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K": 69.69
+   },
+   "cost": 23.59,
+   "costUnit": "gal",
+   "density": 1.456,
+   "formula": "KOH",
+   "id": "potassium-hydroxide-45-liquid",
+   "keywords": "Custom Hydro pH up caustic potash",
+   "liquid": true,
+   "name": "Potassium Hydroxide 45% Liquid",
+   "purity": 0.45,
+   "source": "Custom Hydro: Potassium Hydroxide 45% Liquid pH Up | 5 Gallon, $117.94 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Cl": 47,
+    "K2O": 62
+   },
+   "cost": 0.87,
+   "costUnit": "lb",
+   "formula": "KCl",
+   "id": "potassium-chloride-0-0-62",
+   "keywords": "Custom Hydro MOP muriate of potash",
+   "name": "Potassium Chloride 0-0-62",
+   "source": "Custom Hydro: Potassium Chloride 0-0-62 fertilizer 50 lb., $43.68 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "K2O": 32,
+    "SiO2": 52.8
+   },
+   "formula": "K2SiO3",
+   "id": "potassium-silicate-agsil-16h",
+   "keywords": "Custom Hydro silica",
+   "name": "Potassium Silicate (AgSil 16H)",
+   "source": "Custom Hydro (out of stock on 2026-12-06, no price)"
+  },
+  {
+   "analysis": {
+    "K2O": 33,
+    "SiO2": 53
+   },
+   "cost": 6.92,
+   "costUnit": "lb",
+   "formula": "K2SiO3",
+   "id": "potassium-silicate-silica-pro",
+   "keywords": "Custom Hydro silica",
+   "name": "Potassium Silicate (Silica Pro)",
+   "source": "Custom Hydro: Pro Powders Silica Pro Potassium Silicate, 50 lb., $345.80 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "S": 32.69
+   },
+   "cost": 12.98,
+   "costUnit": "gal",
+   "density": 1.3,
+   "formula": "H2SO4",
+   "id": "sulfuric-acid-40",
+   "keywords": "Custom Hydro pH down acid",
+   "liquid": true,
+   "name": "Sulfuric Acid 40%",
+   "purity": 0.4,
+   "source": "Custom Hydro: Sulfuric Acid 40% pH Down | 5 Gallon, $64.89 on 2026-12-06, before shipping; label 13.0% S"
+  },
+  {
+   "analysis": {
+    "Mg": 9.5,
+    "S": 12.5
+   },
+   "cost": 0.59,
+   "costUnit": "lb",
+   "formula": "MgSO4.7H2O",
+   "id": "magnesium-sulfate-heptahydrate-9-5-mg",
+   "keywords": "Custom Hydro epsom salt",
+   "name": "Magnesium Sulfate Heptahydrate (9.5% Mg)",
+   "source": "Custom Hydro: Magriculture Magnesium Sulfate Heptahydrate 50 lb, $29.71 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Mg": 9.8,
+    "S": 13
+   },
+   "cost": 0.47,
+   "costUnit": "lb",
+   "formula": "MgSO4.7H2O",
+   "id": "magnesium-sulfate-haifa-bittermag",
+   "keywords": "Custom Hydro epsom salt",
+   "name": "Magnesium Sulfate (Haifa BitterMag)",
+   "source": "Custom Hydro: Haifa BitterMag Magnesium Sulfate 50 lb, $23.36 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Mg": 9.6,
+    "S": 13
+   },
+   "formula": "MgSO4.7H2O",
+   "id": "magnesium-sulfate-k-s",
+   "keywords": "Custom Hydro epsom salt",
+   "name": "Magnesium Sulfate (K+S)",
+   "source": "Custom Hydro (out of stock on 2026-12-06, no price)"
+  },
+  {
+   "analysis": {
+    "Mg": 9.8,
+    "S": 12.9
+   },
+   "cost": 0.61,
+   "costUnit": "lb",
+   "formula": "MgSO4.7H2O",
+   "id": "magnesium-sulfate-penoles",
+   "keywords": "Custom Hydro epsom salt Penoles",
+   "name": "Magnesium Sulfate (Peñoles)",
+   "source": "Custom Hydro: Peñoles Magnesium Sulfate 50 lb, $30.51 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Mg": 6.2
+   },
+   "cost": 7.26,
+   "costUnit": "lb",
+   "formula": "MgEDTA",
+   "id": "magnesium-edta-6",
+   "keywords": "Custom Hydro chelate Rexolin",
+   "name": "Magnesium EDTA 6%",
+   "source": "Custom Hydro: Rexolin (Dissolvine) E-Mg-6 magnesium edta fertilizer 55 lb., $399.26 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Fe": 11
+   },
+   "cost": 6.2,
+   "costUnit": "lb",
+   "formula": "FeDTPA",
+   "id": "iron-dtpa-11",
+   "keywords": "Custom Hydro chelate",
+   "name": "Iron DTPA 11%",
+   "source": "Custom Hydro: Haifa Micro Fe DTPA 11% Chelated Iron – 25 kg, $341.69 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Fe": 11.6
+   },
+   "cost": 5.97,
+   "costUnit": "lb",
+   "formula": "FeDTPA",
+   "id": "iron-dtpa-11-6-dissolvine-d-fe-11",
+   "keywords": "Custom Hydro chelate",
+   "name": "Iron DTPA 11.6% (Dissolvine D-Fe-11)",
+   "source": "Custom Hydro: Dissolvine Iron DTPA Chelate – 55 lb, $328.44 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Fe": 13.2
+   },
+   "cost": 5.36,
+   "costUnit": "lb",
+   "formula": "FeEDTA",
+   "id": "iron-edta-13-2-sequestar",
+   "keywords": "Custom Hydro chelate",
+   "name": "Iron EDTA 13.2% (Sequestar)",
+   "source": "Custom Hydro: Sequestar 13.2% Fe EDTA Iron Chelate - Premium Water-Soluble Iron Fertilizer, 25 lb., $133.90 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Fe": 6
+   },
+   "cost": 7.5,
+   "costUnit": "lb",
+   "formula": "FeEDDHA",
+   "id": "iron-eddha-6",
+   "keywords": "Custom Hydro chelate",
+   "name": "Iron EDDHA 6%",
+   "source": "Custom Hydro: Sequestar 6% Fe EDDHA Iron Chelate, 25 lb., $187.46 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Fe": 20,
+    "S": 12
+   },
+   "cost": 3.49,
+   "costUnit": "lb",
+   "formula": "FeSO4.7H2O",
+   "id": "iron-sulfate-heptahydrate-20-fe",
+   "keywords": "Custom Hydro ferrous sulfate copperas",
+   "name": "Iron Sulfate Heptahydrate 20% Fe",
+   "source": "Custom Hydro: Iron Sulfate Heptahydrate 20% Fe 4 lb, $13.95 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Fe": 30,
+    "S": 18
+   },
+   "cost": 0.79,
+   "costUnit": "lb",
+   "formula": "FeSO4.H2O",
+   "id": "iron-sulfate-monohydrate-30-fe",
+   "keywords": "Custom Hydro ferrous sulfate",
+   "name": "Iron Sulfate Monohydrate 30% Fe",
+   "source": "Custom Hydro: Twinsbridge Ferrous Sulfate Monohydrate, 30% Iron | 55 lb, $43.23 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Cu": 25,
+    "S": 12.84
+   },
+   "cost": 3.61,
+   "costUnit": "lb",
+   "formula": "CuSO4.5H2O",
+   "id": "copper-sulfate-pentahydrate-25-cu",
+   "keywords": "Custom Hydro bluestone",
+   "name": "Copper Sulfate Pentahydrate 25% Cu",
+   "source": "Custom Hydro: Chem One Copper Sulfate Fine Crystals | 25% Cu 50 lb, $180.56 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Cu": 15
+   },
+   "cost": 5.97,
+   "costUnit": "lb",
+   "formula": "CuEDTA",
+   "id": "copper-edta-15",
+   "keywords": "Custom Hydro chelate Dissolvine",
+   "name": "Copper EDTA 15%",
+   "source": "Custom Hydro: Dissolvine Copper EDTA 15% 55 lb., $328.45 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Cu": 14
+   },
+   "cost": 7.6,
+   "costUnit": "lb",
+   "formula": "CuEDTA",
+   "id": "copper-edta-14-brandt-sequestar",
+   "keywords": "Custom Hydro chelate",
+   "name": "Copper EDTA 14% (Brandt Sequestar)",
+   "source": "Custom Hydro: Brandt Sequestar 14% Copper EDTA microgranule, 5 lb., $38.02 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Mn": 13
+   },
+   "cost": 4.68,
+   "costUnit": "lb",
+   "formula": "MnEDTA",
+   "id": "manganese-edta-13",
+   "keywords": "Custom Hydro chelate",
+   "name": "Manganese EDTA 13%",
+   "source": "Custom Hydro: Dissolvine Manganese EDTA 13% 55 lb., $257.16 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Mn": 32,
+    "S": 19
+   },
+   "cost": 1.1,
+   "costUnit": "lb",
+   "formula": "MnSO4.H2O",
+   "id": "manganese-sulfate-32-mn-19-s-tecmangam",
+   "keywords": "Custom Hydro Tecmangam",
+   "name": "Manganese Sulfate 32% Mn, 19% S (Tecmangam)",
+   "source": "Custom Hydro: Tecmangam Manganese Sulfate Mini Granule | 32% Mn 50 lb, $54.80 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Mn": 32,
+    "S": 18
+   },
+   "cost": 2.02,
+   "costUnit": "lb",
+   "formula": "MnSO4.H2O",
+   "id": "manganese-sulfate-32-mn-18-s-tecmangam-soluble-powder",
+   "keywords": "Custom Hydro Tecmangam",
+   "name": "Manganese Sulfate 32% Mn, 18% S (Tecmangam Soluble Powder)",
+   "source": "Custom Hydro: Tecmangam Manganese Sulfate Soluble Powder | 32% Mn 55 lb, $111.20 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Mn": 29,
+    "S": 17
+   },
+   "cost": 15.2,
+   "costUnit": "lb",
+   "formula": "MnSO4.H2O",
+   "id": "manganese-sulfate-29-mn",
+   "keywords": "Custom Hydro",
+   "name": "Manganese Sulfate 29% Mn",
+   "source": "Custom Hydro: Manganese Sulfate fertilizer 8 oz., $7.60 on 2026-12-06, before shipping; S estimated from the Mn:S ratio of manganese sulfate monohydrate"
+  },
+  {
+   "analysis": {
+    "Zn": 14
+   },
+   "cost": 5.15,
+   "costUnit": "lb",
+   "formula": "ZnEDTA",
+   "id": "zinc-edta-14",
+   "keywords": "Custom Hydro chelate",
+   "name": "Zinc EDTA 14%",
+   "source": "Custom Hydro: Brandt Sequestar 14% Zinc EDTA microgranule, 25 lb., $128.85 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "Zn": 15
+   },
+   "cost": 4.68,
+   "costUnit": "lb",
+   "formula": "ZnEDTA",
+   "id": "zinc-edta-15-dissolvine",
+   "keywords": "Custom Hydro chelate",
+   "name": "Zinc EDTA 15% (Dissolvine)",
+   "source": "Custom Hydro: Dissolvine Zinc EDTA 15% 55 lb., $257.16 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "S": 17.5,
+    "Zn": 35.5
+   },
+   "cost": 1.21,
+   "costUnit": "lb",
+   "formula": "ZnSO4.H2O",
+   "id": "zinc-sulfate-monohydrate-35-5-zn",
+   "keywords": "Custom Hydro",
+   "name": "Zinc Sulfate Monohydrate 35.5% Zn",
+   "source": "Custom Hydro: Maximo 361 Mini-Granule Zinc Sulfate | 35.5% Zn 50 lb, $60.52 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "B": 17.5
+   },
+   "cost": 1.52,
+   "costUnit": "lb",
+   "formula": "H3BO3",
+   "id": "boric-acid-17-5-b",
+   "keywords": "Custom Hydro",
+   "name": "Boric Acid 17.5% B",
+   "source": "Custom Hydro: Boric Acid Powder | 99.9% Pure 55 lb Bag, $83.38 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "B": 20.5,
+    "Na": 10.9
+   },
+   "cost": 2.15,
+   "costUnit": "lb",
+   "formula": "Na2B8O13.4H2O",
+   "id": "solubor-20-5-b",
+   "keywords": "Custom Hydro disodium octaborate",
+   "name": "Solubor 20.5% B",
+   "source": "Custom Hydro: Solubor Boron Fertilizer | 20.5% B 50 lb Bag, $107.32 on 2026-12-06, before shipping; Na from the formula"
+  },
+  {
+   "analysis": {
+    "Mo": 39.5,
+    "Na": 19
+   },
+   "cost": 32.5,
+   "costUnit": "lb",
+   "formula": "Na2MoO4.2H2O",
+   "id": "sodium-molybdate-39-5-mo",
+   "keywords": "Custom Hydro",
+   "name": "Sodium Molybdate 39.5% Mo",
+   "source": "Custom Hydro: Sodium Molybdate fertilizer 20 lb. pail, $649.95 on 2026-12-06, before shipping"
+  },
+  {
+   "analysis": {
+    "B": 1.3,
+    "Cu": 0.1,
+    "Fe": 7,
+    "Mn": 2,
+    "Mo": 0.06,
+    "Zn": 0.4
+   },
+   "cost": 12.5,
+   "costUnit": "lb",
+   "id": "chelated-micronutrient-mix-plant-prod",
+   "keywords": "Custom Hydro micros trace elements",
+   "name": "Chelated Micronutrient Mix (Plant-Prod)",
+   "source": "Custom Hydro: Chelated Micronutrient Mix 22 lb., $275.00 on 2026-12-06, before shipping"
+  }
+ ],
+ "version": 1
+}

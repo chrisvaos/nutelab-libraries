@@ -1,0 +1,83 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Jack's Nutrients",
+   "id": "jacks-3-2-1-official-2023",
+   "name": "Jack's 3-2-1 (official, 2023)",
+   "notes": "150 ppm N / 120 ppm Ca. The redesigned Part A includes Mg and S; add Epsom only if you want more Mg.",
+   "per": "gal",
+   "products": [
+    "jacks-5-12-26-part-a-2023",
+    "jacks-15-0-0-cal-nit-part-b"
+   ],
+   "source": "Jack's 5-12-26 label F1313 Rev. 12/23",
+   "stages": [
+    {
+     "doses": {
+      "jacks-15-0-0-cal-nit-part-b": 2.55,
+      "jacks-5-12-26-part-a-2023": 3.78
+     },
+     "name": "Constant feed"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "jacks-nutrients",
+  "name": "Jack's Nutrients"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 17.8,
+    "NH4": 1.04,
+    "NO3": 13.8
+   },
+   "id": "jacks-15-0-0-cal-nit-part-b",
+   "keywords": "Jack's Nutrients",
+   "name": "Jack's 15-0-0 Cal-Nit Part B",
+   "source": "Derived from Jack's 3-2-1 chart (Part B supplies 93 ppm NO3-N, 7 ppm NH4-N, 120 ppm Ca at 2.55 g/gal)"
+  },
+  {
+   "analysis": {
+    "B": 0.05,
+    "Cu": 0.02,
+    "Fe": 0.3,
+    "K2O": 26.0,
+    "Mg": 6.2,
+    "Mn": 0.05,
+    "Mo": 0.02,
+    "NO3": 5.0,
+    "P2O5": 12.0,
+    "S": 8.5,
+    "Zn": 0.015
+   },
+   "id": "jacks-5-12-26-part-a-2023",
+   "keywords": "Jack's Nutrients",
+   "name": "Jack's 5-12-26 Part A (2023)",
+   "source": "Jack's label F1313 Rev. 12/23 (bfgsupply.com PDF)"
+  },
+  {
+   "analysis": {
+    "B": 0.05,
+    "Cu": 0.015,
+    "Fe": 0.3,
+    "K2O": 26.0,
+    "Mg": 6.3,
+    "Mn": 0.05,
+    "Mo": 0.019,
+    "NO3": 5,
+    "P2O5": 12.0,
+    "S": 8.5,
+    "Zn": 0.015
+   },
+   "formula": "5-12-26",
+   "id": "jacks-5-12-26",
+   "keywords": "Jack's Nutrients",
+   "name": "Jacks 5-12-26",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  }
+ ],
+ "version": 1
+}

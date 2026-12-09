@@ -1,0 +1,451 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Athena",
+   "id": "pro-line-light",
+   "name": "Pro Line — Light",
+   "notes": "Pro Line amounts are grams per 10 L. Balance is used as pH up; Cleanse not included.",
+   "per": "10 L",
+   "products": [
+    "athena-pro-core",
+    "athena-pro-grow",
+    "athena-pro-bloom"
+   ],
+   "source": "Athena Pro feeding charts (Athena distributor chart, London Grow)",
+   "stages": [
+    {
+     "doses": {
+      "athena-pro-core": 3.2,
+      "athena-pro-grow": 5.0
+     },
+     "name": "Veg W1"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 3.2,
+      "athena-pro-grow": 5.0
+     },
+     "name": "Veg W2"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 3.2,
+      "athena-pro-grow": 5.0
+     },
+     "name": "Veg W3"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 3.2,
+      "athena-pro-grow": 5.0
+     },
+     "name": "Veg W4"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 7.9,
+      "athena-pro-core": 4.8
+     },
+     "name": "Flower W1"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 7.9,
+      "athena-pro-core": 4.8
+     },
+     "name": "Flower W2"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 7.9,
+      "athena-pro-core": 4.8
+     },
+     "name": "Flower W3"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 7.9,
+      "athena-pro-core": 4.8
+     },
+     "name": "Flower W4"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 7.9,
+      "athena-pro-core": 4.8
+     },
+     "name": "Flower W5"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 7.9,
+      "athena-pro-core": 4.8
+     },
+     "name": "Flower W6"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 7.9,
+      "athena-pro-core": 4.8
+     },
+     "name": "Flower W7"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 4.0,
+      "athena-pro-core": 2.4
+     },
+     "name": "Flower W8"
+    }
+   ]
+  },
+  {
+   "brand": "Athena",
+   "id": "pro-line-normal",
+   "name": "Pro Line — Normal",
+   "notes": "Pro Line amounts are grams per 10 L. Balance is used as pH up; Cleanse not included.",
+   "per": "10 L",
+   "products": [
+    "athena-pro-core",
+    "athena-pro-grow",
+    "athena-pro-bloom"
+   ],
+   "source": "Athena Pro feeding charts (Athena distributor chart, London Grow)",
+   "stages": [
+    {
+     "doses": {
+      "athena-pro-core": 5.5,
+      "athena-pro-grow": 9.2
+     },
+     "name": "Veg W1"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 5.5,
+      "athena-pro-grow": 9.2
+     },
+     "name": "Veg W2"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 5.5,
+      "athena-pro-grow": 9.2
+     },
+     "name": "Veg W3"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 5.5,
+      "athena-pro-grow": 9.2
+     },
+     "name": "Veg W4"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 13.2,
+      "athena-pro-core": 7.9
+     },
+     "name": "Flower W1"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 13.2,
+      "athena-pro-core": 7.9
+     },
+     "name": "Flower W2"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 13.2,
+      "athena-pro-core": 7.9
+     },
+     "name": "Flower W3"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 13.2,
+      "athena-pro-core": 7.9
+     },
+     "name": "Flower W4"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 13.2,
+      "athena-pro-core": 7.9
+     },
+     "name": "Flower W5"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 13.2,
+      "athena-pro-core": 7.9
+     },
+     "name": "Flower W6"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 13.2,
+      "athena-pro-core": 7.9
+     },
+     "name": "Flower W7"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 6.6,
+      "athena-pro-core": 4.0
+     },
+     "name": "Flower W8"
+    }
+   ]
+  },
+  {
+   "brand": "Athena",
+   "id": "pro-line-heavy",
+   "name": "Pro Line — Heavy",
+   "notes": "Pro Line amounts are grams per 10 L. Balance is used as pH up; Cleanse not included.",
+   "per": "10 L",
+   "products": [
+    "athena-pro-core",
+    "athena-pro-grow",
+    "athena-pro-bloom"
+   ],
+   "source": "Athena Pro feeding charts (Athena distributor chart, London Grow)",
+   "stages": [
+    {
+     "doses": {
+      "athena-pro-core": 7.9,
+      "athena-pro-grow": 13.2
+     },
+     "name": "Veg W1"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 7.9,
+      "athena-pro-grow": 13.2
+     },
+     "name": "Veg W2"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 7.9,
+      "athena-pro-grow": 13.2
+     },
+     "name": "Veg W3"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 7.9,
+      "athena-pro-grow": 13.2
+     },
+     "name": "Veg W4"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 17.7,
+      "athena-pro-core": 10.6
+     },
+     "name": "Flower W1"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 17.7,
+      "athena-pro-core": 10.6
+     },
+     "name": "Flower W2"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 17.7,
+      "athena-pro-core": 10.6
+     },
+     "name": "Flower W3"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 17.7,
+      "athena-pro-core": 10.6
+     },
+     "name": "Flower W4"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 17.7,
+      "athena-pro-core": 10.6
+     },
+     "name": "Flower W5"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 17.7,
+      "athena-pro-core": 10.6
+     },
+     "name": "Flower W6"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 17.7,
+      "athena-pro-core": 10.6
+     },
+     "name": "Flower W7"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 6.6,
+      "athena-pro-core": 4.0
+     },
+     "name": "Flower W8"
+    }
+   ]
+  },
+  {
+   "brand": "Athena",
+   "id": "pro-line-by-target-ec-grow",
+   "name": "Pro Line — by target EC (Grow)",
+   "per": "gal",
+   "products": [
+    "athena-pro-core",
+    "athena-pro-grow"
+   ],
+   "source": "Athena Pro EC table (grams per gallon)",
+   "stages": [
+    {
+     "doses": {
+      "athena-pro-core": 1.5,
+      "athena-pro-grow": 2.5
+     },
+     "name": "EC 1.0"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 2.2,
+      "athena-pro-grow": 3.6
+     },
+     "name": "EC 1.5"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 3.0,
+      "athena-pro-grow": 5.0
+     },
+     "name": "EC 2.0"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 3.6,
+      "athena-pro-grow": 6.0
+     },
+     "name": "EC 2.5"
+    },
+    {
+     "doses": {
+      "athena-pro-core": 4.3,
+      "athena-pro-grow": 7.2
+     },
+     "name": "EC 3.0"
+    }
+   ]
+  },
+  {
+   "brand": "Athena",
+   "id": "pro-line-by-target-ec-bloom",
+   "name": "Pro Line — by target EC (Bloom)",
+   "per": "gal",
+   "products": [
+    "athena-pro-core",
+    "athena-pro-bloom"
+   ],
+   "source": "Athena Pro EC table (grams per gallon)",
+   "stages": [
+    {
+     "doses": {
+      "athena-pro-bloom": 2.5,
+      "athena-pro-core": 1.5
+     },
+     "name": "EC 1.0"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 3.6,
+      "athena-pro-core": 2.2
+     },
+     "name": "EC 1.5"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 5.0,
+      "athena-pro-core": 3.0
+     },
+     "name": "EC 2.0"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 6.0,
+      "athena-pro-core": 3.6
+     },
+     "name": "EC 2.5"
+    },
+    {
+     "doses": {
+      "athena-pro-bloom": 7.2,
+      "athena-pro-core": 4.3
+     },
+     "name": "EC 3.0"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "athena",
+  "name": "Athena"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.015,
+    "Ca": 17,
+    "Cu": 0.01,
+    "Fe": 0.07,
+    "Mn": 0.025,
+    "Mo": 0.002,
+    "NO3": 14,
+    "Zn": 0.01
+   },
+   "formula": "14-0-0",
+   "id": "athena-pro-core",
+   "keywords": "Athena",
+   "name": "Athena Pro Core",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "Fe": 0.1,
+    "K2O": 20.0,
+    "Mg": 3,
+    "NO3": 2,
+    "P2O5": 8.0,
+    "S": 8
+   },
+   "formula": "2-8-20",
+   "id": "athena-pro-grow",
+   "keywords": "Athena",
+   "name": "Athena Pro Grow",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "Fe": 0.1,
+    "K2O": 24.0,
+    "Mg": 3,
+    "P2O5": 12.0,
+    "S": 9
+   },
+   "formula": "0-12-24",
+   "id": "athena-pro-bloom",
+   "keywords": "Athena",
+   "name": "Athena Pro Bloom",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  }
+ ],
+ "version": 1
+}

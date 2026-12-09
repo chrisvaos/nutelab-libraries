@@ -1,0 +1,97 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "drip hydro",
+   "id": "drip-hydro-powder",
+   "name": "drip hydro powder (estimated)",
+   "notes": "Estimated by NuteLab from a grower's comparison sheet; not published by drip hydro.",
+   "per": "gal",
+   "products": [
+    "drip-hydro-powder-a",
+    "drip-hydro-powder-b",
+    "drip-hydro-powder-d",
+    "drip-hydro-powder-c"
+   ],
+   "source": "Estimated: back-calculated from a grower's nutrient comparison sheet (fits within 1.3%)",
+   "stages": [
+    {
+     "doses": {
+      "drip-hydro-powder-a": 5.0,
+      "drip-hydro-powder-b": 5.0,
+      "drip-hydro-powder-d": 0.2
+     },
+     "name": "Veg"
+    },
+    {
+     "doses": {
+      "drip-hydro-powder-a": 5.0,
+      "drip-hydro-powder-b": 4.0,
+      "drip-hydro-powder-c": 2.0,
+      "drip-hydro-powder-d": 0.2
+     },
+     "name": "Flower"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "drip-hydro",
+  "name": "drip hydro"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 19,
+    "NO3": 15
+   },
+   "formula": "drip hydro powder a",
+   "id": "drip-hydro-powder-a",
+   "keywords": "drip hydro",
+   "name": "drip hydro powder a",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "K2O": 25.0,
+    "Mg": 4.65,
+    "P2O5": 7.0,
+    "S": 13.1
+   },
+   "formula": "drip hydro powder b",
+   "id": "drip-hydro-powder-b",
+   "keywords": "drip hydro",
+   "name": "drip hydro powder b",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "B": 0.98,
+    "Cu": 0.25,
+    "Fe": 8.13,
+    "Mn": 2.6,
+    "Mo": 0.98,
+    "Zn": 1.3
+   },
+   "formula": "drip hydro powder d",
+   "id": "drip-hydro-powder-d",
+   "keywords": "drip hydro",
+   "name": "drip hydro powder d",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "K2O": 32.0,
+    "Mg": 2.96,
+    "P2O5": 32.0,
+    "S": 7.28
+   },
+   "formula": "drip hydro powder c",
+   "id": "drip-hydro-powder-c",
+   "keywords": "drip hydro",
+   "name": "drip hydro powder c",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  }
+ ],
+ "version": 1
+}

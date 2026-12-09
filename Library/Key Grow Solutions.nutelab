@@ -1,0 +1,30 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "key-grow-solutions",
+  "name": "Key Grow Solutions",
+  "website": "https://keygrowsolutions.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.075,
+    "Cu": 0.15,
+    "Fe": 0.2,
+    "K2O": 5,
+    "Mn": 0.75,
+    "Mo": 0.001,
+    "NH4": 6,
+    "P2O5": 4,
+    "Zn": 0.75
+   },
+   "density": 1.2055122828040743,
+   "id": "blue-butterfly-6-4-5",
+   "keywords": "Key Grow Solutions",
+   "liquid": true,
+   "name": "Blue Butterfly 6-4-5",
+   "source": "Blue Butterfly 1 gal label 2021 V3 (density from its net weight, 10.06 lb/gal); urea and other N entered as NH4"
+  }
+ ],
+ "version": 1
+}

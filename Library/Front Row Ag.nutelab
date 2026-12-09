@@ -1,0 +1,87 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Front Row Ag",
+   "id": "front-row-ag",
+   "name": "Front Row Ag (estimated)",
+   "notes": "Estimated by NuteLab from a grower's comparison sheet; not published by Front Row Ag. Front Row's official charts are generated per target EC at frontrowag.com.",
+   "per": "gal",
+   "products": [
+    "front-row-ag-part-a",
+    "front-row-ag-part-b",
+    "front-row-ag-bloom"
+   ],
+   "source": "Estimated: back-calculated from a grower's nutrient comparison sheet (fits within 1.3%)",
+   "stages": [
+    {
+     "doses": {
+      "front-row-ag-part-a": 5.3,
+      "front-row-ag-part-b": 3.5
+     },
+     "name": "Veg"
+    },
+    {
+     "doses": {
+      "front-row-ag-bloom": 2.3,
+      "front-row-ag-part-a": 3.5,
+      "front-row-ag-part-b": 2.3
+     },
+     "name": "Flower"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "front-row-ag",
+  "name": "Front Row Ag"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.05,
+    "Ca": 14,
+    "Cu": 0.05,
+    "Fe": 0.35,
+    "K2O": 8.0,
+    "Mn": 0.1,
+    "Mo": 0.003,
+    "NO3": 14,
+    "Zn": 0.05
+   },
+   "formula": "Front Row Ag Part A",
+   "id": "front-row-ag-part-a",
+   "keywords": "Front Row Ag",
+   "name": "Front Row Ag Part A",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "K2O": 17.0,
+    "Mg": 5,
+    "NO3": 2,
+    "P2O5": 13.0,
+    "S": 7
+   },
+   "formula": "Front Row Ag Part B",
+   "id": "front-row-ag-part-b",
+   "keywords": "Front Row Ag",
+   "name": "Front Row Ag Part B",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "K2O": 29.0,
+    "Mg": 1.5,
+    "P2O5": 35.0,
+    "S": 4
+   },
+   "formula": "Front Row Ag Bloom",
+   "id": "front-row-ag-bloom",
+   "keywords": "Front Row Ag",
+   "name": "Front Row Ag Bloom",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  }
+ ],
+ "version": 1
+}

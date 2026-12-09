@@ -1,0 +1,63 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "King Solomon",
+   "id": "king-solomon-veg",
+   "name": "King Solomon veg (estimated)",
+   "notes": "Estimated by NuteLab from a grower's comparison sheet; not published by King Solomon. Flower column on the sheet didn't match the library labels, so it isn't included.",
+   "per": "gal",
+   "products": [
+    "king-solomon-veg-a",
+    "king-solomon-veg-b"
+   ],
+   "source": "Estimated: back-calculated from a grower's nutrient comparison sheet (fits within 1.3%)",
+   "stages": [
+    {
+     "doses": {
+      "king-solomon-veg-a": 5.0,
+      "king-solomon-veg-b": 3.6
+     },
+     "name": "Veg"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "king-solomon",
+  "name": "King Solomon"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 17,
+    "Fe": 0.3,
+    "K2O": 2.0,
+    "NO3": 14
+   },
+   "formula": "King Solomon Veg A",
+   "id": "king-solomon-veg-a",
+   "keywords": "King Solomon",
+   "name": "King Solomon Veg A",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "B": 0.07,
+    "Cu": 0.01,
+    "K2O": 23.0,
+    "Mg": 5.5,
+    "Mn": 0.2,
+    "Mo": 0.006,
+    "P2O5": 18.0,
+    "Zn": 0.04
+   },
+   "formula": "King Solomon Veg B",
+   "id": "king-solomon-veg-b",
+   "keywords": "King Solomon",
+   "name": "King Solomon Veg B",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  }
+ ],
+ "version": 1
+}

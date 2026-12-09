@@ -1,0 +1,135 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Heavy 16",
+   "id": "heavy-16-base-a-b",
+   "name": "Heavy 16 Base A+B",
+   "notes": "Labels give ranges: clones 3-5, early veg 5-8, late veg 8-10, early bud 8-10, mid 10-12, late 12-15 mL/gal.",
+   "per": "gal",
+   "products": [
+    "heavy-16-veg-a",
+    "heavy-16-veg-b",
+    "heavy-16-bud-a",
+    "heavy-16-bud-b"
+   ],
+   "source": "Heavy 16 Veg and Bud A&B labels (midpoint of each range)",
+   "stages": [
+    {
+     "doses": {
+      "heavy-16-veg-a": 4,
+      "heavy-16-veg-b": 4
+     },
+     "name": "Clones"
+    },
+    {
+     "doses": {
+      "heavy-16-veg-a": 6.5,
+      "heavy-16-veg-b": 6.5
+     },
+     "name": "Early Veg"
+    },
+    {
+     "doses": {
+      "heavy-16-veg-a": 9,
+      "heavy-16-veg-b": 9
+     },
+     "name": "Late Veg"
+    },
+    {
+     "doses": {
+      "heavy-16-bud-a": 9,
+      "heavy-16-bud-b": 9
+     },
+     "name": "Early Bud"
+    },
+    {
+     "doses": {
+      "heavy-16-bud-a": 11,
+      "heavy-16-bud-b": 11
+     },
+     "name": "Mid Bud"
+    },
+    {
+     "doses": {
+      "heavy-16-bud-a": 13.5,
+      "heavy-16-bud-b": 13.5
+     },
+     "name": "Late Bud"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "heavy-16",
+  "name": "Heavy 16"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 5.0,
+    "Fe": 0.1,
+    "K2O": 1.0,
+    "Mo": 0.001,
+    "NH4": 0.3,
+    "NO3": 3.7,
+    "Zn": 0.0101
+   },
+   "density": 1,
+   "id": "heavy-16-veg-a",
+   "keywords": "Heavy 16",
+   "liquid": true,
+   "name": "Heavy 16 Veg A",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "K2O": 5.8,
+    "Mg": 1.5,
+    "NH4": 0.05,
+    "NO3": 1.2,
+    "P2O5": 2.7,
+    "S": 2.0
+   },
+   "density": 1,
+   "id": "heavy-16-veg-b",
+   "keywords": "Heavy 16",
+   "liquid": true,
+   "name": "Heavy 16 Veg B",
+   "source": "Heavy 16 label 1.25-2.7-5.8 (1000bulbs.com PDF)"
+  },
+  {
+   "analysis": {
+    "Ca": 4.2,
+    "Fe": 0.1,
+    "K2O": 2.0,
+    "Mo": 0.0008,
+    "NH4": 0.04,
+    "NO3": 3.96
+   },
+   "density": 1,
+   "id": "heavy-16-bud-a",
+   "keywords": "Heavy 16",
+   "liquid": true,
+   "name": "Heavy 16 Bud A",
+   "source": "Heavy 16 label 4.0-0-2.0 (1000bulbs.com PDF)"
+  },
+  {
+   "analysis": {
+    "K2O": 6.0,
+    "Mg": 1.5,
+    "NH4": 0.05,
+    "NO3": 1.2,
+    "P2O5": 3.7,
+    "S": 2.0
+   },
+   "density": 1,
+   "id": "heavy-16-bud-b",
+   "keywords": "Heavy 16",
+   "liquid": true,
+   "name": "Heavy 16 Bud B",
+   "source": "Heavy 16 label 1.25-3.7-6.0 (1000bulbs.com PDF)"
+  }
+ ],
+ "version": 1
+}

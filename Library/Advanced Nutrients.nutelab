@@ -1,0 +1,23 @@
+{
+ "format": "nutelab",
+ "programs": [],
+ "publisher": {
+  "id": "advanced-nutrients",
+  "name": "Advanced Nutrients"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "P2O5": 55
+   },
+   "density": 1.58,
+   "formula": "H3PO4",
+   "id": "advanced-nutrients-ph-down-phosphoric",
+   "keywords": "Advanced Nutrients",
+   "liquid": true,
+   "name": "Advanced Nutrients pH Down (Phosphoric)",
+   "source": "Retailer label: 55% P2O5 from phosphoric acid (about 75% H3PO4)."
+  }
+ ],
+ "version": 1
+}

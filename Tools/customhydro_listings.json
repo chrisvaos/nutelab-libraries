@@ -1,0 +1,2468 @@
+{
+ "fetched": "2026-12-06",
+ "source": "https://customhydronutrients.com/products.json",
+ "listings": [
+  {
+   "title": "0-0-53 Crystalline Potassium Sulfate Fertilizer, 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-sulfate-0-0-53-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "9.30",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "0-0-53 Crystalline Potassium Sulfate Fertilizer, 20 lb",
+   "vendor": "Compass Minerals",
+   "handle": "potassium-sulfate-0-0-53-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "33.94",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "0-0-53 Crystalline Potassium Sulfate Fertilizer, 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-sulfate-0-0-53-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.25",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "13-0-0 Ammonium-Free Calcium Nitrate Fertilizer | 1 lb Jar",
+   "vendor": "Custom Hydro",
+   "handle": "13-0-0-calcium-nitrate-fertilizer-ammonium-free-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "2.28",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "13-0-0 Ammonium-Free Calcium Nitrate Fertilizer | 20 lb Pail",
+   "vendor": "The Andersons",
+   "handle": "13-0-0-calcium-nitrate-fertilizer-ammonium-free-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "20.65",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "13-0-0 Ammonium-Free Calcium Nitrate Fertilizer | 4 lb Jar",
+   "vendor": "Custom Hydro",
+   "handle": "13-0-0-calcium-nitrate-fertilizer-ammonium-free-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "6.06",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "13-0-0 Ammonium-Free Calcium Nitrate Fertilizer | 40 lb Pail",
+   "vendor": "The Andersons",
+   "handle": "13-0-0-calcium-nitrate-fertilizer-ammonium-free-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "40.10",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "67% Nitric Acid – pH Down for Hydroponics & Fertigation",
+   "vendor": "BVV",
+   "handle": "67-nitric-acid",
+   "variants": [
+    {
+     "title": "1-quart",
+     "price": "35.50",
+     "available": true
+    },
+    {
+     "title": "1-gallon",
+     "price": "95.00",
+     "available": true
+    },
+    {
+     "title": "5-gallon",
+     "price": "335.50",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "ACG Valu-Fil 650 Solution Grade Gypsum 50 lb.",
+   "vendor": "American Custom Gypsum",
+   "handle": "solution-grade-gypsum-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "14.56",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "AgSil 16H Potassium Silicate 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-silicate-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "19.80",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "AgSil 16H Potassium Silicate 20 lb",
+   "vendor": "PQ Corporation",
+   "handle": "potassium-silicate-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "156.00",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "AgSil 16H Potassium Silicate 50 lb",
+   "vendor": "PQ Corporation",
+   "handle": "agsil-16h-potassium-silicate-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "337.16",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "AgSil 16H Potassium Silicate | 4 lb Re-Closable Container",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-silicate-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "45.34",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Ammonium Sulfate SoluGreen 21-0-0 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "ammonium-sulfate-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "6.54",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Ammonium Sulfate SoluGreen 21-0-0 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "ammonium-sulfate-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "28.34",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Ammonium Sulfate SoluGreen 21-0-0 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "ammonium-sulfate-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "12.85",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "BOLIFOR MAP 11-52-0 Monoammonium Phosphate | 55 lb",
+   "vendor": "Yara",
+   "handle": "granular-map-11-52-0-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "52.56",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Boric Acid Powder 17.5% Boron 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "boric-acid-99-9-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "9.54",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Boric Acid Powder 17.5% Boron 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "boric-acid-99-9-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "22.87",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Boric Acid Powder | 99.9% Pure 55 lb Bag",
+   "vendor": "Custom Hydro",
+   "handle": "boric-acid-powder-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "83.38",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Boric Acid Powder | 99.9% Pure 8 oz",
+   "vendor": "Custom Hydro",
+   "handle": "boric-acid-99-9-8-oz",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "6.39",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Brandt Sequestar 14% Copper EDTA microgranule",
+   "vendor": "Brandt",
+   "handle": "brandt-sequestar-14-copper-edta-microgranule-25-lb-bag",
+   "variants": [
+    {
+     "title": "5 lb.",
+     "price": "38.02",
+     "available": true
+    },
+    {
+     "title": "25 lb.",
+     "price": "192.28",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Brandt Sequestar 14% Zinc EDTA microgranule",
+   "vendor": "Brandt",
+   "handle": "lidoquest-manganese-edta-13-55-lb-copy",
+   "variants": [
+    {
+     "title": "5 lb.",
+     "price": "26.78",
+     "available": true
+    },
+    {
+     "title": "25 lb.",
+     "price": "128.85",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "BRANDT® Sequestar® 11% Fe DTPA, 25 lb. bag",
+   "vendor": "Brandt",
+   "handle": "brandt®-sequestar®-11-fe-dtpa-25-lb-bag",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "200.23",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Chloride 93% Anhydrous, 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-chloride-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "7.58",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Chloride 93% Anhydrous, 20 lb",
+   "vendor": "Vitro",
+   "handle": "calcium-chloride-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "31.99",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Chloride 93% Anhydrous, 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-chloride-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.38",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium EDTA chelated 9.7% 1 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-edta-chelated-9-7-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "25.68",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium EDTA chelated 9.7% 20 lb.",
+   "vendor": "Nouryon",
+   "handle": "calcium-edta-chelated-9-7-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "213.83",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium EDTA chelated 9.7% 4 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-edta-chelated-9-7-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "67.69",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Formate - 30% soluble calcium fertilizer",
+   "vendor": "Pestell",
+   "handle": "calcium-formate-30-soluble-calcium-fertilizer",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "52.04",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Calcium Formate 30% Ca Fertilizer 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-formate-30-soluble-calcium-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "9.70",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Calcium Formate 30% Ca Fertilizer 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-formate-30-soluble-calcium-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "37.43",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Calcium Formate 30% Ca Fertilizer 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-formate-30-soluble-calcium-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.02",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Calcium Nitrate 15.5-0-0 | 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-nitrate-greenhouse-grade-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "2.26",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Nitrate 15.5-0-0 | 20 lb",
+   "vendor": "Yara",
+   "handle": "calcium-nitrate-greenhouse-grade-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "20.55",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Nitrate 15.5-0-0 | 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-nitrate-greenhouse-grade-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "6.04",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Nitrate 15.5-0-0 | 40 lb",
+   "vendor": "Yara",
+   "handle": "calcium-nitrate-greenhouse-grade-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "38.81",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Nitrate 17-0-0 Low-Ammonium | 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "haifa-cal-prime-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "6.76",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Nitrate 17-0-0 Low-Ammonium | 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "haifa-cal-prime-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "30.50",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Nitrate 17-0-0 Low-Ammonium | 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "haifa-cal-prime-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.50",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Calcium Nitrate 17-0-0 Low-Ammonium | 44 lb",
+   "vendor": "Custom Hydro",
+   "handle": "haifa-cal-prime-44-lb-20-kg",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "48.03",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Chelated Micronutrient Mix 22 lb.",
+   "vendor": "Plant-Prod",
+   "handle": "chelated-micronutrient-mix-22-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "275.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Chelated Micronutrient Mix 4.4 lb.",
+   "vendor": "Plant-Prod",
+   "handle": "chelated-micronutrient-mix-4-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "65.62",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Chelated Micronutrient Mix | 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "chelated-micronutrient-mix-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "36.53",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Chem One Copper Sulfate Fine Crystals | 25% Cu 50 lb",
+   "vendor": "Chem One",
+   "handle": "copper-sulfate-fertilizer-50-lb-chem-one-fines",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "180.56",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper EDTA Chelate | 15% Cu 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "copper-edta-15-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "22.48",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper EDTA Chelate | 15% Cu 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "copper-edta-15-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "193.81",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper EDTA Chelate | 15% Cu 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "copper-edta-15-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "60.67",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper EDTA Chelate | 15% Cu 8 oz",
+   "vendor": "Custom Hydro",
+   "handle": "copper-edta-15-8-ounces",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "12.50",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper Sulfate Fine Crystals | 25% Cu 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "copper-sulfate-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "15.42",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper Sulfate Fine Crystals | 25% Cu 20 lb Pail",
+   "vendor": "Custom Hydro",
+   "handle": "copper-sulfate-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "117.10",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper Sulfate Fine Crystals | 25% Cu 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "copper-sulfate-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "39.48",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper Sulfate Fine Crystals – 8 oz",
+   "vendor": "Custom Hydro",
+   "handle": "copper-sulfate-8-oz",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "9.99",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Copper Sulfate Small Granules – 50 lb",
+   "vendor": "Chem One",
+   "handle": "copper-sulfate-fertilizer-50-lb-small-granule",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "209.75",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "DCAD Plus Potassium Carbonate 0-0-57 | 50 lb",
+   "vendor": "Arm & Hammer",
+   "handle": "potassium-carbonate-50lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "96.43",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Diamond Brand Ferrous Sulfate Monohydrate, 30% Iron | 50 lb",
+   "vendor": "QC Corporation",
+   "handle": "iron-sulfate-30-iron-fertilizer",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "41.23",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Diamond K KMS UltraFines Potassium Magnesium Sulfate 50 lb",
+   "vendor": "Diamond K",
+   "handle": "diamond-k-ultrafines-kms-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "44.25",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Diamond K Premium 97 Powdered Gypsum 50 lb.",
+   "vendor": "Diamond K",
+   "handle": "diamond-k-premium-97-powdered-gypsum-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.97",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Dissolvine Copper EDTA 15% 55 lb.",
+   "vendor": "Nouryon",
+   "handle": "dissolvine-copper-edta-15-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "328.45",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Dissolvine Iron DTPA Chelate – 55 lb",
+   "vendor": "Nouryon",
+   "handle": "dissolvine-iron-chelate-11-dtpa-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "328.44",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Dissolvine Manganese EDTA 13% 55 lb.",
+   "vendor": "Nouryon",
+   "handle": "dissolvine-manganese-edta-13-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "257.16",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Dissolvine Zinc EDTA 15% 55 lb.",
+   "vendor": "Nouryon",
+   "handle": "dissolvine-zinc-edta-15-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "257.16",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "DKP 0-40-53 Fertilizer – 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "dkp-0-41-54-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "15.36",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "DKP 0-41-54 fertilizer 20 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "dkp-0-41-54-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "116.49",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "DKP 0-41-54 fertilizer 4 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "dkp-0-41-54-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "39.30",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa BitterMag Magnesium Sulfate 50 lb",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-bittermag-magnesium-sulfate-heptahydrate-horticultural-grade-50-lb-bag",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "23.36",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa Cal GG 15.5-0-0 | 50 lb",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-cal-gg",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "33.60",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa Cal Prime 17-0-0 Calcium Nitrate, 55 lb Bag",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-cal-prime-17-0-0-calcium-nitrate-fertilizer-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "40.61",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa DKP 0-40-53 fertilizer 50 lb.",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-dkp-0-40-53-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "179.55",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa Magnisal Magnesium Nitrate 11-0-0 Fertilizer 50 lb.",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-magnisal-magnesium-nitrate-11-0-0-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "37.44",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa MAP 12-61-0 Fertilizer – 50 lb Bag",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-map-12-61-0-fertilizer-50-lb-bag",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "62.55",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Haifa Micro Fe DTPA 11% Chelated Iron – 25 kg",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-micro™-iron-dtpa-11-25-kg-copy",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "341.69",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa Monopotassium Phosphate MKP 0-52-34 55 lb",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-mkp-0-52-34-fertilizer-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "88.03",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa Multi-K GG Potassium Nitrate Fertilizer – 55 lb Bag",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-multi-k-gg-potassium-nitrate-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "56.04",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa Multi-K RECI Potassium Nitrate Fertilizer – 55 lb Bag",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-multi-k-reci-potassium-nitrate-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "58.24",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa Phosphoric Acid 75% | 55 Gallon Drum",
+   "vendor": "Haifa Fertilizers",
+   "handle": "75-phosphoric-acid-55-gallon-barrel",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "1061.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa SOP BIO Organic 0-0-52 55 lb",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-sop-bio-0-0-52",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "40.97",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Haifa SOP GG 0-0-51 55 lb.",
+   "vendor": "Haifa Fertilizers",
+   "handle": "haifa-sop-gg-0-0-51-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "44.31",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Hi-Yield Calcium Nitrate | 4 lb",
+   "vendor": "High Yield Products",
+   "handle": "hi-yield-calcium-nitrate-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.92",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Hi-Yield Magnesium Sulfate - 4 lb",
+   "vendor": "Hi-Yield",
+   "handle": "hi-yield-magnesium-sulfate-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "7.76",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "ICL PeaK MKP 0-52-34 Fertilizer 50 lb",
+   "vendor": "ICL Specialty Fertilizers",
+   "handle": "icl-peak-mkp-0-52-34-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "80.45",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Iron DTPA Chelate 11% Fe, 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "10-iron-dtpa-chelated-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "23.76",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Iron DTPA Chelate 11% Fe, 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "10-iron-dtpa-chelated-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "60.67",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Iron EDDHA Chelate 6% Fe, 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "iron-eddha-chelated-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "36.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Iron Sulfate Heptahydrate 20% Fe 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "iron-sulfate-heptahydrate-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "6.91",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Iron Sulfate Heptahydrate 20% Fe 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "iron-sulfate-heptahydrate-4-lb-jar",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.95",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Iron Sulfate Heptahydrate Powder, 20% Iron | 50 lb",
+   "vendor": "Crown Technology Inc.",
+   "handle": "iron-sulfate-heptahydrate-powder-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "39.05",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "K+S Magnesium Sulfate 50 lb",
+   "vendor": "K+S",
+   "handle": "k-s-magnesium-sulfate-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "36.85",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "KMS UltraFines Potassium Magnesium Sulfate 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-magnesium-sulfate-kms-ultrafines-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "7.04",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "KMS UltraFines Potassium Magnesium Sulfate 17.5 lb",
+   "vendor": "Diamond K",
+   "handle": "potassium-magnesium-sulfate-kms-ultrafines-17-5-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "30.19",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "KMS UltraFines Potassium Magnesium Sulfate 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-magnesium-sulfate-kms-ultrafines-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "14.34",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Magnesium EDTA 6% fertilizer 1 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-edta-6-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "26.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium EDTA 6% fertilizer 20 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-edta-6-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "217.03",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium EDTA 6% fertilizer 4 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-edta-6-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "68.65",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium Nitrate Fertilizer 11-0-0 – 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-nitrate-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "9.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium Nitrate Fertilizer 11-0-0 – 17.5 lb",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-nitrate-17-5-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "31.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium Nitrate Fertilizer 11-0-0 – 35 lb",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-nitrate-35-lb-pail",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "45.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium Nitrate Fertilizer 11-0-0 – 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-nitrate-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "12.72",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium Sulfate 1 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-sulfate-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "1.85",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium Sulfate 4 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-sulfate-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "12.26",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium Sulfate Heptahydrate (Epsom Salt) - 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-sulfate-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "14.50",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magnesium Sulfate Heptahydrate (Epsom Salt) - 40 lb",
+   "vendor": "Custom Hydro",
+   "handle": "magnesium-sulfate-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "28.15",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "MagPhos 0-55-18 fertilizer 1 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "magphos-0-55-18-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.50",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "MagPhos 0-55-18 fertilizer 4 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "magphos-0-55-18-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "25.60",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magriculture Magnesium Sulfate Full Pallet",
+   "vendor": "Giles Chemical",
+   "handle": "giles-magriculture-omri-organic-epsom-fertilizer-full-pallet",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "1383.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Magriculture Magnesium Sulfate Heptahydrate 50 lb",
+   "vendor": "Giles Chemical",
+   "handle": "magriculture-magnesium-sulfate-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "29.71",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Manganese EDTA 13% 8 ounces",
+   "vendor": "Custom Hydro",
+   "handle": "manganese-edta-13-8-ounces",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "10.54",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Manganese EDTA Chelate | 13% Mn 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "manganese-edta-13-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "18.59",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Manganese EDTA Chelate | 13% Mn 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "manganese-edta-13-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "154.91",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Manganese EDTA Chelate | 13% Mn 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "manganese-edta-13-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "49.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Manganese Sulfate fertilizer 8 oz.",
+   "vendor": "Prince Agri/Tecmangam",
+   "handle": "manganese-sulfate-fertilizer-8-oz",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "7.60",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Manganese Sulfate Tecmangam Gen 2 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "manganese-sulfate-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "10.64",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Manganese Sulfate Tecmangam Gen 2 20 lb",
+   "vendor": "Prince Agri/Tecmangam",
+   "handle": "manganese-sulfate-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "69.30",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Manganese Sulfate Tecmangam Gen 2 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "manganese-sulfate-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "25.14",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Maximo 360 Zinc Sulfate Monohydrate | OMRI 50 lb",
+   "vendor": "Zinc Nacional",
+   "handle": "maximo-360-soluble-zinc-sulfate-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "72.17",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Maximo 361 Mini-Granule Zinc Sulfate | 35.5% Zn 50 lb",
+   "vendor": "Zinc Nacional",
+   "handle": "maximo-361-mini-granule-zinc-sulfate-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "60.52",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Maximo 363 Granular Zinc Sulfate | 35.5% Zn 50 lb",
+   "vendor": "Zinc Nacional",
+   "handle": "maximo-363-maxi-granule-zinc-sulfate-fertilizer-50-lb-bag",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "81.80",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Monoammonium Phosphate 12-61-0 fertilizer 1 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "monoammonium-phosphate-12-61-0-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "10.92",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Monoammonium Phosphate 12-61-0 Fertilizer – 20 lb",
+   "vendor": "Haifa",
+   "handle": "monoammonium-phosphate-12-61-0-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "75.13",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Monoammonium Phosphate 12-61-0 Fertilizer – 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "monoammonium-phosphate-12-61-0-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "18.19",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Monoammonium Phosphate 12-61-0 Fertilizer – 40 lb",
+   "vendor": "ICL Specialty Fertilizers",
+   "handle": "monoammonium-phosphate-fertilizer-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "110.00",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Monopotassium Phosphate MKP Fertilizer 0-52-34, 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "icl-peak-mkp-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "8.48",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Monopotassium Phosphate MKP Fertilizer 0-52-34, 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "icl-peak-mkp-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "47.28",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Monopotassium Phosphate MKP Fertilizer 0-52-34, 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "icl-peak-mkp-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "18.66",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Monopotassium Phosphate MKP Fertilizer 0-52-34, 40 lb",
+   "vendor": "Custom Hydro",
+   "handle": "icl-peak-mkp-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "69.92",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Old Bridge Zinc Sulfate Monohydrate | OMRI 55 lb",
+   "vendor": "Zinc Nacional",
+   "handle": "old-bridge-soluble-zinc-sulfate-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "85.68",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Organic SOP 0-0-50 Standard Fines | 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-sulfate-standard-fines-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "7.61",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Organic SOP 0-0-50 Standard Fines | 20 lb",
+   "vendor": "Compass Minerals",
+   "handle": "potassium-sulfate-standard-fines-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "50.80",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Organic SOP 0-0-50 Standard Fines | 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-sulfate-standard-fines-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "16.06",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Organic SOP 0-0-50 Standard Fines | 40 lb",
+   "vendor": "Compass Minerals",
+   "handle": "potassium-sulfate-standard-fines-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "80.91",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "OxyChem Potassium Hydroxide Caustic Potash 50 lb",
+   "vendor": "OxyChem",
+   "handle": "oxychem-potassium-hydroxide-flake-caustic-potash-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "129.68",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "PeKacid 0-60-20 fertilizer 1 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "pekacid-0-60-20-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "PeKacid 0-60-20 fertilizer 20 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "pekacid-0-60-20-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "69.03",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "PeKacid 0-60-20 fertilizer 4 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "pekacid-0-60-20-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "25.06",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "PeKacid 0-60-20 Fertilizer 55 lb.",
+   "vendor": "ICL Specialty Fertilizers",
+   "handle": "pekacid-0-60-20-fertilizer-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "101.55",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "PeKacid 0-60-20 Fertilizer – 40 lb Pail",
+   "vendor": "Custom Hydro",
+   "handle": "pekacid-0-60-20-fertilizer-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "132.40",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Peñoles Magnesium Sulfate 50 lb",
+   "vendor": "Custom Hydro",
+   "handle": "penoles-magnesium-sulfate-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "30.51",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Phosphoric Acid 75% pH Down | 1 Gallon",
+   "vendor": "Custom Hydro",
+   "handle": "75-phosphoric-acid-1-gallon",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "42.52",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Phosphoric Acid 75% pH Down | 2.5 Gallon",
+   "vendor": "Custom Hydro",
+   "handle": "75-phosphoric-acid-2-5-gallon",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "82.38",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Phosphoric Acid 75% pH Down | 5 Gallon",
+   "vendor": "Harcros Chemicals",
+   "handle": "75-phosphoric-acid-5-gallon",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "134.79",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Carbonate 0-0-57 | 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-carbonate-1lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "10.85",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Carbonate 0-0-57 | 20 lb",
+   "vendor": "Arm & Hammer",
+   "handle": "potassium-carbonate-20lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "77.10",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Carbonate 0-0-57 | 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "arm-hammer-dcad-plus-potassium-carbonate-4lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "23.44",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Chloride 0-0-62 fertilizer 50 lb.",
+   "vendor": "Bumper Crop",
+   "handle": "potassium-chloride-0-0-62-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "43.68",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Chloride | 62% K₂O, 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-chloride-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "7.75",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Chloride | 62% K₂O, 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-chloride-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "27.02",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Chloride | 62% K₂O, 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-chloride-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "12.46",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Hydroxide 45% Liquid pH Up | 1 Gallon",
+   "vendor": "Harcros Chemicals",
+   "handle": "potassium-hydroxide-45-liquid-1-gallon-jerican",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "38.48",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Hydroxide 45% Liquid pH Up | 2.5 Gallon",
+   "vendor": "Harcros Chemicals",
+   "handle": "potassium-hydroxide-45-liquid-2-5-gallon-jerican",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "65.80",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Hydroxide 45% Liquid pH Up | 5 Gallon",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-hydroxide-45-liquid-5-gallon-jerican",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "117.94",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Hydroxide 45% Liquid pH Up | 55 Gallon Drum",
+   "vendor": "Harcros Chemicals",
+   "handle": "potassium-hydroxide-45-liquid-55-gallon-drum",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "926.84",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Hydroxide Flake 0-0-75 | 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-hydroxide-flake-caustic-potash-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.64",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Hydroxide Flake 0-0-75 | 20 lb",
+   "vendor": "OxyChem",
+   "handle": "potassium-hydroxide-flake-caustic-potash-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "93.39",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Hydroxide Flake 0-0-75 | 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-hydroxide-flake-caustic-potash-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "31.56",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Hydroxide Flake 0-0-75 | 40 lb",
+   "vendor": "Custom Hydro",
+   "handle": "potassium-hydroxide-flake-caustic-potash-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "165.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Sulfate 0-0-51 Greenhouse Grade, 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "sulfate-of-potash-0-0-51-greenhouse-grade-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "9.47",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Sulfate 0-0-51 Greenhouse Grade, 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "sulfate-of-potash-0-0-51-greenhouse-grade-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "36.26",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Sulfate 0-0-51 Greenhouse Grade, 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "sulfate-of-potash-0-0-51-greenhouse-grade-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.82",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Potassium Sulfate 0-0-51 Greenhouse Grade, 40 lb",
+   "vendor": "Custom Hydro",
+   "handle": "sulfate-of-potash-0-0-51-greenhouse-grade-40-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "62.92",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Pro Powders Silica Pro Potassium Silicate",
+   "vendor": "Pro Powders",
+   "handle": "pro-powders-silica-pro-potassium-silicate",
+   "variants": [
+    {
+     "title": "1 lb.",
+     "price": "19.95",
+     "available": true
+    },
+    {
+     "title": "3 lb.",
+     "price": "46.55",
+     "available": true
+    },
+    {
+     "title": "20 lb.",
+     "price": "159.60",
+     "available": true
+    },
+    {
+     "title": "50 lb.",
+     "price": "345.80",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Protassium+ Organic SOP 0-0-50 Standard Fines | 50 lb",
+   "vendor": "Compass Minerals",
+   "handle": "organic-sop-0-0-50-standard-fines-50lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "65.60",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Protassium+ SOP 3IX 0-0-53 Potassium Sulfate 50 lb",
+   "vendor": "Saskatchewan Mining and Minerals",
+   "handle": "protassium-sop-3ix-0-0-53-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "60.98",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Rexolin (Dissolvine) E-Mg-6 magnesium edta fertilizer 55 lb.",
+   "vendor": "Yara",
+   "handle": "rexolin-dissolvine-e-mg-6-magnesium-edta-fertilizer-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "399.26",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "REXOLIN Calcium EDTA fertilizer 55 lb.",
+   "vendor": "Yara",
+   "handle": "rexolin-calcium-edta-fertilizer-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "392.92",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sequestar 13% Manganese EDTA Microgranule",
+   "vendor": "Brandt",
+   "handle": "sequestar-13-manganese-edta-microgranule",
+   "variants": [
+    {
+     "title": "5 lb.",
+     "price": "32.67",
+     "available": true
+    },
+    {
+     "title": "25 lb.",
+     "price": "128.85",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sequestar 13.2% Fe EDTA Iron Chelate - Premium Water-Soluble Iron Fertilizer",
+   "vendor": "Brandt",
+   "handle": "sequestar-13-2-fe-edta-iron-chelate",
+   "variants": [
+    {
+     "title": "5 lb.",
+     "price": "29.65",
+     "available": true
+    },
+    {
+     "title": "25 lb.",
+     "price": "133.90",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sequestar 6% Fe EDDHA Iron Chelate",
+   "vendor": "Brandt",
+   "handle": "sequestar-6-fe-eddha-iron-chelate",
+   "variants": [
+    {
+     "title": "5 lb.",
+     "price": "39.68",
+     "available": true
+    },
+    {
+     "title": "25 lb.",
+     "price": "187.46",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sodium Molybdate 1 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "sodium-molybdate-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "39.95",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sodium Molybdate 8 oz.",
+   "vendor": "Custom Hydro",
+   "handle": "sodium-molybdate-8-oz",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "24.95",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sodium Molybdate fertilizer 20 lb. pail",
+   "vendor": "Custom Hydro",
+   "handle": "sodium-molybdate-fertilizer-20-lb-pail",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "649.95",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sodium Molybdate Fertilizer 250 lb Drum",
+   "vendor": "Chem-met",
+   "handle": "sodium-molybdate-fertilizer-250-lb-drum",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "6627.08",
+     "available": false
+    }
+   ]
+  },
+  {
+   "title": "Sodium Molybdate fertilizer 4 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "sodium-molybdate-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "139.95",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Solubor Boron Fertilizer | 20.5% B 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "solubor-boron-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "11.55",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Solubor Boron Fertilizer | 20.5% B 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "solubor-boron-fertilizer-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "79.94",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Solubor Boron Fertilizer | 20.5% B 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "solubor-boron-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "26.27",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Solubor Boron Fertilizer | 20.5% B 50 lb Bag",
+   "vendor": "US BORAX, 20 Mule Team,Rio Tinto",
+   "handle": "solubor-boron-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "107.32",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Solubor Boron Fertilizer | 20.5% B 8 oz",
+   "vendor": "US BORAX, 20 Mule Team,Rio Tinto",
+   "handle": "solubor-boron-fertilizer-8-oz",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "7.79",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "SoluGreen Ammonium Sulfate 21-0-0 fertilizer 50 lb.",
+   "vendor": "American Plant Food Corp.",
+   "handle": "solugreen-ammonium-sulfate-21-0-0-fertilizer-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "30.27",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "SoluPotasse® SOP 0-0-51 | 55 lb",
+   "vendor": "Tessenderlo Kerley",
+   "handle": "solupotasse-r-55-lb-bag",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "82.33",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Solution Grade Gypsum 1 lb. | Calcium Sulfate",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-sulfate-solution-grade-gypsum-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "5.44",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Solution Grade Gypsum 20 lb. | Calcium Sulfate",
+   "vendor": "American Custom Gypsum",
+   "handle": "calcium-sulfate-solution-grade-gypsum-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "13.26",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Solution Grade Gypsum 4 lb. | Calcium Sulfate",
+   "vendor": "Custom Hydro",
+   "handle": "calcium-sulfate-solution-grade-gypsum-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "9.53",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sul-Po-Mag K-Mag Langbeinite Fertilizer 50 lb",
+   "vendor": "INTREPID POTASH",
+   "handle": "sul-po-mag-standard-mini-granule-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "41.25",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sulfate of Potash Ultra Fines | 0-0-50 | 50 lb",
+   "vendor": "Diamond K",
+   "handle": "diamond-k-solution-grade-ultra-fines-sulfate-of-potash-0-0-50",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "47.88",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sulfuric Acid 40% pH Down | 1 Gallon",
+   "vendor": "Custom Hydro",
+   "handle": "sulfuric-acid-40-1-gallon-jerican",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "27.62",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sulfuric Acid 40% pH Down | 2.5 Gallon",
+   "vendor": "Custom Hydro",
+   "handle": "sulfuric-acid-40-2-5-gallon-jerican",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "46.03",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sulfuric Acid 40% pH Down | 5 Gallon",
+   "vendor": "Harcros Chemicals",
+   "handle": "sulfuric-acid-40-5-gallon-jerican",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "64.89",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Sulfuric Acid 40% pH Down | 55 Gallon Drum",
+   "vendor": "Harcros Chemicals",
+   "handle": "sulfuric-acid-40-55-gallon-drum",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "295.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Tecmangam Manganese Sulfate Mini Granule | 32% Mn 50 lb",
+   "vendor": "Prince Agri/Tecmangam",
+   "handle": "manganese-sulfate-fertilizer-mini-granule-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "54.80",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Tecmangam Manganese Sulfate Soluble Powder | 32% Mn 55 lb",
+   "vendor": "Prince Agri/Tecmangam",
+   "handle": "manganese-sulfate-soluble-fertilizer-powder-55-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "111.20",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Twinsbridge Ferrous Sulfate Monohydrate, 30% Iron | 55 lb",
+   "vendor": "Twinsbridge",
+   "handle": "ferrous-sulfate-monohydrate-30-iron-50-lb-bag",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "43.23",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "YaraLiva CalciNit 15.5-0-0 | 50 lb",
+   "vendor": "Yara",
+   "handle": "yaraliva-calcinit-calcium-nitrate-50-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "37.51",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "YaraLiva CalciNit 15.5-0-0 | Full Pallet",
+   "vendor": "Yara",
+   "handle": "yaraliva-calcinit-greenhouse-solution-grade-full-pallet",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "1746.09",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Zinc EDTA Chelate 14% Zn, 1 lb",
+   "vendor": "Custom Hydro",
+   "handle": "zinc-edta-15-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "18.59",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Zinc EDTA Chelate 14% Zn, 20 lb",
+   "vendor": "Custom Hydro",
+   "handle": "zinc-edta-15-20-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "172.00",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Zinc EDTA Chelate 14% Zn, 4 lb",
+   "vendor": "Custom Hydro",
+   "handle": "zinc-edta-15-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "49.80",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Zinc EDTA Chelate 14% Zn, 8 oz",
+   "vendor": "Custom Hydro",
+   "handle": "zinc-edta-15-8-ounces",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "11.58",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Zinc Sulfate fertilizer 1 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "zinc-sulfate-fertilizer-1-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "8.90",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Zinc Sulfate fertilizer 4 lb.",
+   "vendor": "Custom Hydro",
+   "handle": "zinc-sulfate-fertilizer-4-lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "19.92",
+     "available": true
+    }
+   ]
+  },
+  {
+   "title": "Zinc Sulfate Monohydrate | 35.5% Zn 20 lb Pail",
+   "vendor": "Zinc Nacional",
+   "handle": "zinc-sulfate-fertilizer-20lb",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "51.90",
+     "available": true
+    }
+   ]
+  }
+ ]
+}

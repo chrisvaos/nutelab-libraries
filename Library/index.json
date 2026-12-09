@@ -1,0 +1,148 @@
+{
+ "files": [
+  {
+   "file": "Custom Hydro.nutelab",
+   "brand": "Custom Hydro",
+   "kind": "salts",
+   "products": 59,
+   "priced": 55,
+   "recommended": true
+  },
+  {
+   "file": "Advanced Nutrients.nutelab",
+   "brand": "Advanced Nutrients",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Americore.nutelab",
+   "brand": "Americore",
+   "kind": "feed programs",
+   "products": 3,
+   "programs": 1,
+   "stages": 2
+  },
+  {
+   "file": "Athena.nutelab",
+   "brand": "Athena",
+   "kind": "feed programs",
+   "products": 3,
+   "programs": 5,
+   "stages": 46
+  },
+  {
+   "file": "Cutting Edge Solutions.nutelab",
+   "brand": "Cutting Edge Solutions",
+   "kind": "feed programs",
+   "products": 10,
+   "programs": 2,
+   "stages": 2
+  },
+  {
+   "file": "drip hydro.nutelab",
+   "brand": "drip hydro",
+   "kind": "feed programs",
+   "products": 4,
+   "programs": 1,
+   "stages": 2
+  },
+  {
+   "file": "FloraFlex.nutelab",
+   "brand": "FloraFlex",
+   "kind": "products",
+   "products": 4,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Front Row Ag.nutelab",
+   "brand": "Front Row Ag",
+   "kind": "feed programs",
+   "products": 3,
+   "programs": 1,
+   "stages": 2
+  },
+  {
+   "file": "General Hydroponics.nutelab",
+   "brand": "General Hydroponics",
+   "kind": "feed programs",
+   "products": 12,
+   "programs": 9,
+   "stages": 72
+  },
+  {
+   "file": "Heavy 16.nutelab",
+   "brand": "Heavy 16",
+   "kind": "feed programs",
+   "products": 4,
+   "programs": 1,
+   "stages": 6
+  },
+  {
+   "file": "HGV.nutelab",
+   "brand": "HGV",
+   "kind": "feed programs",
+   "products": 3,
+   "programs": 1,
+   "stages": 2
+  },
+  {
+   "file": "Jack's Nutrients.nutelab",
+   "brand": "Jack's Nutrients",
+   "kind": "feed programs",
+   "products": 3,
+   "programs": 1,
+   "stages": 1
+  },
+  {
+   "file": "JR Crop Tech.nutelab",
+   "brand": "JR Crop Tech",
+   "kind": "feed programs",
+   "products": 4,
+   "programs": 1,
+   "stages": 2
+  },
+  {
+   "file": "Key Grow Solutions.nutelab",
+   "brand": "Key Grow Solutions",
+   "kind": "products",
+   "products": 1,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "King Solomon.nutelab",
+   "brand": "King Solomon",
+   "kind": "feed programs",
+   "products": 2,
+   "programs": 1,
+   "stages": 1
+  },
+  {
+   "file": "Loveland Products.nutelab",
+   "brand": "Loveland Products",
+   "kind": "products",
+   "products": 2,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "MasterBlend.nutelab",
+   "brand": "MasterBlend",
+   "kind": "feed programs",
+   "products": 3,
+   "programs": 1,
+   "stages": 1
+  },
+  {
+   "file": "Rx Green.nutelab",
+   "brand": "Rx Green",
+   "kind": "products",
+   "products": 9,
+   "programs": 0,
+   "stages": 0
+  }
+ ]
+}

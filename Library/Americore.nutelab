@@ -1,0 +1,91 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "Americore",
+   "id": "americore",
+   "name": "Americore (estimated)",
+   "notes": "Estimated by NuteLab from a grower's comparison sheet; not published by Americore.",
+   "per": "gal",
+   "products": [
+    "americore-vegetative",
+    "americal-calcium-nitrate",
+    "americore-flowering"
+   ],
+   "source": "Estimated: back-calculated from a grower's nutrient comparison sheet (fits within 1.3%)",
+   "stages": [
+    {
+     "doses": {
+      "americal-calcium-nitrate": 3.0,
+      "americore-vegetative": 4.0
+     },
+     "name": "Veg"
+    },
+    {
+     "doses": {
+      "americal-calcium-nitrate": 4.2,
+      "americore-flowering": 7.0
+     },
+     "name": "Flower"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "americore",
+  "name": "Americore"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 18,
+    "NO3": 13
+   },
+   "formula": "13-0-0-18 Ca",
+   "id": "americal-calcium-nitrate",
+   "keywords": "Americore",
+   "name": "Americal Calcium Nitrate",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "B": 0.05,
+    "Cu": 0.018,
+    "Fe": 0.3,
+    "K2O": 26.0,
+    "Mg": 2.8,
+    "Mn": 0.1,
+    "Mo": 0.01,
+    "NH4": 3,
+    "NO3": 5,
+    "P2O5": 14.0,
+    "Zn": 0.03
+   },
+   "formula": "8-14-26",
+   "id": "americore-vegetative",
+   "keywords": "Americore",
+   "name": "Americore Vegetative",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  },
+  {
+   "analysis": {
+    "B": 0.03,
+    "Cu": 0.01,
+    "Fe": 0.14,
+    "K2O": 26.0,
+    "Mg": 4,
+    "Mn": 0.07,
+    "Mo": 0.006,
+    "P2O5": 18.0,
+    "S": 10,
+    "Zn": 0.02
+   },
+   "formula": "0-18-26",
+   "id": "americore-flowering",
+   "keywords": "Americore",
+   "name": "Americore Flowering",
+   "source": "Label analysis carried over from the earlier library; confirm against the current label"
+  }
+ ],
+ "version": 1
+}
