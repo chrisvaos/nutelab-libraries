@@ -16,6 +16,8 @@ already there and differs, NuteLab asks which version to keep.
 | Cutting Edge Solutions | Products and feed programs from the labels |
 | CropSalt | Veg A/B, Bloom A/B and Cake from the bag labels, with the soluble feed chart |
 | House & Garden | The 3-part dry base (CalMag, Grow, Bloom Powder) with its 8-week chart, plus boosters and additives |
+| Ambrosia Cropz, Rare Dankness | Dry bases from the labels, with the brand's feed chart |
+| Botanicare, Brandt, Dyna-Gro, Dutch Master, Elite Nutrients, Europonic, Eurosolids, FoxFarm, Grow More, Haifa, Hydrodynamics, Hydroponic Research, ICL, Nectar of the Gods, Rock Nutrients, TPS Nutrients, Yara | Products from their labels and SDS sheets |
 | Plant Life Co | Base salts, Cal-Mag, silica, finishers and micros from the labels on its product pages |
 | PowerSi, Vital Garden Supply | Additives; analyses from retailer listings or grades only (see each product's source) |
 | Mills Nutrients | Basis A and B from Mills' datasheets, with the Regular chart for tap and RO water (A+B only; the additives have no published analysis) |
