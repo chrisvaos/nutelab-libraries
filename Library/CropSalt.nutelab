@@ -1,0 +1,189 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "CropSalt",
+   "id": "soluble-feed-chart",
+   "name": "CropSalt Soluble Feed Chart",
+   "notes": "Dissolve A fully, then add B; never mix the dry powders. Veg longer than 4 weeks: repeat week 4. Flower longer than 9 weeks: keep Bloom A+B until the last 2.5 weeks, then Cake alone. CropSalt's coco chart targets EC 2.1-2.5 with RO water, pH about 6.2.",
+   "per": "gal",
+   "products": [
+    "bloom-a",
+    "bloom-b",
+    "cake",
+    "veg-a",
+    "veg-b"
+   ],
+   "source": "CropSalt soluble feed chart, grams per US gallon (cropsalt.com feed charts, Nov 2026)",
+   "stages": [
+    {
+     "doses": {
+      "veg-a": 4.6,
+      "veg-b": 3.1
+     },
+     "name": "Veg W1"
+    },
+    {
+     "doses": {
+      "veg-a": 4.6,
+      "veg-b": 3.1
+     },
+     "name": "Veg W2"
+    },
+    {
+     "doses": {
+      "veg-a": 4.6,
+      "veg-b": 3.1
+     },
+     "name": "Veg W3"
+    },
+    {
+     "doses": {
+      "veg-a": 4.6,
+      "veg-b": 3.1
+     },
+     "name": "Veg W4"
+    },
+    {
+     "doses": {
+      "veg-a": 4.6,
+      "veg-b": 3.1
+     },
+     "name": "Flower W1"
+    },
+    {
+     "doses": {
+      "veg-a": 4.6,
+      "veg-b": 3.1
+     },
+     "name": "Flower W2"
+    },
+    {
+     "doses": {
+      "veg-a": 4.6,
+      "veg-b": 3.1
+     },
+     "name": "Flower W3"
+    },
+    {
+     "doses": {
+      "bloom-a": 5.1,
+      "bloom-b": 2.6
+     },
+     "name": "Flower W4"
+    },
+    {
+     "doses": {
+      "bloom-a": 5.1,
+      "bloom-b": 2.6
+     },
+     "name": "Flower W5"
+    },
+    {
+     "doses": {
+      "bloom-a": 5.1,
+      "bloom-b": 2.6
+     },
+     "name": "Flower W6"
+    },
+    {
+     "doses": {
+      "bloom-a": 5.1,
+      "bloom-b": 2.6
+     },
+     "name": "Flower W7"
+    },
+    {
+     "doses": {
+      "cake": 3.0
+     },
+     "name": "Flower W8"
+    },
+    {
+     "doses": {
+      "cake": 3.0
+     },
+     "name": "Flower W9"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "cropsalt",
+  "name": "CropSalt",
+  "website": "https://cropsalt.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.03,
+    "Fe": 0.15,
+    "K2O": 16,
+    "Mg": 6,
+    "Mo": 0.005,
+    "NH4": 0.3,
+    "NO3": 2.7,
+    "P2O5": 7,
+    "S": 8
+   },
+   "id": "veg-a",
+   "keywords": "CropSalt",
+   "liquid": false,
+   "name": "CropSalt Veg A 3-7-16",
+   "source": "CropSalt Veg A bag label (cropsalt.com 5 lb set photo, Dec 2026)"
+  },
+  {
+   "analysis": {
+    "Ca": 19,
+    "NH4": 0.9,
+    "NO3": 13.1
+   },
+   "id": "veg-b",
+   "keywords": "CropSalt",
+   "liquid": false,
+   "name": "CropSalt Veg B 14-0-0",
+   "source": "CropSalt Veg B bag label (cropsalt.com 5 lb set photo, Dec 2026)"
+  },
+  {
+   "analysis": {
+    "B": 0.02,
+    "Fe": 0.15,
+    "K2O": 22,
+    "Mg": 5,
+    "Mo": 0.005,
+    "NH4": 0.3,
+    "NO3": 2.7,
+    "P2O5": 12,
+    "S": 9
+   },
+   "id": "bloom-a",
+   "keywords": "CropSalt",
+   "liquid": false,
+   "name": "CropSalt Bloom A 3-12-22",
+   "source": "CropSalt Bloom A bag label (cropsalt.com 5 lb set photo, Dec 2026)"
+  },
+  {
+   "analysis": {
+    "Ca": 18,
+    "NH4": 0.9,
+    "NO3": 12.1
+   },
+   "id": "bloom-b",
+   "keywords": "CropSalt",
+   "liquid": false,
+   "name": "CropSalt Bloom B 13-0-0",
+   "source": "CropSalt Bloom B bag label (cropsalt.com 5 lb set photo, Dec 2026)"
+  },
+  {
+   "analysis": {
+    "K2O": 4
+   },
+   "id": "cake",
+   "keywords": "CropSalt",
+   "liquid": false,
+   "name": "CropSalt Cake 0-0-4",
+   "source": "CropSalt Cake bag label (cropsalt.com 5 lb set photo, Dec 2026); derived from potassium sulfate, only K2O is guaranteed"
+  }
+ ],
+ "version": 1
+}

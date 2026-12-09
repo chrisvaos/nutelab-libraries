@@ -57,6 +57,33 @@ packs={
   "L","Mills Regular growth chart, osmosis water with EC 0.0 (mills-nutrients.com/growth-charts)",
   "Basis A and B only: Start-R, C4, Ultimate PK and Vitalize are left out because Mills publishes no analysis for them. The chart's weeks run from early growth to late bloom; check the chart for which weeks are growth and which are bloom. Add Vitalize first, then Basis A, then Basis B; pH 5.5-6.5."),
 ]),
+"CropSalt":("cropsalt","https://cropsalt.com",[
+ sub("veg-a","CropSalt Veg A 3-7-16",D+"CropSalt Veg A bag label (cropsalt.com 5 lb set photo, Dec 2026)",NO3=2.7,NH4=0.3,P2O5=7,K2O=16,Mg=6,S=8,B=0.03,Fe=0.15,Mo=0.005),
+ sub("veg-b","CropSalt Veg B 14-0-0",D+"CropSalt Veg B bag label (cropsalt.com 5 lb set photo, Dec 2026)",NO3=13.1,NH4=0.9,Ca=19),
+ sub("bloom-a","CropSalt Bloom A 3-12-22",D+"CropSalt Bloom A bag label (cropsalt.com 5 lb set photo, Dec 2026)",NO3=2.7,NH4=0.3,P2O5=12,K2O=22,Mg=5,S=9,B=0.02,Fe=0.15,Mo=0.005),
+ sub("bloom-b","CropSalt Bloom B 13-0-0",D+"CropSalt Bloom B bag label (cropsalt.com 5 lb set photo, Dec 2026)",NO3=12.1,NH4=0.9,Ca=18),
+ sub("cake","CropSalt Cake 0-0-4",D+"CropSalt Cake bag label (cropsalt.com 5 lb set photo, Dec 2026); derived from potassium sulfate, only K2O is guaranteed",K2O=4),
+],[
+ ("soluble-feed-chart","CropSalt Soluble Feed Chart",
+  [(f"Veg W{i}",{"veg-a":4.6,"veg-b":3.1}) for i in range(1,5)]
+  +[(f"Flower W{i}",{"veg-a":4.6,"veg-b":3.1}) for i in range(1,4)]
+  +[(f"Flower W{i}",{"bloom-a":5.1,"bloom-b":2.6}) for i in range(4,8)]
+  +[(f"Flower W{i}",{"cake":3.0}) for i in range(8,10)],
+  "gal","CropSalt soluble feed chart, grams per US gallon (cropsalt.com feed charts, Nov 2026)",
+  "Dissolve A fully, then add B; never mix the dry powders. Veg longer than 4 weeks: repeat week 4. Flower longer than 9 weeks: keep Bloom A+B until the last 2.5 weeks, then Cake alone. CropSalt's coco chart targets EC 2.1-2.5 with RO water, pH about 6.2."),
+]),
+"PowerSi":("powersi","https://power.si",[
+ sub("power-si-original","Power Si Original 1-3-1",D+"Guaranteed analysis from a retailer listing (provisiongardens.com), not the maker; density not published, 1.0 assumed. Urea N entered as NH4",True,1.0,NH4=1.0,P2O5=3,K2O=1,Mo=0.008,Si=2.21),
+ sub("power-si-bloom","Power Si Bloom 1-2-0.5",D+"Unconfirmed: guaranteed analysis from a retailer search listing (htgsupply.com); density not published, 1.0 assumed. N form not stated, entered as NH4",True,1.0,NH4=1.0,P2O5=2,K2O=0.5,B=0.007,Si=0.66),
+],[]),
+"Vital Garden Supply":("vital-garden-supply","https://vitalgardensupply.com",[
+ sub("vital-veg","Vital Veg 5-0-2",D+"Grade from vitalgardensupply.com; density 1.13 from its SDS. Organic N entered as NH4; no other nutrients guaranteed",True,1.13,NH4=5,K2O=2),
+ sub("vital-bloom","Vital Bloom 2-5-1",D+"Grade from vitalgardensupply.com (fish hydrolysate, potassium sulfate, phosphoric acid); density not published, 1.0 assumed. Organic N entered as NH4",True,1.0,NH4=2,P2O5=5,K2O=1),
+ sub("vital-fish-hydrolysate","Vital Fish Hydrolysate 2-4-0",D+"Grade from vitalgardensupply.com; density not published, 1.0 assumed. Organic N entered as NH4",True,1.0,NH4=2,P2O5=4),
+ sub("vital-fish-powder","Vital Fish Powder 15-0-0.5",D+"Grade from vitalgardensupply.com (fish protein hydrolysate). Organic N entered as NH4",NH4=15,K2O=0.5),
+ sub("vital-flower-powder","Vital Flower Powder 4-5-13",D+"Grade from vitalgardensupply.com (fish protein, sulfate of potash, bone meal). Organic N entered as NH4; Ca and S not guaranteed",NH4=4,P2O5=5,K2O=13),
+ sub("vital-kelp","Vital Kelp 0.5-0-17",D+"Grade from vitalgardensupply.com (Ascophyllum nodosum, potassium hydroxide extractant). Organic N entered as NH4",NH4=0.5,K2O=17),
+],[]),
 }
 for brand,(pid,site,subs,progs) in packs.items():
     for s in subs:

@@ -33,6 +33,14 @@
    "stages": 46
   },
   {
+   "file": "CropSalt.nutelab",
+   "brand": "CropSalt",
+   "kind": "feed programs",
+   "products": 5,
+   "programs": 1,
+   "stages": 13
+  },
+  {
    "file": "Cutting Edge Solutions.nutelab",
    "brand": "Cutting Edge Solutions",
    "kind": "feed programs",
@@ -145,10 +153,26 @@
    "stages": 22
   },
   {
+   "file": "PowerSi.nutelab",
+   "brand": "PowerSi",
+   "kind": "products",
+   "products": 2,
+   "programs": 0,
+   "stages": 0
+  },
+  {
    "file": "Rx Green.nutelab",
    "brand": "Rx Green",
    "kind": "products",
    "products": 9,
+   "programs": 0,
+   "stages": 0
+  },
+  {
+   "file": "Vital Garden Supply.nutelab",
+   "brand": "Vital Garden Supply",
+   "kind": "products",
+   "products": 6,
    "programs": 0,
    "stages": 0
   }

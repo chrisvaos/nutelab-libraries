@@ -1,0 +1,82 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "vital-garden-supply",
+  "name": "Vital Garden Supply",
+  "website": "https://vitalgardensupply.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "K2O": 2,
+    "NH4": 5
+   },
+   "density": 1.13,
+   "id": "vital-veg",
+   "keywords": "Vital Garden Supply",
+   "liquid": true,
+   "name": "Vital Veg 5-0-2",
+   "source": "Grade from vitalgardensupply.com; density 1.13 from its SDS. Organic N entered as NH4; no other nutrients guaranteed"
+  },
+  {
+   "analysis": {
+    "K2O": 1,
+    "NH4": 2,
+    "P2O5": 5
+   },
+   "density": 1.0,
+   "id": "vital-bloom",
+   "keywords": "Vital Garden Supply",
+   "liquid": true,
+   "name": "Vital Bloom 2-5-1",
+   "source": "Grade from vitalgardensupply.com (fish hydrolysate, potassium sulfate, phosphoric acid); density not published, 1.0 assumed. Organic N entered as NH4"
+  },
+  {
+   "analysis": {
+    "NH4": 2,
+    "P2O5": 4
+   },
+   "density": 1.0,
+   "id": "vital-fish-hydrolysate",
+   "keywords": "Vital Garden Supply",
+   "liquid": true,
+   "name": "Vital Fish Hydrolysate 2-4-0",
+   "source": "Grade from vitalgardensupply.com; density not published, 1.0 assumed. Organic N entered as NH4"
+  },
+  {
+   "analysis": {
+    "K2O": 0.5,
+    "NH4": 15
+   },
+   "id": "vital-fish-powder",
+   "keywords": "Vital Garden Supply",
+   "liquid": false,
+   "name": "Vital Fish Powder 15-0-0.5",
+   "source": "Grade from vitalgardensupply.com (fish protein hydrolysate). Organic N entered as NH4"
+  },
+  {
+   "analysis": {
+    "K2O": 13,
+    "NH4": 4,
+    "P2O5": 5
+   },
+   "id": "vital-flower-powder",
+   "keywords": "Vital Garden Supply",
+   "liquid": false,
+   "name": "Vital Flower Powder 4-5-13",
+   "source": "Grade from vitalgardensupply.com (fish protein, sulfate of potash, bone meal). Organic N entered as NH4; Ca and S not guaranteed"
+  },
+  {
+   "analysis": {
+    "K2O": 17,
+    "NH4": 0.5
+   },
+   "id": "vital-kelp",
+   "keywords": "Vital Garden Supply",
+   "liquid": false,
+   "name": "Vital Kelp 0.5-0-17",
+   "source": "Grade from vitalgardensupply.com (Ascophyllum nodosum, potassium hydroxide extractant). Organic N entered as NH4"
+  }
+ ],
+ "version": 1
+}

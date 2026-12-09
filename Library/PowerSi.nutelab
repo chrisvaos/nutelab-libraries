@@ -1,0 +1,41 @@
+{
+ "format": "nutelab",
+ "publisher": {
+  "id": "powersi",
+  "name": "PowerSi",
+  "website": "https://power.si"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "K2O": 1,
+    "Mo": 0.008,
+    "NH4": 1.0,
+    "P2O5": 3,
+    "Si": 2.21
+   },
+   "density": 1.0,
+   "id": "power-si-original",
+   "keywords": "PowerSi",
+   "liquid": true,
+   "name": "Power Si Original 1-3-1",
+   "source": "Guaranteed analysis from a retailer listing (provisiongardens.com), not the maker; density not published, 1.0 assumed. Urea N entered as NH4"
+  },
+  {
+   "analysis": {
+    "B": 0.007,
+    "K2O": 0.5,
+    "NH4": 1.0,
+    "P2O5": 2,
+    "Si": 0.66
+   },
+   "density": 1.0,
+   "id": "power-si-bloom",
+   "keywords": "PowerSi",
+   "liquid": true,
+   "name": "Power Si Bloom 1-2-0.5",
+   "source": "Unconfirmed: guaranteed analysis from a retailer search listing (htgsupply.com); density not published, 1.0 assumed. N form not stated, entered as NH4"
+  }
+ ],
+ "version": 1
+}
