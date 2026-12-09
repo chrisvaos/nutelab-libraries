@@ -1,0 +1,260 @@
+{
+ "format": "nutelab",
+ "programs": [
+  {
+   "brand": "House & Garden",
+   "id": "dry-3-part-8-week",
+   "name": "H&G 3-Part Dry Base, 8 weeks (RO water)",
+   "notes": "Grams of powder and mL of liquid per US gallon. EC targets 1.2 (cuttings), 2.0, 2.2, then flower 2.2, 2.5, 2.7, 3.0, 2.8, 2.4, 2.4, 2.4. Keep each powder in its own stock tank. Optional 3-5 day flush after week 8.",
+   "per": "gal",
+   "products": [
+    "bloom-powder",
+    "bud-xl",
+    "calmag-powder",
+    "drip-clean",
+    "grow-powder"
+   ],
+   "source": "House & Garden 8 Week Dry 3-Part Base Feed Chart (house-garden.us, Sep 2025), RO water",
+   "stages": [
+    {
+     "doses": {
+      "calmag-powder": 2.6,
+      "drip-clean": 0.4,
+      "grow-powder": 1.4
+     },
+     "name": "Cuttings/Seedlings"
+    },
+    {
+     "doses": {
+      "calmag-powder": 4.5,
+      "drip-clean": 0.4,
+      "grow-powder": 2.5
+     },
+     "name": "Veg 1"
+    },
+    {
+     "doses": {
+      "calmag-powder": 5.2,
+      "drip-clean": 0.4,
+      "grow-powder": 2.7
+     },
+     "name": "Veg 2"
+    },
+    {
+     "doses": {
+      "bloom-powder": 3.5,
+      "calmag-powder": 4.4,
+      "drip-clean": 0.4
+     },
+     "name": "Flower 1"
+    },
+    {
+     "doses": {
+      "bloom-powder": 3.9,
+      "calmag-powder": 5.0,
+      "drip-clean": 0.4
+     },
+     "name": "Flower 2"
+    },
+    {
+     "doses": {
+      "bloom-powder": 4.5,
+      "calmag-powder": 5.4,
+      "drip-clean": 0.4
+     },
+     "name": "Flower 3"
+    },
+    {
+     "doses": {
+      "bloom-powder": 4.9,
+      "bud-xl": 3.8,
+      "calmag-powder": 6.1,
+      "drip-clean": 0.4
+     },
+     "name": "Flower 4"
+    },
+    {
+     "doses": {
+      "bloom-powder": 4.7,
+      "bud-xl": 3.8,
+      "calmag-powder": 5.9,
+      "drip-clean": 0.4
+     },
+     "name": "Flower 5"
+    },
+    {
+     "doses": {
+      "bloom-powder": 4.0,
+      "bud-xl": 3.8,
+      "calmag-powder": 5.0,
+      "drip-clean": 0.4
+     },
+     "name": "Flower 6"
+    },
+    {
+     "doses": {
+      "bloom-powder": 4.0,
+      "bud-xl": 3.8,
+      "calmag-powder": 5.0,
+      "drip-clean": 0.4
+     },
+     "name": "Flower 7"
+    },
+    {
+     "doses": {
+      "bloom-powder": 4.0,
+      "bud-xl": 3.8,
+      "calmag-powder": 5.0,
+      "drip-clean": 0.4
+     },
+     "name": "Flower 8"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "house-and-garden",
+  "name": "House & Garden",
+  "website": "https://house-garden.us"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "Ca": 10,
+    "Mg": 3,
+    "NH4": 0.1,
+    "NO3": 11.9
+   },
+   "id": "calmag-powder",
+   "keywords": "House & Garden",
+   "liquid": false,
+   "name": "H&G CalMag Powder 12-0-0",
+   "source": "CalMag Powder House & Garden US label, house-garden.us product page (Dec 2026)"
+  },
+  {
+   "analysis": {
+    "B": 0.05,
+    "Cu": 0.15,
+    "Fe": 0.7,
+    "K2O": 28,
+    "Mn": 0.35,
+    "Mo": 0.007,
+    "NH4": 2,
+    "P2O5": 12,
+    "S": 9,
+    "Zn": 0.25
+   },
+   "id": "grow-powder",
+   "keywords": "House & Garden",
+   "liquid": false,
+   "name": "H&G Grow Powder 2-12-28",
+   "source": "Grow Powder House & Garden US label, house-garden.us product page (Dec 2026)"
+  },
+  {
+   "analysis": {
+    "B": 0.05,
+    "Cu": 0.15,
+    "Fe": 0.5,
+    "K2O": 32,
+    "Mn": 0.25,
+    "Mo": 0.0012,
+    "NH4": 1,
+    "P2O5": 18,
+    "S": 8,
+    "Zn": 0.15
+   },
+   "id": "bloom-powder",
+   "keywords": "House & Garden",
+   "liquid": false,
+   "name": "H&G Bloom Powder 1-18-32",
+   "source": "Bloom Powder House & Garden US label, house-garden.us product page (Dec 2026)"
+  },
+  {
+   "analysis": {
+    "Mg": 5,
+    "NO3": 5
+   },
+   "density": 1.0,
+   "id": "magnesium-boost",
+   "keywords": "House & Garden",
+   "liquid": true,
+   "name": "H&G Magnesium Boost 5-0-0",
+   "source": "Magnesium Boost House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed"
+  },
+  {
+   "analysis": {
+    "NH4": 1.04,
+    "NO3": 0.56
+   },
+   "density": 1.0,
+   "id": "nitrogen-boost",
+   "keywords": "House & Garden",
+   "liquid": true,
+   "name": "H&G Nitrogen Boost 1.6-0-0",
+   "source": "Nitrogen Boost House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed"
+  },
+  {
+   "analysis": {
+    "K2O": 0.2,
+    "NH4": 0.02,
+    "NO3": 0.38
+   },
+   "density": 1.0,
+   "id": "bud-xl",
+   "keywords": "House & Garden",
+   "liquid": true,
+   "name": "H&G Bud-XL 0.4-0-0.2",
+   "source": "Bud-XL House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed"
+  },
+  {
+   "analysis": {
+    "K2O": 0.7,
+    "NH4": 0.02,
+    "NO3": 0.18
+   },
+   "density": 1.0,
+   "id": "multi-zen",
+   "keywords": "House & Garden",
+   "liquid": true,
+   "name": "H&G Multi Zen 0.2-0-0.7",
+   "source": "Multi Zen House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed"
+  },
+  {
+   "analysis": {
+    "K2O": 0.6,
+    "P2O5": 0.7
+   },
+   "density": 1.0,
+   "id": "top-booster",
+   "keywords": "House & Garden",
+   "liquid": true,
+   "name": "H&G Top Booster 0-0.7-0.6",
+   "source": "Top Booster House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed"
+  },
+  {
+   "analysis": {
+    "K2O": 4,
+    "NH4": 1
+   },
+   "density": 1.0,
+   "id": "amino-treatment",
+   "keywords": "House & Garden",
+   "liquid": true,
+   "name": "H&G Amino Treatment 1-0-4",
+   "source": "Amino Treatment House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed; amino N entered as NH4"
+  },
+  {
+   "analysis": {
+    "K2O": 0.6,
+    "P2O5": 0.18
+   },
+   "density": 1.0,
+   "id": "drip-clean",
+   "keywords": "House & Garden",
+   "liquid": true,
+   "name": "H&G Drip Clean 0-0.18-0.6",
+   "source": "Drip Clean House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed"
+  }
+ ],
+ "version": 1
+}

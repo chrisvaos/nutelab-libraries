@@ -103,6 +103,22 @@ packs={
  sub("terra-trace","Terra Trace Micronutrient Super Mix",D+"Terra Trace Plant Life Co label, plantlifeco.com product page (Dec 2026); density 10.8 lb/gal; glucoheptonate chelates",True,10.8/LB,Mg=1,S=3.5,B=0.02,Cu=0.25,Fe=4,Mn=1,Mo=0.005,Zn=0.6),
  sub("tigers-eye-ph-down","Tiger's Eye pH Down (Sulfuric)",D+"Tiger's Eye pH Down Plant Life Co label, plantlifeco.com product page (Dec 2026); density 12.7 lb/gal",True,12.7/LB,S=16),
 ],[]),
+"House & Garden":("house-and-garden","https://house-garden.us",[
+ sub("calmag-powder","H&G CalMag Powder 12-0-0",D+"CalMag Powder House & Garden US label, house-garden.us product page (Dec 2026)",NO3=11.9,NH4=0.1,Ca=10,Mg=3),
+ sub("grow-powder","H&G Grow Powder 2-12-28",D+"Grow Powder House & Garden US label, house-garden.us product page (Dec 2026)",NH4=2,P2O5=12,K2O=28,S=9,B=0.05,Cu=0.15,Fe=0.7,Mn=0.35,Mo=0.007,Zn=0.25),
+ sub("bloom-powder","H&G Bloom Powder 1-18-32",D+"Bloom Powder House & Garden US label, house-garden.us product page (Dec 2026)",NH4=1,P2O5=18,K2O=32,S=8,B=0.05,Cu=0.15,Fe=0.5,Mn=0.25,Mo=0.0012,Zn=0.15),
+ sub("magnesium-boost","H&G Magnesium Boost 5-0-0",D+"Magnesium Boost House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed",True,1.0,NO3=5,Mg=5),
+ sub("nitrogen-boost","H&G Nitrogen Boost 1.6-0-0",D+"Nitrogen Boost House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed",True,1.0,NO3=0.56,NH4=1.04),
+ sub("bud-xl","H&G Bud-XL 0.4-0-0.2",D+"Bud-XL House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed",True,1.0,NO3=0.38,NH4=0.02,K2O=0.2),
+ sub("multi-zen","H&G Multi Zen 0.2-0-0.7",D+"Multi Zen House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed",True,1.0,NO3=0.18,NH4=0.02,K2O=0.7),
+ sub("top-booster","H&G Top Booster 0-0.7-0.6",D+"Top Booster House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed",True,1.0,P2O5=0.7,K2O=0.6),
+ sub("amino-treatment","H&G Amino Treatment 1-0-4",D+"Amino Treatment House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed; amino N entered as NH4",True,1.0,NH4=1,K2O=4),
+ sub("drip-clean","H&G Drip Clean 0-0.18-0.6",D+"Drip Clean House & Garden US label, house-garden.us product page (Dec 2026); density not published, 1.0 assumed",True,1.0,P2O5=0.18,K2O=0.6),
+],[
+ ("dry-3-part-8-week","H&G 3-Part Dry Base, 8 weeks (RO water)",[('Cuttings/Seedlings', {'calmag-powder': 2.6, 'grow-powder': 1.4, 'drip-clean': 0.4}), ('Veg 1', {'calmag-powder': 4.5, 'grow-powder': 2.5, 'drip-clean': 0.4}), ('Veg 2', {'calmag-powder': 5.2, 'grow-powder': 2.7, 'drip-clean': 0.4}), ('Flower 1', {'calmag-powder': 4.4, 'bloom-powder': 3.5, 'drip-clean': 0.4}), ('Flower 2', {'calmag-powder': 5.0, 'bloom-powder': 3.9, 'drip-clean': 0.4}), ('Flower 3', {'calmag-powder': 5.4, 'bloom-powder': 4.5, 'drip-clean': 0.4}), ('Flower 4', {'calmag-powder': 6.1, 'bloom-powder': 4.9, 'drip-clean': 0.4, 'bud-xl': 3.8}), ('Flower 5', {'calmag-powder': 5.9, 'bloom-powder': 4.7, 'drip-clean': 0.4, 'bud-xl': 3.8}), ('Flower 6', {'calmag-powder': 5.0, 'bloom-powder': 4.0, 'drip-clean': 0.4, 'bud-xl': 3.8}), ('Flower 7', {'calmag-powder': 5.0, 'bloom-powder': 4.0, 'drip-clean': 0.4, 'bud-xl': 3.8}), ('Flower 8', {'calmag-powder': 5.0, 'bloom-powder': 4.0, 'drip-clean': 0.4, 'bud-xl': 3.8})],
+  "gal","House & Garden 8 Week Dry 3-Part Base Feed Chart (house-garden.us, Sep 2025), RO water",
+  "Grams of powder and mL of liquid per US gallon. EC targets 1.2 (cuttings), 2.0, 2.2, then flower 2.2, 2.5, 2.7, 3.0, 2.8, 2.4, 2.4, 2.4. Keep each powder in its own stock tank. Optional 3-5 day flush after week 8."),
+]),
 }
 for brand,(pid,site,subs,progs) in packs.items():
     for s in subs:
