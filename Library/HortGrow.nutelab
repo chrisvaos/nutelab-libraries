@@ -1,0 +1,575 @@
+{
+ "format": "nutelab",
+ "formulations": [
+  {
+   "group": "HortGrow",
+   "id": "reference-veg",
+   "name": "HortGrow Veg reference (EC 2.2)",
+   "notes": "Base and Build at 1:100 from 1 lb/gal stock (4.54 g/gal each); calculated EC 2.216.",
+   "ppm": {
+    "B": 0.8,
+    "Ca": 263.5,
+    "Cu": 0.6,
+    "Fe": 3.6,
+    "K": 201.8,
+    "Mg": 66.0,
+    "Mn": 2.4,
+    "Mo": 0.1,
+    "NH4": 3.4,
+    "NO3": 187.2,
+    "Na": 0.9,
+    "P": 33.0,
+    "S": 148.3,
+    "Zn": 1.2
+   }
+  },
+  {
+   "group": "HortGrow",
+   "id": "reference-bloom",
+   "name": "HortGrow Bloom reference (EC 2.5)",
+   "notes": "Base at 1:100 and Burst at 1:75 from 1 lb/gal stock (4.54 and 6.05 g/gal); calculated EC 2.531.",
+   "ppm": {
+    "B": 0.8,
+    "Ca": 263.5,
+    "Cu": 0.6,
+    "Fe": 3.6,
+    "K": 327.1,
+    "Mg": 72.0,
+    "Mn": 2.4,
+    "Mo": 0.1,
+    "NH4": 3.4,
+    "NO3": 187.2,
+    "Na": 0.9,
+    "P": 66.0,
+    "S": 190.2,
+    "Zn": 1.2
+   }
+  }
+ ],
+ "programs": [
+  {
+   "brand": "HortGrow",
+   "id": "light-program",
+   "name": "HortGrow Light",
+   "notes": "Grams per gallon of irrigation water for batch tanks. EC is the fertilizer contribution above source water. For stock injection, mix 1 lb per gallon of finished stock (119.8 g/L) with Base and Build or Burst in separate tanks; mL of stock per gallon equals grams per gallon times 8.345. Input pH 5.8 to 6.2. Vegetative ratio Base to Build 1:1 by weight; flower ratio Base to Burst 3:4. Target EC by stage: Prop 0.8, Veg W1 1.2, Veg W2 1.3, Veg W3 1.4, Veg W4 1.5, Flower W1 1.6, Flower W2 1.7, Flower W3 1.8, Flower W4 1.8, Flower W5 1.8, Flower W6 1.8, Flower W7 1.6, Flower W8 1.4, Fade 0.8.",
+   "per": "gal",
+   "products": [
+    "hortgrow-base",
+    "hortgrow-build",
+    "hortgrow-burst"
+   ],
+   "source": "HortGrow Nutrient Feed Chart rev 1.0 (Nov 2026), calculated from HortGrow formulation workbook rev 1.1",
+   "stages": [
+    {
+     "doses": {
+      "hortgrow-base": 1.6,
+      "hortgrow-build": 1.6
+     },
+     "name": "Prop"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.5,
+      "hortgrow-build": 2.5
+     },
+     "name": "Veg W1"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.7,
+      "hortgrow-build": 2.7
+     },
+     "name": "Veg W2"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.9,
+      "hortgrow-build": 2.9
+     },
+     "name": "Veg W3"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.1,
+      "hortgrow-build": 3.1
+     },
+     "name": "Veg W4"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.9,
+      "hortgrow-burst": 3.8
+     },
+     "name": "Flower W1"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.0,
+      "hortgrow-burst": 4.1
+     },
+     "name": "Flower W2"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.2,
+      "hortgrow-burst": 4.3
+     },
+     "name": "Flower W3"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.2,
+      "hortgrow-burst": 4.3
+     },
+     "name": "Flower W4"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.2,
+      "hortgrow-burst": 4.3
+     },
+     "name": "Flower W5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.2,
+      "hortgrow-burst": 4.3
+     },
+     "name": "Flower W6"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.9,
+      "hortgrow-burst": 3.8
+     },
+     "name": "Flower W7"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.5,
+      "hortgrow-burst": 3.3
+     },
+     "name": "Flower W8"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 1.4,
+      "hortgrow-burst": 1.9
+     },
+     "name": "Fade"
+    }
+   ]
+  },
+  {
+   "brand": "HortGrow",
+   "id": "standard-program",
+   "name": "HortGrow Standard",
+   "notes": "Grams per gallon of irrigation water for batch tanks. EC is the fertilizer contribution above source water. For stock injection, mix 1 lb per gallon of finished stock (119.8 g/L) with Base and Build or Burst in separate tanks; mL of stock per gallon equals grams per gallon times 8.345. Input pH 5.8 to 6.2. Vegetative ratio Base to Build 1:1 by weight; flower ratio Base to Burst 3:4. Target EC by stage: Prop 1.0, Veg W1 1.6, Veg W2 1.8, Veg W3 2.0, Veg W4 2.2, Flower W1 2.3, Flower W2 2.5, Flower W3 2.5, Flower W4 2.5, Flower W5 2.5, Flower W6 2.5, Flower W7 2.2, Flower W8 1.8, Fade 1.0.",
+   "per": "gal",
+   "products": [
+    "hortgrow-base",
+    "hortgrow-build",
+    "hortgrow-burst"
+   ],
+   "source": "HortGrow Nutrient Feed Chart rev 1.0 (Nov 2026), calculated from HortGrow formulation workbook rev 1.1",
+   "stages": [
+    {
+     "doses": {
+      "hortgrow-base": 2.0,
+      "hortgrow-build": 2.0
+     },
+     "name": "Prop"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.3,
+      "hortgrow-build": 3.3
+     },
+     "name": "Veg W1"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.7,
+      "hortgrow-build": 3.7
+     },
+     "name": "Veg W2"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.1,
+      "hortgrow-build": 4.1
+     },
+     "name": "Veg W3"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.5,
+      "hortgrow-build": 4.5
+     },
+     "name": "Veg W4"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.1,
+      "hortgrow-burst": 5.5
+     },
+     "name": "Flower W1"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.5,
+      "hortgrow-burst": 6.0
+     },
+     "name": "Flower W2"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.5,
+      "hortgrow-burst": 6.0
+     },
+     "name": "Flower W3"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.5,
+      "hortgrow-burst": 6.0
+     },
+     "name": "Flower W4"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.5,
+      "hortgrow-burst": 6.0
+     },
+     "name": "Flower W5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.5,
+      "hortgrow-burst": 6.0
+     },
+     "name": "Flower W6"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.9,
+      "hortgrow-burst": 5.3
+     },
+     "name": "Flower W7"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.2,
+      "hortgrow-burst": 4.3
+     },
+     "name": "Flower W8"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 1.8,
+      "hortgrow-burst": 2.4
+     },
+     "name": "Fade"
+    }
+   ]
+  },
+  {
+   "brand": "HortGrow",
+   "id": "heavy-program",
+   "name": "HortGrow Heavy",
+   "notes": "Grams per gallon of irrigation water for batch tanks. EC is the fertilizer contribution above source water. For stock injection, mix 1 lb per gallon of finished stock (119.8 g/L) with Base and Build or Burst in separate tanks; mL of stock per gallon equals grams per gallon times 8.345. Input pH 5.8 to 6.2. Vegetative ratio Base to Build 1:1 by weight; flower ratio Base to Burst 3:4. Target EC by stage: Prop 1.2, Veg W1 2.0, Veg W2 2.2, Veg W3 2.4, Veg W4 2.6, Flower W1 2.8, Flower W2 3.0, Flower W3 3.0, Flower W4 3.2, Flower W5 3.2, Flower W6 3.0, Flower W7 2.6, Flower W8 2.2, Fade 1.2.",
+   "per": "gal",
+   "products": [
+    "hortgrow-base",
+    "hortgrow-build",
+    "hortgrow-burst"
+   ],
+   "source": "HortGrow Nutrient Feed Chart rev 1.0 (Nov 2026), calculated from HortGrow formulation workbook rev 1.1",
+   "stages": [
+    {
+     "doses": {
+      "hortgrow-base": 2.5,
+      "hortgrow-build": 2.5
+     },
+     "name": "Prop"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.1,
+      "hortgrow-build": 4.1
+     },
+     "name": "Veg W1"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.5,
+      "hortgrow-build": 4.5
+     },
+     "name": "Veg W2"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.9,
+      "hortgrow-build": 4.9
+     },
+     "name": "Veg W3"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.3,
+      "hortgrow-build": 5.3
+     },
+     "name": "Veg W4"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.0,
+      "hortgrow-burst": 6.7
+     },
+     "name": "Flower W1"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.4,
+      "hortgrow-burst": 7.2
+     },
+     "name": "Flower W2"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.4,
+      "hortgrow-burst": 7.2
+     },
+     "name": "Flower W3"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.7,
+      "hortgrow-burst": 7.6
+     },
+     "name": "Flower W4"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.7,
+      "hortgrow-burst": 7.6
+     },
+     "name": "Flower W5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.4,
+      "hortgrow-burst": 7.2
+     },
+     "name": "Flower W6"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.7,
+      "hortgrow-burst": 6.2
+     },
+     "name": "Flower W7"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.9,
+      "hortgrow-burst": 5.3
+     },
+     "name": "Flower W8"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.2,
+      "hortgrow-burst": 2.9
+     },
+     "name": "Fade"
+    }
+   ]
+  },
+  {
+   "brand": "HortGrow",
+   "id": "by-target-ec-veg",
+   "name": "HortGrow by target EC (Veg)",
+   "notes": "Base and Build 1:1 by weight. EC is above source water.",
+   "per": "gal",
+   "products": [
+    "hortgrow-base",
+    "hortgrow-build"
+   ],
+   "source": "HortGrow Nutrient Feed Chart rev 1.0 (Nov 2026), calculated from HortGrow formulation workbook rev 1.1",
+   "stages": [
+    {
+     "doses": {
+      "hortgrow-base": 1.0,
+      "hortgrow-build": 1.0
+     },
+     "name": "EC 0.5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.0,
+      "hortgrow-build": 2.0
+     },
+     "name": "EC 1.0"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.1,
+      "hortgrow-build": 3.1
+     },
+     "name": "EC 1.5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.1,
+      "hortgrow-build": 4.1
+     },
+     "name": "EC 2.0"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.1,
+      "hortgrow-build": 5.1
+     },
+     "name": "EC 2.5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 6.1,
+      "hortgrow-build": 6.1
+     },
+     "name": "EC 3.0"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 7.2,
+      "hortgrow-build": 7.2
+     },
+     "name": "EC 3.5"
+    }
+   ]
+  },
+  {
+   "brand": "HortGrow",
+   "id": "by-target-ec-bloom",
+   "name": "HortGrow by target EC (Bloom)",
+   "notes": "Base and Burst 3:4 by weight. EC is above source water.",
+   "per": "gal",
+   "products": [
+    "hortgrow-base",
+    "hortgrow-burst"
+   ],
+   "source": "HortGrow Nutrient Feed Chart rev 1.0 (Nov 2026), calculated from HortGrow formulation workbook rev 1.1",
+   "stages": [
+    {
+     "doses": {
+      "hortgrow-base": 0.9,
+      "hortgrow-burst": 1.2
+     },
+     "name": "EC 0.5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 1.8,
+      "hortgrow-burst": 2.4
+     },
+     "name": "EC 1.0"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 2.7,
+      "hortgrow-burst": 3.6
+     },
+     "name": "EC 1.5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 3.6,
+      "hortgrow-burst": 4.8
+     },
+     "name": "EC 2.0"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 4.5,
+      "hortgrow-burst": 6.0
+     },
+     "name": "EC 2.5"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 5.4,
+      "hortgrow-burst": 7.2
+     },
+     "name": "EC 3.0"
+    },
+    {
+     "doses": {
+      "hortgrow-base": 6.3,
+      "hortgrow-burst": 8.4
+     },
+     "name": "EC 3.5"
+    }
+   ]
+  }
+ ],
+ "publisher": {
+  "id": "hortgrow",
+  "name": "HortGrow",
+  "website": "https://hortgrow.com"
+ },
+ "substances": [
+  {
+   "analysis": {
+    "B": 0.0668,
+    "Ca": 21.9901,
+    "Cu": 0.0501,
+    "Fe": 0.3004,
+    "Mn": 0.2003,
+    "Mo": 0.0083,
+    "NH4": 0.2807,
+    "NO3": 15.6256,
+    "Na": 0.0751,
+    "Zn": 0.1001
+   },
+   "formula": "16-0-0",
+   "id": "hortgrow-base",
+   "keywords": "HortGrow, Base, calcium nitrate, micronutrients",
+   "name": "HortGrow Base (Cal+Micro)",
+   "part": "A",
+   "solubility": 360,
+   "source": "Elemental analysis calculated from the HortGrow formulation workbook rev 1.1 (HydroBuddy results at the 1:100 and 1:75 design points); SDS HGS-003. Label grade 16-0-0 + 22% Ca. Solubility is the practical stock limit (3 lb/gal)."
+  },
+  {
+   "analysis": {
+    "K": 16.841,
+    "Mg": 5.508,
+    "P": 2.754,
+    "S": 12.3762
+   },
+   "formula": "0-6-21",
+   "id": "hortgrow-build",
+   "keywords": "HortGrow, Build, Veg",
+   "name": "HortGrow Build (Veg)",
+   "part": "B",
+   "solubility": 240,
+   "source": "Elemental analysis calculated from the HortGrow formulation workbook rev 1.1 (HydroBuddy results at the 1:100 and 1:75 design points); SDS HGS-001. Label grade 0-6-21. Solubility is the practical stock limit (2 lb/gal, potassium sulfate limited)."
+  },
+  {
+   "analysis": {
+    "K": 20.4734,
+    "Mg": 4.5065,
+    "P": 4.131,
+    "S": 11.9047
+   },
+   "formula": "0-9-25",
+   "id": "hortgrow-burst",
+   "keywords": "HortGrow, Burst, Bloom, Flower",
+   "name": "HortGrow Burst (Bloom)",
+   "part": "B",
+   "solubility": 180,
+   "source": "Elemental analysis calculated from the HortGrow formulation workbook rev 1.1 (HydroBuddy results at the 1:100 and 1:75 design points); SDS HGS-002. Label grade 0-9-25. Solubility is the practical stock limit (1.5 lb/gal, potassium sulfate limited)."
+  }
+ ],
+ "version": 1
+}
