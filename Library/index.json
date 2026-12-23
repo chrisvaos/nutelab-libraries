@@ -185,6 +185,14 @@
    "stages": 2
   },
   {
+   "file": "HortGrow.nutelab",
+   "brand": "HortGrow",
+   "kind": "feed programs",
+   "products": 3,
+   "programs": 5,
+   "stages": 56
+  },
+  {
    "file": "House & Garden.nutelab",
    "brand": "House & Garden",
    "kind": "feed programs",
