@@ -20,7 +20,7 @@ already there and differs, NuteLab asks which version to keep.
 | Botanicare, Brandt, Dyna-Gro, Dutch Master, Elite Nutrients, Europonic, Eurosolids, FoxFarm, Grow More, Haifa, Hydrodynamics, Hydroponic Research, ICL, Nectar of the Gods, Rock Nutrients, TPS Nutrients, Yara | Products from their labels and SDS sheets |
 | Plant Life Co | Base salts, Cal-Mag, silica, finishers and micros from the labels on its product pages |
 | PowerSi, Vital Garden Supply | Additives; analyses from retailer listings or grades only (see each product's source) |
-| HortGrow | Published by HortGrow: Base, Build and Burst with the Light, Standard and Heavy weekly charts, charts by target EC, and the veg and bloom reference formulations |
+| HortGrow | Published by HortGrow: Base, Build and Bulk with the Light, Standard and Heavy weekly charts, charts by target EC, and the veg and bloom reference formulations |
 | Mills Nutrients | Basis A and B from Mills' datasheets, with the Regular chart for tap and RO water (A+B only; the additives have no published analysis) |
 | HGV, Front Row Ag, Americore, MasterBlend, drip hydro, King Solomon | Products, plus a feed program marked "(estimated)" |
 | Advanced Nutrients, FloraFlex, Key Grow Solutions, Loveland Products, Rx Green | Products only |
